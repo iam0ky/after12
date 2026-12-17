@@ -54,7 +54,8 @@
    ]
   ],
   "bio": 0,
-  "id": "nda-and-na-i-2027"
+  "id": "nda-and-na-i-2027",
+  "scope": "india"
  },
  {
   "n": "NDA and NA (II) 2027",
@@ -99,7 +100,8 @@
    ]
   ],
   "bio": 0,
-  "id": "nda-and-na-ii-2027"
+  "id": "nda-and-na-ii-2027",
+  "scope": "india"
  },
  {
   "n": "JEE Main 2027, Session 1",
@@ -200,7 +202,8 @@
    ]
   ],
   "bio": 0,
-  "id": "jee-main-2027-session-1"
+  "id": "jee-main-2027-session-1",
+  "scope": "india"
  },
  {
   "n": "JEE Main 2027, Session 2",
@@ -305,7 +308,8 @@
    ]
   ],
   "bio": 0,
-  "id": "jee-main-2027-session-2"
+  "id": "jee-main-2027-session-2",
+  "scope": "india"
  },
  {
   "n": "JEE Advanced 2027",
@@ -359,7 +363,8 @@
    ]
   ],
   "bio": 0,
-  "id": "jee-advanced-2027"
+  "id": "jee-advanced-2027",
+  "scope": "india"
  },
  {
   "n": "BITSAT 2027",
@@ -398,7 +403,8 @@
    ]
   ],
   "bio": 0,
-  "id": "bitsat-2027"
+  "id": "bitsat-2027",
+  "scope": "uni"
  },
  {
   "n": "VITEEE 2027",
@@ -447,7 +453,8 @@
     "VIT campuses at Vellore, Chennai, Amravati and Bhopal"
    ]
   ],
-  "id": "viteee-2027"
+  "id": "viteee-2027",
+  "scope": "uni"
  },
  {
   "n": "MET (Manipal) 2027",
@@ -486,7 +493,8 @@
    ]
   ],
   "bio": 0,
-  "id": "met-manipal-2027"
+  "id": "met-manipal-2027",
+  "scope": "uni"
  },
  {
   "n": "SRMJEEE 2027",
@@ -517,7 +525,8 @@
    ]
   ],
   "bio": 0,
-  "id": "srmjeee-2027"
+  "id": "srmjeee-2027",
+  "scope": "uni"
  },
  {
   "n": "KCET 2027",
@@ -576,7 +585,9 @@
     "Check the KEA brochure for how Class 12 marks are combined with the KCET score"
    ]
   ],
-  "id": "kcet-2027"
+  "id": "kcet-2027",
+  "scope": "state",
+  "state": "Karnataka"
  },
  {
   "n": "COMEDK UGET 2027",
@@ -615,7 +626,9 @@
    ]
   ],
   "bio": 0,
-  "id": "comedk-uget-2027"
+  "id": "comedk-uget-2027",
+  "scope": "state",
+  "state": "Karnataka"
  },
  {
   "n": "NEET UG 2027",
@@ -667,7 +680,8 @@
     "Expected February 2027 (2026: 8 Feb)"
    ]
   ],
-  "id": "neet-ug-2027"
+  "id": "neet-ug-2027",
+  "scope": "india"
  },
  {
   "n": "CUET UG 2027",
@@ -706,7 +720,8 @@
     "Expected first week of Jan to early Feb 2027"
    ]
   ],
-  "id": "cuet-ug-2027"
+  "id": "cuet-ug-2027",
+  "scope": "india"
  },
  {
   "n": "CLAT 2027",
@@ -753,7 +768,8 @@
    ]
   ],
   "bio": 0,
-  "id": "clat-2027"
+  "id": "clat-2027",
+  "scope": "india"
  },
  {
   "n": "AILET 2027",
@@ -788,7 +804,8 @@
    ]
   ],
   "bio": 0,
-  "id": "ailet-2027"
+  "id": "ailet-2027",
+  "scope": "india"
  },
  {
   "n": "SLAT 2027",
@@ -836,7 +853,8 @@
    ]
   ],
   "bio": 0,
-  "id": "slat-2027"
+  "id": "slat-2027",
+  "scope": "uni"
  },
  {
   "n": "SET 2027 (Symbiosis)",
@@ -866,7 +884,8 @@
    ]
   ],
   "bio": 0,
-  "id": "set-2027-symbiosis"
+  "id": "set-2027-symbiosis",
+  "scope": "uni"
  },
  {
   "n": "IPMAT Indore 2027",
@@ -907,7 +926,8 @@
    ]
   ],
   "bio": 0,
-  "id": "ipmat-indore-2027"
+  "id": "ipmat-indore-2027",
+  "scope": "india"
  },
  {
   "n": "IPMAT Rohtak 2027",
@@ -933,7 +953,8 @@
    ]
   ],
   "bio": 0,
-  "id": "ipmat-rohtak-2027"
+  "id": "ipmat-rohtak-2027",
+  "scope": "india"
  },
  {
   "n": "JIPMAT 2027",
@@ -961,7 +982,8 @@
    ]
   ],
   "bio": 0,
-  "id": "jipmat-2027"
+  "id": "jipmat-2027",
+  "scope": "india"
  },
  {
   "n": "UCEED 2027",
@@ -1002,7 +1024,8 @@
    ]
   ],
   "bio": 0,
-  "id": "uceed-2027"
+  "id": "uceed-2027",
+  "scope": "india"
  },
  {
   "n": "NIFT 2027",
@@ -1043,7 +1066,8 @@
    ]
   ],
   "bio": 0,
-  "id": "nift-2027"
+  "id": "nift-2027",
+  "scope": "india"
  },
  {
   "n": "NID DAT 2027 (B.Des)",
@@ -1087,7 +1111,8 @@
    ]
   ],
   "bio": 0,
-  "id": "nid-dat-2027-b-des"
+  "id": "nid-dat-2027-b-des",
+  "scope": "india"
  },
  {
   "n": "IISER IAT 2027",
@@ -1137,7 +1162,8 @@
     "BS-MS dual degree, BS and B.Tech at seven IISERs"
    ]
   ],
-  "id": "iiser-iat-2027"
+  "id": "iiser-iat-2027",
+  "scope": "india"
  },
  {
   "n": "NEST 2027",
@@ -1164,7 +1190,8 @@
     "Not yet researched. See nestexam.in."
    ]
   ],
-  "id": "nest-2027"
+  "id": "nest-2027",
+  "scope": "india"
  },
  {
   "n": "MHT CET 2027 (PCB group)",
@@ -1207,7 +1234,9 @@
     "MBBS and BDS use NEET UG, not MHT CET"
    ]
   ],
-  "id": "mht-cet-2027-pcb-group"
+  "id": "mht-cet-2027-pcb-group",
+  "scope": "state",
+  "state": "Maharashtra"
  },
  {
   "n": "KEAM 2027 (Kerala)",
@@ -1242,7 +1271,9 @@
     "Not yet researched. See the KEAM prospectus."
    ]
   ],
-  "id": "keam-2027-kerala"
+  "id": "keam-2027-kerala",
+  "scope": "state",
+  "state": "Kerala"
  },
  {
   "n": "AP EAPCET 2027",
@@ -1281,7 +1312,9 @@
     "MBBS and BDS use NEET UG"
    ]
   ],
-  "id": "ap-eapcet-2027"
+  "id": "ap-eapcet-2027",
+  "scope": "state",
+  "state": "Andhra Pradesh"
  },
  {
   "n": "TS EAPCET 2027 (Telangana)",
@@ -1320,7 +1353,9 @@
     "MBBS and BDS use NEET UG"
    ]
   ],
-  "id": "ts-eapcet-2027-telangana"
+  "id": "ts-eapcet-2027-telangana",
+  "scope": "state",
+  "state": "Telangana"
  },
  {
   "n": "IISc BS (Research) 2027",
@@ -1352,7 +1387,8 @@
     "Through the IISc admissions portal; update the JEE Advanced or IAT result within three days of declaration"
    ]
   ],
-  "id": "iisc-bs-research-2027"
+  "id": "iisc-bs-research-2027",
+  "scope": "india"
  },
  {
   "n": "ICAR UG via CUET 2027",
@@ -1384,6 +1420,7 @@
     "The ICAR (CUET UG) information bulletin for the exact subject combinations"
    ]
   ],
-  "id": "icar-ug-via-cuet-2027"
+  "id": "icar-ug-via-cuet-2027",
+  "scope": "india"
  }
 ]

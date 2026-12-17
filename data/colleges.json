@@ -1,0 +1,1123 @@
+{
+ "before_boards": "NIT, UCEED, CLAT, NLU Delhi, JEE Main, NIFT",
+ "fields": [
+  "Science and research",
+  "Design",
+  "Architecture and planning",
+  "Economics, actuarial and social sciences",
+  "Agriculture, food and environment",
+  "Management",
+  "Law",
+  "Hospitality, teaching, defence and others"
+ ],
+ "rows": [
+  {
+   "f": "Science and research",
+   "c": "Chennai Mathematical Institute",
+   "loc": "",
+   "p": [
+    [
+     "Maths and Computer Science",
+     "BSc (Hons)"
+    ],
+    [
+     "Maths and Physics",
+     "BSc (Hons)"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "Indian Statistical Institute",
+   "loc": "",
+   "p": [
+    [
+     "Statistics",
+     "B.Stat (Hons)"
+    ],
+    [
+     "Mathematics",
+     "B.Math (Hons)"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "IISc Bengaluru",
+   "loc": "",
+   "p": [
+    [
+     "Science (research)",
+     "BS, 4 years"
+    ]
+   ],
+   "t": [
+    "JEE Adv",
+    "IISER Apt Test"
+   ],
+   "ex": [
+    "jee-advanced-2027",
+    "iiser-iat-2027"
+   ],
+   "n": "",
+   "v": "Checked 14 Dec 2026: IISc's 2026-27 page lists JEE Advanced or IISER IAT, and Class 12 with Physics, Chemistry and Maths."
+  },
+  {
+   "f": "Science and research",
+   "c": "IISER Pune and Bhopal",
+   "loc": "",
+   "p": [
+    [
+     "Earth Sciences; Earth and Climate Sciences",
+     "BS-MS integrated"
+    ]
+   ],
+   "t": [],
+   "ex": [
+    "iiser-iat-2027"
+   ],
+   "n": "Test not noted in your sheet. IISERs admit through IAT.",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "NISER Bhubaneswar",
+   "loc": "",
+   "p": [
+    [
+     "Science",
+     "Integrated MSc, 5 years"
+    ]
+   ],
+   "t": [
+    "NEST"
+   ],
+   "ex": [
+    "nest-2027"
+   ],
+   "n": "Minimum qualifying marks 90 (Maths, Biology, Physics, Chemistry 8 marks each). About 260 seats nationwide. Stipend. Not an engineering or medical exam: it creates scientists, not employees. Direct path to PhD at IISc, TIFR, MIT, Oxford. Indian nationals only.",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "UM-DAE CEBS Mumbai",
+   "loc": "",
+   "p": [
+    [
+     "Science",
+     "Integrated MSc, 5 years"
+    ]
+   ],
+   "t": [
+    "NEST"
+   ],
+   "ex": [
+    "nest-2027"
+   ],
+   "n": "University of Mumbai, Atomic Energy, Centre of Excellence in Basic Sciences.",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "IITs and NITs",
+   "loc": "",
+   "p": [
+    [
+     "Science streams",
+     ""
+    ]
+   ],
+   "t": [
+    "JEE Adv"
+   ],
+   "ex": [
+    "jee-advanced-2027"
+   ],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "NITs: biology-linked courses",
+   "loc": "",
+   "p": [
+    [
+     "Biotechnology",
+     ""
+    ],
+    [
+     "Bioinformatics engineering",
+     ""
+    ],
+    [
+     "Biomedical engineering",
+     ""
+    ],
+    [
+     "Bio sciences",
+     ""
+    ]
+   ],
+   "t": [
+    "JEE Main",
+    "JEE Adv"
+   ],
+   "ex": [
+    "jee-main-2027-session-2",
+    "jee-advanced-2027"
+   ],
+   "n": "Listed as a 'Biology services' group in your sheet.",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "University of Hyderabad",
+   "loc": "",
+   "p": [
+    [
+     "Science",
+     "MSc, 5-year integrated"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "Pondicherry Central University",
+   "loc": "",
+   "p": [],
+   "t": [],
+   "ex": [],
+   "n": "Write JAM in the 3rd year to help get into an IIT.",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "Central University of Tamil Nadu",
+   "loc": "",
+   "p": [],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "Central University of Kerala",
+   "loc": "",
+   "p": [],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "PSG Tech",
+   "loc": "",
+   "p": [
+    [
+     "Science",
+     "MSc, 5-year integrated"
+    ],
+    [
+     "Applied Sciences",
+     "BSc"
+    ],
+    [
+     "Fashion Design and Merchandising",
+     "MSc"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "The last two rows had no college in your sheet; they sit under PSG Tech there. Please confirm.",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "CIT",
+   "loc": "",
+   "p": [
+    [
+     "Science",
+     "MSc"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Science and research",
+   "c": "College of Engineering, Guindy",
+   "loc": "",
+   "p": [
+    [
+     "Science",
+     "MSc, 5-year integrated"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "NITs: Ahmedabad, Vijayawada, Kurukshetra",
+   "loc": "",
+   "p": [
+    [
+     "Design domain",
+     ""
+    ],
+    [
+     "Communication and design",
+     ""
+    ],
+    [
+     "Exhibition design",
+     ""
+    ],
+    [
+     "Textile design",
+     ""
+    ],
+    [
+     "Graphic design and animation (NITs and IITs)",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "BITS",
+   "loc": "",
+   "p": [
+    [
+     "Design",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "About 10 LPA as of 2025.",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "IIT Bombay and four other IITs",
+   "loc": "",
+   "p": [
+    [
+     "Design",
+     "B.Des"
+    ]
+   ],
+   "t": [
+    "UCEED"
+   ],
+   "ex": [
+    "uceed-2027"
+   ],
+   "n": "Five IITs in all.",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "NIFT",
+   "loc": "",
+   "p": [
+    [
+     "Design",
+     "B.Des"
+    ],
+    [
+     "Accessories design",
+     "M.Des"
+    ],
+    [
+     "Fashion communication",
+     ""
+    ]
+   ],
+   "t": [
+    "NIFT"
+   ],
+   "ex": [
+    "nift-2027"
+   ],
+   "n": "Test pattern is similar to the IIM pattern.",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "MS University, Baroda",
+   "loc": "",
+   "p": [
+    [
+     "Craft and Design",
+     ""
+    ],
+    [
+     "Ceramic and Glass Design",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "Visva Bharati",
+   "loc": "",
+   "p": [],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "Kalakshetra",
+   "loc": "",
+   "p": [],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "JJ School of Arts, Mumbai",
+   "loc": "",
+   "p": [
+    [
+     "Fine Arts",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Design",
+   "c": "College of Fine Arts, Chennai",
+   "loc": "",
+   "p": [
+    [
+     "Fine Arts",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Architecture and planning",
+   "c": "CEPT Ahmedabad",
+   "loc": "",
+   "p": [
+    [
+     "Architecture and planning",
+     ""
+    ],
+    [
+     "Construction, interior design, building products",
+     ""
+    ]
+   ],
+   "t": [
+    "JEE Paper 1",
+    "JEE Paper 2B"
+   ],
+   "ex": [
+    "jee-main-2027-session-2"
+   ],
+   "n": "After the JEE Advanced results, apply within 48 hours for NATA.",
+   "v": ""
+  },
+  {
+   "f": "Architecture and planning",
+   "c": "NIT Tiruchirappalli",
+   "loc": "",
+   "p": [
+    [
+     "Architecture",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Architecture and planning",
+   "c": "Thiagarajar, Madurai",
+   "loc": "",
+   "p": [
+    [
+     "Architecture",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Architecture and planning",
+   "c": "JJ College (name unclear)",
+   "loc": "",
+   "p": [
+    [
+     "Architecture",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Marked with '?' in your sheet.",
+   "v": ""
+  },
+  {
+   "f": "Architecture and planning",
+   "c": "MS University, Baroda",
+   "loc": "",
+   "p": [
+    [
+     "Urban planning",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Much cheaper.",
+   "v": ""
+  },
+  {
+   "f": "Architecture and planning",
+   "c": "School of Planning and Architecture, New Delhi",
+   "loc": "",
+   "p": [
+    [
+     "Planning",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "PG is very good.",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "St Stephen's, Delhi",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "Shri Ram College for Women, Delhi",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "Hansraj, Delhi",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "Fergusson College, Pune",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Good for women.",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "St Xavier's, Mumbai",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "University of Hyderabad",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "Central University of Hyderabad",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "Mount Carmel, Bangalore",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Since 1948.",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "St Xavier's College (city unclear)",
+   "loc": "",
+   "p": [
+    [
+     "Economics",
+     "BA"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Marked with '?' in your sheet.",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "Bishop Heber College, Trichy",
+   "loc": "",
+   "p": [
+    [
+     "Actuarial Science",
+     "BSc"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Combination of Maths and Stats.",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "University of Madras",
+   "loc": "",
+   "p": [
+    [
+     "Actuarial Science",
+     "MSc"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Economics, actuarial and social sciences",
+   "c": "TISS",
+   "loc": "",
+   "p": [
+    [
+     "Social Sciences",
+     ""
+    ]
+   ],
+   "t": [
+    "CUT"
+   ],
+   "ex": [],
+   "n": "Your sheets disagree: one says Pune, the other Mumbai. 'CUT' is as written; confirm the test.",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "Courses to find colleges for",
+   "loc": "",
+   "p": [
+    [
+     "Agriculture",
+     ""
+    ],
+    [
+     "Horticulture",
+     ""
+    ],
+    [
+     "Agri information technology",
+     ""
+    ],
+    [
+     "Agribusiness management",
+     "PG is good at IIM Indore"
+    ],
+    [
+     "Bioinformatics engineering",
+     ""
+    ],
+    [
+     "Agricultural engineering",
+     "Machines for agriculture"
+    ],
+    [
+     "Forestry",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "Food processing: Koduvalli (Chennai) and ICT (Haryana)",
+   "loc": "",
+   "p": [
+    [
+     "Food Technology",
+     ""
+    ],
+    [
+     "Food Processing",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "Dairy processing, Haryana",
+   "loc": "",
+   "p": [
+    [
+     "Dairy Processing",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Has a branch in Bangalore.",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "Sericulture: J&K, Assam, Bangalore, Coimbatore",
+   "loc": "",
+   "p": [
+    [
+     "Sericulture",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "IITs, TNAU and Varanasi University",
+   "loc": "",
+   "p": [
+    [
+     "Energy and environment engineering (research)",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Topics noted: CO2 stored under rock, offshore wind. Many options abroad.",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "CFTRI Mysore",
+   "loc": "",
+   "p": [
+    [
+     "Food management",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Agriculture, food and environment",
+   "c": "NIFTEM",
+   "loc": "",
+   "p": [
+    [
+     "Food management",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Management",
+   "c": "IIM Ahmedabad, Bangalore, Kozhikode, Indore",
+   "loc": "",
+   "p": [
+    [
+     "Management",
+     "10+2, 10+2+3 and 10+2+4 entry points"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "IIM Kozhikode has a BMS (UG). 'How about Indore?' is still open in your sheet.",
+   "v": ""
+  },
+  {
+   "f": "Management",
+   "c": "IIM Indore (IPM)",
+   "loc": "",
+   "p": [
+    [
+     "Integrated Programme in Management",
+     ""
+    ]
+   ],
+   "t": [
+    "IPMAT"
+   ],
+   "ex": [
+    "ipmat-indore-2027"
+   ],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Law",
+   "c": "National Law Schools: Bangalore, Hyderabad, Cochin",
+   "loc": "",
+   "p": [
+    [
+     "Law",
+     ""
+    ]
+   ],
+   "t": [
+    "CLAT"
+   ],
+   "ex": [
+    "clat-2027"
+   ],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Law",
+   "c": "NLU Delhi",
+   "loc": "",
+   "p": [
+    [
+     "Law",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [
+    "ailet-2027"
+   ],
+   "n": "Test not noted in your sheet. NLU Delhi admits through AILET.",
+   "v": ""
+  },
+  {
+   "f": "Law",
+   "c": "Government Law College, Mumbai",
+   "loc": "",
+   "p": [
+    [
+     "Law",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Since 1855.",
+   "v": ""
+  },
+  {
+   "f": "Law",
+   "c": "School of Law, Chennai",
+   "loc": "",
+   "p": [
+    [
+     "Law",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Law",
+   "c": "NALSAR",
+   "loc": "",
+   "p": [
+    [
+     "Law",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Good law school.",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "IHM (Institutes of Hotel Management)",
+   "loc": "",
+   "p": [
+    [
+     "Catering and Hotel Management",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "NCHMCT",
+   "loc": "",
+   "p": [
+    [
+     "Catering and Hotel Management",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "IIM pattern.",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "IHM Aurangabad",
+   "loc": "",
+   "p": [
+    [
+     "Catering and Hotel Management",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Managed by Taj.",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "IIT Travel Management",
+   "loc": "",
+   "p": [
+    [
+     "Tourism and travel management",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "Teacher training options",
+   "loc": "",
+   "p": [
+    [
+     "Educational technology",
+     "MTech"
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "Your sheet notes '2 IITs?' and a Stanford master's in education.",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "LNIPE Gwalior",
+   "loc": "",
+   "p": [
+    [
+     "Sports",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "NDA: Air Force, Navy, Army",
+   "loc": "",
+   "p": [
+    [
+     "Defence",
+     ""
+    ]
+   ],
+   "t": [
+    "NDA"
+   ],
+   "ex": [
+    "nda-and-na-i-2027"
+   ],
+   "n": "UPSC conducts the exam. Written test, interview and physical test. 394 seats in the current notice.",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "IGRUA",
+   "loc": "",
+   "p": [
+    [
+     "Pilot",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "Kalakshetra, Chennai",
+   "loc": "",
+   "p": [
+    [
+     "Music",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  },
+  {
+   "f": "Hospitality, teaching, defence and others",
+   "c": "Kalaikaveri, Trichy",
+   "loc": "",
+   "p": [
+    [
+     "Music",
+     ""
+    ]
+   ],
+   "t": [],
+   "ex": [],
+   "n": "",
+   "v": ""
+  }
+ ]
+}

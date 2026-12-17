@@ -1,4 +1,10 @@
 {
  "researched": "14 Dec 2026",
- "built": "2026-12-17"
+ "built": "2026-12-17",
+ "boards": {
+  "name": "CBSE Class 12",
+  "start": "2027-02-16",
+  "end": "2027-04-09",
+  "note": "CBSE theory papers run 16 Feb to 9 Apr 2027. State boards differ (for example Maharashtra HSC reportedly starts 8 Feb), so check your own board's date sheet."
+ }
 }

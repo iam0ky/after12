@@ -27,10 +27,11 @@ The first run records a baseline, so it reports nothing. A page can show as chan
 | `data/exams.json` | One entry per exam: dates, mode, pattern rows (`d`), official link (`url`) |
 | `data/stats.json` | Candidate counts by year, seat counts, sources |
 | `data/careers.json` | Biology-without-Maths career table |
-| `data/courses.json` | The course and college shortlist from the workbook |
-| `data/meta.json` | `researched` date shown in the footer |
+| `data/colleges.json` | Your college shortlist, grouped by field (`t` = test as written, `ex` = exam page ids to link) |
+| `data/states.json` | NEET UG state-wise registered, appeared, qualified |
+| `data/meta.json` | `researched` date, and the `boards` start date used by the Before the boards page |
 
-Date fields in `exams.json`: `o` registration opens, `c` closes, `e` exam date (ISO `YYYY-MM-DD`). `approx: true` marks projected dates. `conf` is `confirmed`, `partly` or `expected`.
+Date fields in `exams.json`: `o` registration opens, `c` closes, `e` exam date (ISO `YYYY-MM-DD`). `approx: true` marks projected dates. `scope` is `india`, `state` (add `state`) or `uni`. `conf` is `confirmed`, `partly` or `expected`.
 
 ## Test on your computer
 
