@@ -24,3 +24,4 @@ td.k{width:30%;color:var(--ink-muted);font-size:14px}
 .tile a{font-size:14px;margin-right:8px}
 nav.act button{min-height:40px}
 h2 .mute{font-weight:400}
+td br+.mute{display:block;margin-top:2px;max-width:42ch}

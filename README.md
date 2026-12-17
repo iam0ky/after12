@@ -39,3 +39,14 @@ The page loads its data with `fetch`, so open it through a small server, not by 
 
     python3 -m http.server
     # then open http://localhost:8000
+
+
+## Next to research
+
+Not on the site yet: WBJEE, GUJCET, OJEE, ISI, CMI, NATA, AFCAT, INET, NCHM JEE, NPAT, Christ University, SEED, other state CETs, and state nursing and law CETs.
+
+## Statistics data
+
+- `data/stats.json`: `tables` (candidates per year for NEET, JEE Main, JEE Advanced), `seats.mbbs` (total, government, private per season) and `seats.josaa` (IIT, NIT, IIIT, GFTI per year).
+- `data/states.json`: NEET UG by state, `y:{year:[registered, appeared, qualified]}`. 2025 and 2026 only; 2022 to 2024 state-wise figures were not found reliably.
+- `exams.json` fields `cats` (Engineering, Medical, Other) and `use` (one line) drive the Meant for column.

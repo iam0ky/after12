@@ -6,9 +6,9 @@ var IN=function(n){return n==null?"\u2014":Number(n).toLocaleString("en-IN")};
 var PCT=function(a,b){return b?Math.round(1000*a/b)/10+"%":"\u2014"};
 var TODAY=(function(){var d=new Date();d.setHours(0,0,0,0);return d})();
 var D={};
-var F={field:"All",state:"all",mode:"all",scope:"all",bio:false,q:""};
+var F={cat:"all",state:"all",mode:"all",scope:"all",bio:false,q:""};
 var CF={field:"All",q:"",gap:false};
-var SS={state:"Karnataka"};
+var SS={state:"Karnataka",year:"2026",ayear:"2026"};
 var SCOPE={india:"All India",state:"State",uni:"University or private group"};
 
 /* ---------- dates and status ---------- */
@@ -34,6 +34,7 @@ function scopeTag(x){
   if(x.scope==="state")return tag("State: "+x.state,"tag ok");
   return tag(SCOPE[x.scope]||"All India");
 }
+function meant(x){return (x.cats||[]).map(function(c){return tag(c)}).join(" ")+'<br><span class="mute">'+esc(x.use||x.f)+"</span>"}
 function toast(msg){var t=$("toast");t.textContent=msg;clearTimeout(toast.h);toast.h=setTimeout(function(){t.textContent=""},3500)}
 function exById(id){var r=null;D.exams.forEach(function(e){if(e.id===id)r=e});return r}
 
@@ -109,23 +110,21 @@ function examsPage(){
     {l:"State exams",v:String(cnt(function(i){return i.x.scope==="state"})),s:"by state of study"}
   ]));
   h+=band("<h2>Apply first</h2><p class=\"mute\">Open now, or opening within 30 days.</p>"+actionsTable(all));
-  var fields=[["All","All"]],seen={};D.exams.forEach(function(x){if(!seen[x.f]){seen[x.f]=1;fields.push([x.f,x.f])}});
   h+=band("<h2>Find an exam</h2>"+
     '<div class="set sp12">'+
     '<label>Search<input id="q" type="search" placeholder="Exam, body, field or state" value="'+esc(F.q)+'"></label>'+
-    '<label>Field<select id="fField">'+opt(fields,F.field)+"</select></label>"+
+    '<label>Meant for<select id="fCat">'+opt([["all","Engineering, medical and other"],["Engineering","Engineering"],["Medical","Medical"],["Other","Other options"]],F.cat)+"</select></label>"+
     '<label>Scope<select id="fScope">'+opt([["all","All India and state"],["india","All India only"],["state","State exams only"],["uni","University or private group"]],F.scope)+"</select></label>"+
     '<label>Status<select id="fState">'+opt([["all","Any status"],["open","Open now"],["soon","Upcoming"],["closed","Closed or held"]],F.state)+"</select></label>"+
     '<label>Mode<select id="fMode">'+opt([["all","Any mode"],["online","Online"],["offline","Offline"],["hybrid","Mixed"],["tbd","Not confirmed"]],F.mode)+"</select></label>"+
     '<label class="chk" style="align-self:end"><input type="checkbox" id="fBio"'+(F.bio?" checked":"")+"> Biology (PCB) students only</label>"+
     "</div>"+
-    '<div class="scroll sp12"><table><thead><tr><th>Exam</th><th>Scope</th><th>Field</th><th>Registration</th><th>Exam date</th><th>Mode</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>'+
+    '<div class="scroll sp12"><table><thead><tr><th>Exam</th><th>Scope</th><th>Meant for</th><th>Registration</th><th>Exam date</th><th>Mode</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>'+
     '<p class="mute sp12" id="count"></p>');
-  h+=band("<h2>Not yet researched</h2><p class=\"mute\">WBJEE (West Bengal), GUJCET (Gujarat), OJEE (Odisha), other state CETs, ISI, CMI, NATA, AFCAT, INET, NCHM JEE, NPAT, Christ University, SEED, and state nursing and law CETs.</p>");
   h+=footer();
   $("app").innerHTML=h;wire();rows();
   $("q").oninput=function(){F.q=this.value;rows()};
-  $("fField").onchange=function(){F.field=this.value;rows()};
+  $("fCat").onchange=function(){F.cat=this.value;rows()};
   $("fScope").onchange=function(){F.scope=this.value;rows()};
   $("fState").onchange=function(){F.state=this.value;rows()};
   $("fMode").onchange=function(){F.mode=this.value;rows()};
@@ -134,8 +133,8 @@ function examsPage(){
 function actionsTable(all){
   var hot=all.filter(function(i){return i.s.k==="urgent"||i.s.k==="open"||(i.s.k==="soon"&&i.s.r<=1030)}).slice(0,10);
   if(!hot.length)return '<p class="sp12">Nothing is open right now. Check back as notifications come out.</p>';
-  return '<div class="scroll sp12"><table><thead><tr><th>Exam</th><th>Scope</th><th>Status</th><th>Registration</th></tr></thead><tbody>'+hot.map(function(i){
-    return '<tr class="go'+(i.x.scope==="state"?" sel":"")+'" data-id="'+esc(i.x.id)+'"><td>'+exLink(i.x)+"</td><td>"+scopeTag(i.x)+"</td><td>"+tag(i.s.t,tagCls(i.s.k))+"</td><td>"+esc(i.x.reg)+"</td></tr>";
+  return '<div class="scroll sp12"><table><thead><tr><th>Exam</th><th>Scope</th><th>Meant for</th><th>Status</th><th>Registration</th></tr></thead><tbody>'+hot.map(function(i){
+    return '<tr class="go'+(i.x.scope==="state"?" sel":"")+'" data-id="'+esc(i.x.id)+'"><td>'+exLink(i.x)+"</td><td>"+scopeTag(i.x)+"</td><td>"+meant(i.x)+"</td><td>"+tag(i.s.t,tagCls(i.s.k))+"</td><td>"+esc(i.x.reg)+"</td></tr>";
   }).join("")+"</tbody></table></div>";
 }
 function rows(){
@@ -143,16 +142,16 @@ function rows(){
   var q=F.q.toLowerCase(),n=0,h="";
   exams().forEach(function(i){
     var x=i.x,s=i.s;
-    if(F.field!=="All"&&x.f!==F.field)return;
+    if(F.cat!=="all"&&(x.cats||[]).indexOf(F.cat)<0)return;
     if(F.scope!=="all"&&x.scope!==F.scope)return;
     if(F.state==="open"&&!(s.k==="open"||s.k==="urgent"))return;
     if(F.state==="soon"&&!(s.k==="soon"||s.k==="wait"))return;
     if(F.state==="closed"&&!(s.k==="closed"||s.k==="done"))return;
     if(F.mode!=="all"&&x.mk!==F.mode)return;
     if(F.bio&&!x.bio)return;
-    if(q&&(x.n+" "+x.b+" "+x.f+" "+(x.state||"")).toLowerCase().indexOf(q)<0)return;
+    if(q&&(x.n+" "+x.b+" "+x.f+" "+(x.use||"")+" "+(x.state||"")).toLowerCase().indexOf(q)<0)return;
     n++;
-    h+='<tr class="go'+(x.scope==="state"?" sel":"")+'" data-id="'+esc(x.id)+'"><td><a href="#/exam/'+esc(x.id)+'"><b>'+esc(x.n)+'</b></a><br><span class="mute">'+esc(x.b)+"</span></td><td>"+scopeTag(x)+"</td><td>"+esc(x.f)+"</td><td>"+esc(x.reg)+"</td><td>"+esc(x.ex)+"</td><td>"+esc(x.m)+"</td><td>"+tag(s.t,tagCls(s.k))+" "+confTag(x.conf)+"</td></tr>";
+    h+='<tr class="go'+(x.scope==="state"?" sel":"")+'" data-id="'+esc(x.id)+'"><td><a href="#/exam/'+esc(x.id)+'"><b>'+esc(x.n)+'</b></a><br><span class="mute">'+esc(x.b)+"</span></td><td>"+scopeTag(x)+"</td><td>"+meant(x)+"</td><td>"+esc(x.reg)+"</td><td>"+esc(x.ex)+"</td><td>"+esc(x.m)+"</td><td>"+tag(s.t,tagCls(s.k))+" "+confTag(x.conf)+"</td></tr>";
   });
   tb.innerHTML=h||'<tr><td colspan="7">No exam matches. Clear a filter.</td></tr>';
   $("count").textContent=plural(n,"exam")+" shown.";
@@ -175,12 +174,12 @@ function beforePage(){
     {l:"Forms to file first",v:String(apply.length),s:"close before the boards",bad:apply.length>0}
   ])+'<p class="mute sp12">'+esc(B.note)+"</p>");
   h+=band("<h2>Exams held before the boards</h2><p class=\"mute\">Your workbook's list: NIT (JEE Main), UCEED, CLAT, NLU Delhi (AILET), NIFT. NID DAT prelims and SLAT also fall here.</p>"+
-    '<div class="scroll sp12"><table><thead><tr><th>Exam date</th><th>Exam</th><th>Scope</th><th>Mode</th><th>Status</th></tr></thead><tbody>'+held.map(function(i){
-      return '<tr class="go'+(i.x.scope==="state"?" sel":"")+'" data-id="'+esc(i.x.id)+'"><td class="n" style="text-align:left">'+(i.x.e?esc(fmt(i.x.e)):"")+"</td><td>"+exLink(i.x)+'<br><span class="mute">'+esc(i.x.f)+"</span></td><td>"+scopeTag(i.x)+"</td><td>"+esc(i.x.m)+"</td><td>"+tag(i.s.t,tagCls(i.s.k))+"</td></tr>";
+    '<div class="scroll sp12"><table><thead><tr><th>Exam date</th><th>Exam</th><th>Scope</th><th>Meant for</th><th>Mode</th><th>Status</th></tr></thead><tbody>'+held.map(function(i){
+      return '<tr class="go'+(i.x.scope==="state"?" sel":"")+'" data-id="'+esc(i.x.id)+'"><td class="n" style="text-align:left">'+(i.x.e?esc(fmt(i.x.e)):"")+"</td><td>"+exLink(i.x)+"</td><td>"+scopeTag(i.x)+"</td><td>"+meant(i.x)+"</td><td>"+esc(i.x.m)+"</td><td>"+tag(i.s.t,tagCls(i.s.k))+"</td></tr>";
     }).join("")+"</tbody></table></div>");
   h+=band("<h2>Forms to file before the boards</h2><p class=\"mute\">The exam is after the boards, but registration closes before "+esc(fmt(B.start))+". Dates marked Expected are projections.</p>"+
-    (apply.length?'<div class="scroll sp12"><table><thead><tr><th>Registration closes</th><th>Exam</th><th>Scope</th><th>Exam date</th><th>Status</th></tr></thead><tbody>'+apply.map(function(i){
-      return '<tr class="go'+(i.x.scope==="state"?" sel":"")+'" data-id="'+esc(i.x.id)+'"><td>'+esc(fmt(i.x.c))+(i.x.approx?" "+tag("Expected"):"")+"</td><td>"+exLink(i.x)+"</td><td>"+scopeTag(i.x)+"</td><td>"+esc(i.x.ex)+"</td><td>"+tag(i.s.t,tagCls(i.s.k))+"</td></tr>";
+    (apply.length?'<div class="scroll sp12"><table><thead><tr><th>Registration closes</th><th>Exam</th><th>Scope</th><th>Meant for</th><th>Exam date</th><th>Status</th></tr></thead><tbody>'+apply.map(function(i){
+      return '<tr class="go'+(i.x.scope==="state"?" sel":"")+'" data-id="'+esc(i.x.id)+'"><td>'+esc(fmt(i.x.c))+(i.x.approx?" "+tag("Expected"):"")+"</td><td>"+exLink(i.x)+"</td><td>"+scopeTag(i.x)+"</td><td>"+meant(i.x)+"</td><td>"+esc(i.x.ex)+"</td><td>"+tag(i.s.t,tagCls(i.s.k))+"</td></tr>";
     }).join("")+"</tbody></table></div>":'<p class="sp12">Nothing is waiting.</p>'));
   h+=footer();
   $("app").innerHTML=h;wire();
@@ -188,72 +187,122 @@ function beforePage(){
 
 /* ---------- 3. statistics ---------- */
 function statsPage(){
-  var S=D.stats,se=S.seats;
-  var neet=S.tables[0].rows,nl=neet[neet.length-1],ja=S.tables[2].rows,jl=ja.filter(function(r){return r.y==="2025"})[0];
-  var h=header("Statistics","How many students sit NEET, JEE Main and JEE Advanced, last five years, and how that looks in each state.","stats");
-  var perGovt=nl.appeared/se.mbbs_govt,perAll=nl.appeared/se.mbbs_total,perIit=jl.appeared/se.iit_seats;
-  h+=band("<h2>Competition at a glance</h2>"+'<div class="sp12">'+statGrid([
-    {l:"NEET UG "+nl.y+", appeared",v:IN(nl.appeared),s:"of "+IN(nl.registered)+" registered"},
-    {l:"MBBS seats "+se.mbbs_year,v:IN(se.mbbs_total),s:IN(se.mbbs_govt)+" in government colleges"},
-    {l:"Per government MBBS seat",v:"about "+Math.round(perGovt),s:"about "+Math.round(perAll)+" per seat counting private"},
-    {l:"JEE Advanced "+jl.y+", appeared",v:IN(jl.appeared),s:IN(se.iit_seats)+" IIT seats, about "+Math.round(perIit)+" per seat"}
-  ],4)+'</div><p class="mute sp12">NEET candidates also compete for BDS, AYUSH, nursing and veterinary seats, so these ratios are a rough guide to competition, not the chance of getting a seat.</p>');
-  h+=band("<h2>By state</h2><p class=\"mute\">NEET UG "+D.states.year+" registrations, appearances and qualifiers for each state, with the state's own entrance exams.</p>"+
+  var h=header("Statistics","How many students sit NEET, JEE Main and JEE Advanced each year, how many seats there are, and how that looks in each state.","stats");
+  var yrs=D.stats.tables[0].rows.map(function(r){return r.y});
+  h+=band("<h2>Competition in a chosen year</h2><p class=\"mute\">Pick the exam year. Seats are those for admission after that year's exams (MBBS seats for the following academic session, JoSAA seats for the same year).</p>"+
+    '<div class="set sp12"><label>Exam year<select id="yrSel">'+opt(yrs.slice().reverse().map(function(y){return[y,y]}),SS.year)+"</select></label></div>"+
+    '<div id="glance" class="sp24"></div>');
+  h+=band(glossary());
+  h+=band(neetBlock());
+  h+=band(jeeBlock());
+  h+=band("<h2>By state</h2><p class=\"mute\">NEET UG, 2025 and 2026, for one state, with that state's own entrance exams.</p>"+
     '<div class="set sp12"><label>State<select id="sState">'+opt(D.states.rows.filter(function(r){return r.s.indexOf("Others")<0}).map(function(r){return[r.s,r.s]}),SS.state)+"</select></label></div>"+
     '<div id="stateOut" class="sp24"></div>');
-  h+=band("<h2>All states</h2>"+allStatesTable());
-  var tabs="<h2>Year by year, all India</h2>";
-  S.tables.forEach(function(t){
-    var max=0;t.rows.forEach(function(r){if(r[t.bar]>max)max=r[t.bar]});
-    tabs+='<h2 class="sp24" style="font-size:18px">'+esc(t.title)+"</h2>";
-    tabs+='<div class="scroll sp12"><table><thead><tr><th>Year</th>'+t.cols.map(function(c){return '<th style="text-align:right">'+esc(c[1])+"</th>"}).join("")+'<th class="barcol"><span class="mute">'+esc(t.cols.filter(function(c){return c[0]===t.bar})[0][1])+"</span></th></tr></thead><tbody>"+
-      t.rows.map(function(r){
-        var w=max?Math.max(2,Math.round(100*(r[t.bar]||0)/max)):0;
-        return "<tr><td>"+esc(r.lab||r.y)+"</td>"+t.cols.map(function(c){return '<td class="n">'+IN(r[c[0]])+"</td>"}).join("")+'<td class="barcol"><span class="cell-bar" style="width:'+w+'%" aria-hidden="true"></span></td></tr>';
-      }).join("")+"</tbody></table></div>";
-    tabs+='<p class="mute sp12">'+esc(t.note)+'</p><p class="src">Sources: '+t.src.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+"</a>"}).join("")+"</p>";
-  });
-  tabs+='<p class="src">Seat counts: '+esc(se.mbbs_src)+"; "+esc(se.iit_src)+". Sources disagree on MBBS totals for earlier years, so only the latest matrix is used.</p>";
-  h+=band(tabs);
+  h+=band("<h2>All states</h2><div class=\"set sp12\"><label>Year<select id=\"aYear\">"+opt(D.states.years.slice().reverse().map(function(y){return[y,"NEET UG "+y]}),SS.ayear)+"</select></label></div><div id=\"allStates\"></div>");
   h+=footer();
   $("app").innerHTML=h;wire();
+  $("yrSel").onchange=function(){SS.year=this.value;glance()};
   $("sState").onchange=function(){SS.state=this.value;stateOut()};
-  stateOut();
+  $("aYear").onchange=function(){SS.ayear=this.value;allStates()};
+  glance();stateOut();allStates();
+}
+function glossary(){
+  return "<h2>What the words mean</h2>"+kv([
+    ["Registered","Filled in the application form and paid. Not everyone who registers sits the exam."],
+    ["Appeared","Actually sat the exam. For JEE Advanced, sat both papers."],
+    ["Qualified","Scored at or above the exam's cut-off. For NEET this means eligible for counselling. It does not mean a seat was won."],
+    ["Qualified of appeared","Qualified divided by appeared: roughly how many in every 100 test-takers cleared the cut-off."],
+    ["Seats per candidate","Appeared divided by seats. It shows how crowded the race is, not a student's chance, because many candidates are also after other courses."]
+  ]);
+}
+function srow(list,y){var r=null;list.forEach(function(x){if(x.y===y)r=x});return r}
+function glance(){
+  var y=SS.year,S=D.stats,neet=srow(S.tables[0].rows,y),jm=srow(S.tables[1].rows,y),ja=srow(S.tables[2].rows,y);
+  var mb=srow(S.seats.mbbs.rows,y),jo=srow(S.seats.josaa.rows,y);
+  var jt=jo.iit+jo.nit+jo.iiit+jo.gfti;
+  var h='<h2 style="font-size:18px">NEET UG '+esc(y)+" and MBBS seats "+esc(mb.season)+"</h2>"+'<div class="sp12">'+statGrid([
+    {l:"NEET UG "+y+", appeared",v:IN(neet.appeared),s:"of "+IN(neet.registered)+" registered"},
+    {l:"MBBS seats "+mb.season+", all",v:IN(mb.total),s:(mb.govt?(mb.approx?"about ":"")+IN(mb.govt)+" government":"")+(mb.pvt?", "+IN(mb.pvt)+" private":"")},
+    {l:"Appeared per MBBS seat",v:"about "+Math.round(neet.appeared/mb.total),s:"counting every MBBS seat"},
+    {l:"Appeared per government seat",v:mb.govt?"about "+Math.round(neet.appeared/mb.govt):"\u2014",s:mb.govt?"government colleges only":"no split found"}
+  ],4)+"</div>";
+  h+='<h2 class="sp24" style="font-size:18px">JEE '+esc(y)+" and JoSAA seats "+esc(y)+'</h2><div class="sp12">'+statGrid([
+    {l:"JEE Main "+y+", registered",v:IN(jm.registered),s:"each student counted once"},
+    {l:"JEE Advanced "+y+", appeared",v:IN(ja.appeared),s:IN(ja.qualified)+" qualified"},
+    {l:"JoSAA seats "+y+", all",v:IN(jt),s:"IIT "+IN(jo.iit)+", NIT "+IN(jo.nit)+", IIIT "+IN(jo.iiit)+", GFTI "+IN(jo.gfti)},
+    {l:"JEE Advanced appeared per IIT seat",v:"about "+Math.round(ja.appeared/jo.iit),s:IN(jo.iit)+" IIT seats"}
+  ],4)+"</div>";
+  $("glance").innerHTML=h;
+}
+function seatSrc(t){return '<p class="mute sp12">'+esc(t.note)+'</p><p class="src">Sources: '+t.src.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+"</a>"}).join("")+"</p>"}
+function candTable(t){
+  var max=0;t.rows.forEach(function(r){if(r[t.bar]>max)max=r[t.bar]});
+  return '<div class="scroll sp12"><table><thead><tr><th>Year</th>'+t.cols.map(function(c){return '<th style="text-align:right">'+esc(c[1])+"</th>"}).join("")+'<th class="barcol"><span class="mute">'+esc(t.cols.filter(function(c){return c[0]===t.bar})[0][1])+"</span></th></tr></thead><tbody>"+
+    t.rows.map(function(r){
+      var w=max?Math.max(2,Math.round(100*(r[t.bar]||0)/max)):0;
+      return "<tr><td>"+esc(r.lab||r.y)+"</td>"+t.cols.map(function(c){return '<td class="n">'+IN(r[c[0]])+"</td>"}).join("")+'<td class="barcol"><span class="cell-bar" style="width:'+w+'%" aria-hidden="true"></span></td></tr>';
+    }).join("")+"</tbody></table></div>"+
+    '<p class="mute sp12">'+esc(t.note)+'</p><p class="src">Sources: '+t.src.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener"><span>'+esc(s[0])+"</span></a>"}).join("")+"</p>";
+}
+function neetBlock(){
+  var S=D.stats,t=S.tables[0],m=S.seats.mbbs;
+  var h="<h2>NEET UG and MBBS seats, 2022 to 2026</h2>"+'<h2 class="sp24" style="font-size:18px">Candidates by year</h2>'+candTable(t);
+  h+='<h2 class="sp24" style="font-size:18px">MBBS seats and competition by year</h2>'+
+   '<div class="scroll sp12"><table><thead><tr><th>NEET year</th><th>Seat session</th><th style="text-align:right">Appeared</th><th style="text-align:right">All MBBS seats</th><th style="text-align:right">Government</th><th style="text-align:right">Private</th><th style="text-align:right">Appeared per seat (all)</th><th style="text-align:right">Appeared per government seat</th></tr></thead><tbody>'+
+   m.rows.map(function(r){var a=srow(t.rows,r.y).appeared;
+     return "<tr><td>"+esc(r.y)+"</td><td>"+esc(r.season)+'</td><td class="n">'+IN(a)+'</td><td class="n">'+IN(r.total)+'</td><td class="n">'+(r.govt?(r.approx?"~":"")+IN(r.govt):"\u2014")+'</td><td class="n">'+IN(r.pvt)+'</td><td class="n">'+Math.round(a/r.total)+'</td><td class="n">'+(r.govt?Math.round(a/r.govt):"\u2014")+"</td></tr>";
+   }).join("")+"</tbody></table></div>"+seatSrc(m);
+  return h;
+}
+function jeeBlock(){
+  var S=D.stats,jm=S.tables[1],ja=S.tables[2],jo=S.seats.josaa;
+  var h="<h2>JEE Main, JEE Advanced and IIT, NIT, IIIT seats, 2022 to 2026</h2>"+'<h2 class="sp24" style="font-size:18px">JEE Main candidates by year</h2>'+candTable(jm)+'<h2 class="sp24" style="font-size:18px">JEE Advanced candidates by year</h2>'+candTable(ja);
+  h+='<h2 class="sp24" style="font-size:18px">Seats through JoSAA by year</h2>'+
+   '<div class="scroll sp12"><table><thead><tr><th>Year</th><th style="text-align:right">IIT</th><th style="text-align:right">NIT</th><th style="text-align:right">IIIT</th><th style="text-align:right">GFTI</th><th style="text-align:right">All JoSAA seats</th><th style="text-align:right">JEE Main registered per seat</th><th style="text-align:right">JEE Advanced appeared per IIT seat</th></tr></thead><tbody>'+
+   jo.rows.map(function(r){var tot=r.iit+r.nit+r.iiit+r.gfti,m=srow(jm.rows,r.y).registered,a=srow(ja.rows,r.y).appeared;
+     return "<tr><td>"+esc(r.y)+'</td><td class="n">'+IN(r.iit)+'</td><td class="n">'+IN(r.nit)+'</td><td class="n">'+IN(r.iiit)+'</td><td class="n">'+IN(r.gfti)+'</td><td class="n">'+IN(tot)+'</td><td class="n">'+(Math.round(10*m/tot)/10)+'</td><td class="n">'+(Math.round(10*a/r.iit)/10)+"</td></tr>";
+   }).join("")+"</tbody></table></div>"+seatSrc(jo);
+  return h;
 }
 function stateRow(name){var r=null;D.states.rows.forEach(function(x){if(x.s===name)r=x});return r}
+function sum(year,i){var t=0;D.states.rows.forEach(function(x){t+=x.y[year][i]});return t}
 function stateOut(){
-  var r=stateRow(SS.state),T=D.states.rows.filter(function(x){return x.s.indexOf("Others")<0}),tot={reg:0,app:0,qual:0};
-  D.states.rows.forEach(function(x){tot.reg+=x.reg;tot.app+=x.app;tot.qual+=x.qual});
-  var rank=T.slice().sort(function(a,b){return b.reg-a.reg}).map(function(x){return x.s}).indexOf(SS.state)+1;
-  var chg=r.reg25?Math.round(1000*(r.reg-r.reg25)/r.reg25)/10:0;
-  var h=statGrid([
-    {l:"NEET UG "+D.states.year+", registered",v:IN(r.reg),s:"rank "+rank+" of "+T.length+", "+PCT(r.reg,tot.reg)+" of India"},
-    {l:"Appeared",v:IN(r.app),s:PCT(r.app,r.reg)+" of those registered"},
-    {l:"Qualified",v:IN(r.qual),s:PCT(r.qual,r.app)+" of those who appeared"},
-    {l:"Change in registrations",v:(chg>0?"+":"")+chg+"%",s:"from "+IN(r.reg25)+" in 2025"}
-  ],4);
+  var r=stateRow(SS.state),T=D.states.rows.filter(function(x){return x.s.indexOf("Others")<0});
+  var y1="2025",y2="2026",a=r.y[y1],b=r.y[y2];
+  var rank=T.slice().sort(function(p,q){return q.y[y2][0]-p.y[y2][0]}).map(function(x){return x.s}).indexOf(SS.state)+1;
+  function chg(p,q){return p?((q>=p?"+":"")+(Math.round(1000*(q-p)/p)/10)+"%"):"\u2014"}
+  var rows2=[
+    ["Registered","Filled in the NEET UG form",IN(a[0]),IN(b[0]),chg(a[0],b[0])],
+    ["Appeared","Sat the exam",IN(a[1]),IN(b[1]),chg(a[1],b[1])],
+    ["Qualified","Scored at or above the cut-off; eligible for counselling, not a seat",IN(a[2]),IN(b[2]),chg(a[2],b[2])],
+    ["Qualified of appeared","Qualified divided by appeared",PCT(a[2],a[1]),PCT(b[2],b[1]),""],
+    ["Share of India, registered","This state's share of all registrations",PCT(a[0],sum(y1,0)),PCT(b[0],sum(y2,0)),""]
+  ];
+  var h='<p class="sp12"><b>'+esc(SS.state)+"</b> ranks "+rank+" of "+T.length+" states and UTs by NEET UG "+y2+" registrations.</p>"+
+   '<div class="scroll sp12"><table><thead><tr><th>Measure</th><th>What it means</th><th style="text-align:right">NEET UG '+y1+'</th><th style="text-align:right">NEET UG '+y2+'</th><th style="text-align:right">Change</th></tr></thead><tbody>'+
+   rows2.map(function(r){return "<tr><td><b>"+esc(r[0])+'</b></td><td class="mute">'+esc(r[1])+'</td><td class="n">'+r[2]+'</td><td class="n">'+r[3]+'</td><td class="n">'+r[4]+"</td></tr>"}).join("")+"</tbody></table></div>";
   var st=D.exams.filter(function(x){return x.scope==="state"&&x.state===SS.state});
   h+='<h2 class="sp24" style="font-size:18px">Entrance exams from '+esc(SS.state)+"</h2>";
   if(st.length){
-    h+='<div class="scroll sp12"><table><thead><tr><th>Exam</th><th>Field</th><th>Registration</th><th>Exam date</th><th>Status</th></tr></thead><tbody>'+st.map(function(x){var s=status(x);
-      return '<tr class="go sel" data-id="'+esc(x.id)+'"><td>'+exLink(x)+'<br><span class="mute">'+esc(x.b)+"</span></td><td>"+esc(x.f)+"</td><td>"+esc(x.reg)+"</td><td>"+esc(x.ex)+"</td><td>"+tag(s.t,tagCls(s.k))+"</td></tr>";
+    h+='<div class="scroll sp12"><table><thead><tr><th>Exam</th><th>Meant for</th><th>Registration</th><th>Exam date</th><th>Status</th></tr></thead><tbody>'+st.map(function(x){var s=status(x);
+      return '<tr class="go sel" data-id="'+esc(x.id)+'"><td>'+exLink(x)+'<br><span class="mute">'+esc(x.b)+"</span></td><td>"+meant(x)+"</td><td>"+esc(x.reg)+"</td><td>"+esc(x.ex)+"</td><td>"+tag(s.t,tagCls(s.k))+"</td></tr>";
     }).join("")+"</tbody></table></div>";
   }else{
-    h+='<p class="sp12">No state-level exam from '+esc(SS.state)+" is on the list yet. Its students use the all-India exams on the Exams page. State CETs still to research are listed there.</p>";
+    h+='<p class="sp12">No state-level exam from '+esc(SS.state)+" is on the list yet. Its students use the all-India exams on the Exams page.</p>";
   }
   h+='<p class="mute sp12">All-India exams (NEET, JEE, CUET and the rest) are open to students from every state.</p>';
   $("stateOut").innerHTML=h;wire();
 }
-function allStatesTable(){
-  var T=D.states.rows.slice().sort(function(a,b){return b.reg-a.reg}),max=T[0].reg;
-  var h='<div class="scroll sp12"><table><thead><tr><th>State</th><th style="text-align:right">Registered</th><th style="text-align:right">Appeared</th><th style="text-align:right">Qualified</th><th style="text-align:right">Qualified of appeared</th><th class="barcol"><span class="mute">Registered</span></th></tr></thead><tbody>';
-  T.forEach(function(r){
-    h+="<tr><td>"+esc(r.s)+'</td><td class="n">'+IN(r.reg)+'</td><td class="n">'+IN(r.app)+'</td><td class="n">'+IN(r.qual)+'</td><td class="n">'+PCT(r.qual,r.app)+'</td><td class="barcol"><span class="cell-bar" style="width:'+Math.max(2,Math.round(100*r.reg/max))+'%" aria-hidden="true"></span></td></tr>';
+function allStates(){
+  var y=SS.ayear,T=D.states.rows.slice().sort(function(a,b){return b.y[y][0]-a.y[y][0]}),max=T[0].y[y][0];
+  var h='<div class="scroll sp12"><table><thead><tr><th>State</th><th style="text-align:right">Registered '+y+'</th><th style="text-align:right">Appeared '+y+'</th><th style="text-align:right">Qualified '+y+'</th><th style="text-align:right">Qualified of appeared</th><th class="barcol"><span class="mute">Registered</span></th></tr></thead><tbody>';
+  T.forEach(function(r){var v=r.y[y];
+    h+="<tr><td>"+esc(r.s)+'</td><td class="n">'+IN(v[0])+'</td><td class="n">'+IN(v[1])+'</td><td class="n">'+IN(v[2])+'</td><td class="n">'+PCT(v[2],v[1])+'</td><td class="barcol"><span class="cell-bar" style="width:'+Math.max(2,Math.round(100*v[0]/max))+'%" aria-hidden="true"></span></td></tr>';
   });
   h+="</tbody></table></div>";
-  h+='<p class="mute sp12">'+esc(D.states.note)+" The state rows add up to the national totals. State-wise JEE Main candidate counts were not in the sources I checked (NTA publishes state-wise toppers, not candidate volumes), so only NEET is shown by state.</p>";
+  h+='<p class="mute sp12">'+esc(D.states.note)+" The state rows add up to the national totals. State-wise JEE Main candidate counts were not in the sources I checked (NTA publishes state-wise toppers, not candidate volumes).</p>";
   h+='<p class="src">Sources: '+D.states.src.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+"</a>"}).join("")+"</p>";
-  return h;
+  $("allStates").innerHTML=h;
 }
 
 /* ---------- 4. which route fits ---------- */

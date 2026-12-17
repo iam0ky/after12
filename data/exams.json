@@ -55,7 +55,11 @@
   ],
   "bio": 0,
   "id": "nda-and-na-i-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Defence: Army, Navy and Air Force wings of the NDA"
  },
  {
   "n": "NDA and NA (II) 2027",
@@ -101,7 +105,11 @@
   ],
   "bio": 0,
   "id": "nda-and-na-ii-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Defence: Army, Navy and Air Force wings of the NDA"
  },
  {
   "n": "JEE Main 2027, Session 1",
@@ -203,7 +211,11 @@
   ],
   "bio": 0,
   "id": "jee-main-2027-session-1",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "B.E./B.Tech at NITs, IIITs and others; B.Arch and B.Planning; also the gate to JEE Advanced"
  },
  {
   "n": "JEE Main 2027, Session 2",
@@ -309,7 +321,11 @@
   ],
   "bio": 0,
   "id": "jee-main-2027-session-2",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "B.E./B.Tech at NITs, IIITs and others; B.Arch and B.Planning; also the gate to JEE Advanced"
  },
  {
   "n": "JEE Advanced 2027",
@@ -364,7 +380,11 @@
   ],
   "bio": 0,
   "id": "jee-advanced-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "B.Tech and dual degrees at the 23 IITs"
  },
  {
   "n": "BITSAT 2027",
@@ -404,7 +424,11 @@
   ],
   "bio": 0,
   "id": "bitsat-2027",
-  "scope": "uni"
+  "scope": "uni",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "B.E. and B.Tech at the BITS campuses"
  },
  {
   "n": "VITEEE 2027",
@@ -454,7 +478,11 @@
    ]
   ],
   "id": "viteee-2027",
-  "scope": "uni"
+  "scope": "uni",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "B.Tech at VIT campuses"
  },
  {
   "n": "MET (Manipal) 2027",
@@ -494,7 +522,11 @@
   ],
   "bio": 0,
   "id": "met-manipal-2027",
-  "scope": "uni"
+  "scope": "uni",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "Engineering and other programmes at Manipal (MAHE)"
  },
  {
   "n": "SRMJEEE 2027",
@@ -526,7 +558,11 @@
   ],
   "bio": 0,
   "id": "srmjeee-2027",
-  "scope": "uni"
+  "scope": "uni",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "B.Tech at SRM"
  },
  {
   "n": "KCET 2027",
@@ -587,7 +623,12 @@
   ],
   "id": "kcet-2027",
   "scope": "state",
-  "state": "Karnataka"
+  "state": "Karnataka",
+  "cats": [
+   "Engineering",
+   "Other"
+  ],
+  "use": "Karnataka: engineering, agriculture, veterinary, pharmacy, nursing and allied health. MBBS and BDS use NEET."
  },
  {
   "n": "COMEDK UGET 2027",
@@ -628,7 +669,11 @@
   "bio": 0,
   "id": "comedk-uget-2027",
   "scope": "state",
-  "state": "Karnataka"
+  "state": "Karnataka",
+  "cats": [
+   "Engineering"
+  ],
+  "use": "Private engineering and B.Arch seats in Karnataka"
  },
  {
   "n": "NEET UG 2027",
@@ -681,7 +726,11 @@
    ]
   ],
   "id": "neet-ug-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Medical"
+  ],
+  "use": "MBBS, BDS and AYUSH; BVSc and nursing in many states"
  },
  {
   "n": "CUET UG 2027",
@@ -721,7 +770,11 @@
    ]
   ],
   "id": "cuet-ug-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Central and other universities: science, commerce and humanities"
  },
  {
   "n": "CLAT 2027",
@@ -769,7 +822,11 @@
   ],
   "bio": 0,
   "id": "clat-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Law: 5-year integrated programmes at National Law Universities"
  },
  {
   "n": "AILET 2027",
@@ -805,7 +862,11 @@
   ],
   "bio": 0,
   "id": "ailet-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Law: 5-year BA LLB at NLU Delhi"
  },
  {
   "n": "SLAT 2027",
@@ -854,7 +915,11 @@
   ],
   "bio": 0,
   "id": "slat-2027",
-  "scope": "uni"
+  "scope": "uni",
+  "cats": [
+   "Other"
+  ],
+  "use": "Law: BA LLB and BBA LLB at Symbiosis"
  },
  {
   "n": "SET 2027 (Symbiosis)",
@@ -885,7 +950,11 @@
   ],
   "bio": 0,
   "id": "set-2027-symbiosis",
-  "scope": "uni"
+  "scope": "uni",
+  "cats": [
+   "Other"
+  ],
+  "use": "Symbiosis undergraduate programmes"
  },
  {
   "n": "IPMAT Indore 2027",
@@ -927,7 +996,11 @@
   ],
   "bio": 0,
   "id": "ipmat-indore-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Management: 5-year integrated programme at IIM Indore"
  },
  {
   "n": "IPMAT Rohtak 2027",
@@ -954,7 +1027,11 @@
   ],
   "bio": 0,
   "id": "ipmat-rohtak-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Management: 5-year integrated programme at IIM Rohtak"
  },
  {
   "n": "JIPMAT 2027",
@@ -983,7 +1060,11 @@
   ],
   "bio": 0,
   "id": "jipmat-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Management: 5-year integrated programme at IIM Jammu and IIM Bodh Gaya"
  },
  {
   "n": "UCEED 2027",
@@ -1025,7 +1106,11 @@
   ],
   "bio": 0,
   "id": "uceed-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Design: B.Des at IITs and IIITDM Jabalpur"
  },
  {
   "n": "NIFT 2027",
@@ -1067,7 +1152,11 @@
   ],
   "bio": 0,
   "id": "nift-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Design and fashion: B.Des and B.FTech"
  },
  {
   "n": "NID DAT 2027 (B.Des)",
@@ -1112,7 +1201,11 @@
   ],
   "bio": 0,
   "id": "nid-dat-2027-b-des",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Design: B.Des at NID"
  },
  {
   "n": "IISER IAT 2027",
@@ -1163,7 +1256,11 @@
    ]
   ],
   "id": "iiser-iat-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Science research: BS-MS at the IISERs"
  },
  {
   "n": "NEST 2027",
@@ -1191,7 +1288,11 @@
    ]
   ],
   "id": "nest-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Science research: BS-MS at NISER and UM-DAE CEBS"
  },
  {
   "n": "MHT CET 2027 (PCB group)",
@@ -1236,7 +1337,11 @@
   ],
   "id": "mht-cet-2027-pcb-group",
   "scope": "state",
-  "state": "Maharashtra"
+  "state": "Maharashtra",
+  "cats": [
+   "Other"
+  ],
+  "use": "Maharashtra: pharmacy, agriculture and allied courses. MBBS and BDS use NEET."
  },
  {
   "n": "KEAM 2027 (Kerala)",
@@ -1273,7 +1378,12 @@
   ],
   "id": "keam-2027-kerala",
   "scope": "state",
-  "state": "Kerala"
+  "state": "Kerala",
+  "cats": [
+   "Engineering",
+   "Other"
+  ],
+  "use": "Kerala: engineering, architecture and pharmacy. Medical seats use NEET."
  },
  {
   "n": "AP EAPCET 2027",
@@ -1314,7 +1424,12 @@
   ],
   "id": "ap-eapcet-2027",
   "scope": "state",
-  "state": "Andhra Pradesh"
+  "state": "Andhra Pradesh",
+  "cats": [
+   "Engineering",
+   "Other"
+  ],
+  "use": "Andhra Pradesh: engineering, agriculture and pharmacy. Medical seats use NEET."
  },
  {
   "n": "TS EAPCET 2027 (Telangana)",
@@ -1355,7 +1470,12 @@
   ],
   "id": "ts-eapcet-2027-telangana",
   "scope": "state",
-  "state": "Telangana"
+  "state": "Telangana",
+  "cats": [
+   "Engineering",
+   "Other"
+  ],
+  "use": "Telangana: engineering, agriculture and pharmacy. Medical seats use NEET."
  },
  {
   "n": "IISc BS (Research) 2027",
@@ -1388,7 +1508,11 @@
    ]
   ],
   "id": "iisc-bs-research-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Science research: 4-year BS at IISc (needs Maths in Class 12)"
  },
  {
   "n": "ICAR UG via CUET 2027",
@@ -1421,6 +1545,10 @@
    ]
   ],
   "id": "icar-ug-via-cuet-2027",
-  "scope": "india"
+  "scope": "india",
+  "cats": [
+   "Other"
+  ],
+  "use": "Agriculture, horticulture and fisheries"
  }
 ]

@@ -1,12 +1,137 @@
 {
  "seats": {
-  "mbbs_total": 136939,
-  "mbbs_govt": 63296,
-  "mbbs_year": "2026-27",
-  "mbbs_src": "NMC seat matrix as reported by Physics Wallah and Deccan Herald",
-  "iit_seats": 18000,
-  "iit_year": 2025,
-  "iit_src": "Shiksha, 23 IITs, about 18,000 seats"
+  "mbbs": {
+   "cols": [
+    [
+     "total",
+     "All MBBS seats"
+    ],
+    [
+     "govt",
+     "Government"
+    ],
+    [
+     "pvt",
+     "Private"
+    ]
+   ],
+   "rows": [
+    {
+     "y": "2022",
+     "season": "2022-23",
+     "total": 99463,
+     "govt": 48212,
+     "pvt": null,
+     "approx": true
+    },
+    {
+     "y": "2023",
+     "season": "2023-24",
+     "total": 109115,
+     "govt": 55880,
+     "pvt": null,
+     "approx": true
+    },
+    {
+     "y": "2024",
+     "season": "2024-25",
+     "total": 117756,
+     "govt": 60485,
+     "pvt": 57265
+    },
+    {
+     "y": "2025",
+     "season": "2025-26",
+     "total": 128976,
+     "govt": 62807,
+     "pvt": 60893
+    },
+    {
+     "y": "2026",
+     "season": "2026-27",
+     "total": 139489,
+     "govt": 63296,
+     "pvt": 73643
+    }
+   ],
+   "note": "All MBBS seats are the Health Ministry's yearly totals. Government and private come from NMC seat matrices and may not add up to the total (the 2026-27 matrix sums to 1,36,939 against the Ministry's 1,39,489; the reason is not explained in the sources). Government figures for 2022-23 and 2023-24 are from one portal and approximate; I found no reliable private split for those two years.",
+   "src": [
+    [
+     "Medical Dialogues, Health Ministry reply",
+     "https://medicaldialogues.in/news/education/139489-mbbs-seats-in-india-47886-added-in-the-last-5-years-health-ministry-177219"
+    ],
+    [
+     "Ensure Education, NMC matrix 2024-25 and 2025-26",
+     "https://www.ensureeducation.com/blog/total-government-mbbs-seats-in-india-2026-state-wise-mbbs-seat-matrix"
+    ],
+    [
+     "Physics Wallah, NMC matrix 2026",
+     "https://www.pw.live/news/nmc-mbbs-seat-matrix-2026-state-wise-government-private-college-seats-released"
+    ],
+    [
+     "Aakash, government seats 2022-23 and 2023-24",
+     "https://www.aakash.ac.in/blog/total-medical-seats-in-india-for-mbbs-2026/"
+    ]
+   ]
+  },
+  "josaa": {
+   "rows": [
+    {
+     "y": "2022",
+     "iit": 16598,
+     "nit": 23994,
+     "iiit": 7126,
+     "gfti": 6759
+    },
+    {
+     "y": "2023",
+     "iit": 17385,
+     "nit": 23954,
+     "iiit": 7746,
+     "gfti": 8067
+    },
+    {
+     "y": "2024",
+     "iit": 17740,
+     "nit": 24229,
+     "iiit": 8546,
+     "gfti": 9402
+    },
+    {
+     "y": "2025",
+     "iit": 18160,
+     "nit": 24525,
+     "iiit": 9940,
+     "gfti": 10228
+    },
+    {
+     "y": "2026",
+     "iit": 18951,
+     "nit": 25162,
+     "iiit": 11518,
+     "gfti": 11692
+    }
+   ],
+   "note": "JoSAA seat matrix for B.Tech, B.Arch and dual-degree seats, as published each June. IIT 2024 is 17,740 in two sources and 17,760 in another. GFTIs are the other government-funded technical institutes.",
+   "src": [
+    [
+     "Physics Wallah, JoSAA 2022 and 2023",
+     "https://www.pw.live/iit-jee/exams/josaa-seat-matrix-2024"
+    ],
+    [
+     "Shiksha, JoSAA 2026 and 2024",
+     "https://www.shiksha.com/engineering/articles/josaa-seat-matrix-blogId-185060"
+    ],
+    [
+     "Career Point, JoSAA 2025",
+     "https://careerpoint.ac.in/blog/josaa-2025-seat-matrix-released-category-wise-seat-distribution/"
+    ],
+    [
+     "GetMyUni, JoSAA 2024",
+     "https://www.getmyuni.com/exams/josaa-seat-matrix"
+    ]
+   ]
+  }
  },
  "tables": [
   {
