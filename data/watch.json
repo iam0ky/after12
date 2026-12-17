@@ -10,8 +10,9 @@
   "ok": true
  },
  "https://cee.kerala.gov.in": {
+  "changed": "2026-12-17",
   "checked": "2026-12-17",
-  "hash": "493c8ffd564d65f57fd947cd8e8d109edd2a02a5113940c680a703e8a411c1ef",
+  "hash": "f9b172d12cf2a092115358c2d95380e1e327a99d7d86e9fd39b4c7a393a3eeb7",
   "ok": true
  },
  "https://cetcell.mahacet.org": {
@@ -80,8 +81,9 @@
   "ok": true
  },
  "https://neet.nta.nic.in": {
+  "changed": "2026-12-17",
   "checked": "2026-12-17",
-  "hash": "5be4c7aafb4ab5a0269716ce0f406996a5c9cac2554720040cd813b0e928b6a4",
+  "hash": "5ded4b9e7c6fef74ea984994b0b4a8fb458a69a20019424bb37e627920c64e1c",
   "ok": true
  },
  "https://nift.ac.in": {
@@ -100,8 +102,9 @@
   "ok": false
  },
  "https://upsc.gov.in": {
+  "changed": "2026-12-17",
   "checked": "2026-12-17",
-  "hash": "c5f426414e5e57dd593c0372735200f391e5dddd3f43d52c7d43ec6e7231a1cc",
+  "hash": "5a9ec20111bfd55c25aeb95157e885ad4aa166b8743f21946bd90e34931fa7ec",
   "ok": true
  },
  "https://viteee.vit.ac.in": {
