@@ -1,0 +1,75 @@
+{
+ "year": "2026",
+ "total": 2343,
+ "rows": [
+  {
+   "n": "IISER Thiruvananthapuram",
+   "p": "Vithura, Thiruvananthapuram",
+   "s": "Kerala",
+   "prog": "BS-MS",
+   "seats": 320
+  },
+  {
+   "n": "IISER Bhopal",
+   "p": "Bhauri, Bhopal",
+   "s": "Madhya Pradesh",
+   "prog": "BS-MS; B.Tech (engineering sciences, data science and engineering); BS Economic Sciences",
+   "seats": 550
+  },
+  {
+   "n": "IISER Berhampur",
+   "p": "Laudigam, Berhampur",
+   "s": "Odisha",
+   "prog": "BS-MS",
+   "seats": 300
+  },
+  {
+   "n": "IISER Pune",
+   "p": "Pune",
+   "s": "Maharashtra",
+   "prog": "BS-MS",
+   "seats": 288
+  },
+  {
+   "n": "IISER Kolkata",
+   "p": "Mohanpur, Nadia",
+   "s": "West Bengal",
+   "prog": "BS-MS; BS-MS Computational and Data Sciences (30 of the seats)",
+   "seats": 310
+  },
+  {
+   "n": "IISER Mohali",
+   "p": "Sector 81, Mohali",
+   "s": "Punjab",
+   "prog": "BS-MS",
+   "seats": 275
+  },
+  {
+   "n": "IISER Tirupati",
+   "p": "Yerpedu, Tirupati",
+   "s": "Andhra Pradesh",
+   "prog": "BS-MS; BS Economic and Statistical Sciences",
+   "seats": 300
+  }
+ ],
+ "note": "Tentative 2026 seat matrix, including extra (supernumerary) seats. Bhopal's 550 is 300 BS-MS, 195 B.Tech and 55 BS Economic Sciences. Tirupati's 300 is 250 BS-MS and 50 BS Economic and Statistical Sciences. Kolkata's 310 is 280 BS-MS plus 30 in Computational and Data Sciences. Sources give Mohali as 270 or 275; 275 is used here because it is the figure that makes the programme seats add up to 2,343.",
+ "channel": "Since 2024 admission is through one channel only: the State and Central Boards channel, using your IAT rank. The older KVPY and JEE Advanced channels no longer feed the BS-MS seats.",
+ "src": [
+  [
+   "IISER 2026 seat matrix (iiser.in)",
+   "https://iiser.in/iiser-colleges-courses/"
+  ],
+  [
+   "Participating institutes and seats (Shiksha)",
+   "https://www.shiksha.com/science/articles/iiser-aptitude-test-participating-institutes-blogId-190284"
+  ],
+  [
+   "Admission channel (IISER Pune, via IISERConnect)",
+   "https://iiserconnect.com/iiser-admission/"
+  ],
+  [
+   "Bhopal and Tirupati programmes (SciAstra)",
+   "https://www.sciastra.com/blogs/iat-seat-intake-category-wise"
+  ]
+ ]
+}

@@ -513,6 +513,14 @@ function detailPage(x){
       {l:"All MBBS seats (Health Ministry)",v:IN(mb.total),s:"includes AIIMS, JIPMER and similar"}
     ],3)+'<p class="sp12"><a href="#/statistics">See the split state by state and the five-year trend</a></p>');
   }
+  if(x.id==="iiser-iat-2027"){
+    var I=D.iiser;
+    h+=band("<h2>The seven IISERs</h2><p class=\"mute\">"+esc(I.channel)+"</p>"+
+     '<div class="scroll sp12"><table><thead><tr><th>Institute</th><th>Place</th><th>State</th><th>Programmes</th><th style="text-align:right">Seats '+I.year+'</th></tr></thead><tbody>'+
+     I.rows.map(function(r){return "<tr><td>"+esc(r.n)+"</td><td>"+esc(r.p)+"</td><td>"+esc(r.s)+"</td><td>"+esc(r.prog)+'</td><td class="n">'+IN(r.seats)+"</td></tr>"}).join("")+
+     '<tr><td><b>All seven</b></td><td></td><td></td><td></td><td class="n"><b>'+IN(I.total)+"</b></td></tr></tbody></table></div>"+
+     '<p class="mute sp12">'+esc(I.note)+"</p>"+src(I));
+  }
   if(/^jee-(main|advanced)/.test(x.id)){
     var j=D.stats.seats.josaa.rows.filter(function(r){return r.y==="2026"})[0];
     h+=band("<h2>Seats through JoSAA, 2026</h2>"+statGrid([
@@ -544,7 +552,7 @@ function route(){
 function fail(e){
   $("app").innerHTML=band('<div class="err"><b>The data could not be loaded.</b><p class="sp12">Open this page through its web address, not as a file. To test on your computer run <code>python3 -m http.server</code> in this folder and open <code>http://localhost:8000</code>. ('+esc(e&&e.message||e)+")</p></div>");
 }
-var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes"];
+var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser"];
 Promise.all(names.map(function(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(n+".json "+r.status);return r.json()})}))
  .then(function(a){names.forEach(function(n,i){D[n]=a[i]});window.addEventListener("hashchange",route);route()})
  .catch(fail);
