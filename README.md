@@ -29,7 +29,7 @@ The first run records a baseline, so it reports nothing. A page can show as chan
 | `data/careers.json` | Biology-without-Maths career table |
 | `data/colleges.json` | Your college shortlist, grouped by field (`t` = test as written, `ex` = exam page ids to link) |
 | `data/states.json` | NEET UG state-wise registered, appeared, qualified |
-| `data/meta.json` | `researched` date, and the `boards` start date used by the Before the boards page |
+| `data/meta.json` | `researched` date, and `boardList` (each board's start and end dates, used by the Before the boards page) |
 
 Date fields in `exams.json`: `o` registration opens, `c` closes, `e` exam date (ISO `YYYY-MM-DD`). `approx: true` marks projected dates. `scope` is `india`, `state` (add `state`) or `uni`. `conf` is `confirmed`, `partly` or `expected`.
 

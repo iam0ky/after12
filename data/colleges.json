@@ -25,10 +25,12 @@
      "BSc (Hons)"
     ]
    ],
-   "t": [],
+   "t": [
+    "CMI Entrance Exam"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: CMI takes students only through its own entrance exam. The 2027 exam is on 15-05-2027 at 14:00."
   },
   {
    "f": "Science and research",
@@ -44,10 +46,12 @@
      "B.Math (Hons)"
     ]
    ],
-   "t": [],
+   "t": [
+    "ISI Admission Test"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: B.Stat and B.Math (Hons) go through the ISI Admission Test, held in May."
   },
   {
    "f": "Science and research",
@@ -187,40 +191,57 @@
      "MSc, 5-year integrated"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: The 17 five-year integrated programmes use CUET UG scores."
   },
   {
    "f": "Science and research",
    "c": "Pondicherry Central University",
    "loc": "",
    "p": [],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "Write JAM in the 3rd year to help get into an IIT.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Science and research",
    "c": "Central University of Tamil Nadu",
    "loc": "",
    "p": [],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: Opened UG admissions through CUET in 2025."
   },
   {
    "f": "Science and research",
    "c": "Central University of Kerala",
    "loc": "",
    "p": [],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: Began UG admissions through CUET in 2025."
   },
   {
    "f": "Science and research",
@@ -242,7 +263,7 @@
    ],
    "t": [],
    "ex": [],
-   "n": "The last two rows had no college in your sheet; they sit under PSG Tech there. Please confirm.",
+   "n": "The last two rows had no college in your sheet; they sit under PSG Tech there. Please confirm. Test not found. Check the college site.",
    "v": ""
   },
   {
@@ -381,20 +402,28 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "University own entrance test"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Design",
    "c": "Visva Bharati",
    "loc": "",
    "p": [],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Design",
@@ -416,10 +445,13 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "MAH AAC CET (Maharashtra art test)"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Design",
@@ -470,10 +502,14 @@
      ""
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "JEE Main Paper 2"
+   ],
+   "ex": [
+    "jee-main-2027-session-1"
+   ],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: NIT Trichy admits B.Arch through JEE Main Paper 2 (NIT Trichy site)."
   },
   {
    "f": "Architecture and planning",
@@ -485,10 +521,12 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "NATA"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: Thiagarajar takes NATA scores only, not JEE Main Paper 2."
   },
   {
    "f": "Architecture and planning",
@@ -500,10 +538,14 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "NATA",
+    "Maharashtra counselling"
+   ],
    "ex": [],
    "n": "Marked with '?' in your sheet.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Architecture and planning",
@@ -530,10 +572,14 @@
      ""
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "JEE Main Paper 2"
+   ],
+   "ex": [
+    "jee-main-2027-session-1"
+   ],
    "n": "PG is very good.",
-   "v": ""
+   "v": "Checked 17 Dec 2026: SPA Delhi admits B.Arch and B.Plan through JEE Main scores. Some sites also mention NATA, so confirm on the SPA site."
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -545,10 +591,16 @@
      "BA"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG",
+    "Interview"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -560,10 +612,15 @@
      "BA"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -575,10 +632,14 @@
      "BA"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: Hansraj fills seats by CUET UG scores (DU cut-offs are published by CUET)."
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -590,10 +651,13 @@
      "BA"
     ]
    ],
-   "t": [],
+   "t": [
+    "Class 12 merit"
+   ],
    "ex": [],
    "n": "Good for women.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -605,10 +669,13 @@
      "BA"
     ]
    ],
-   "t": [],
+   "t": [
+    "Class 12 merit"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -620,10 +687,15 @@
      "BA"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -635,10 +707,15 @@
      "BA"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CUET UG"
+   ],
+   "ex": [
+    "cuet-ug-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -650,10 +727,13 @@
      "BA"
     ]
    ],
-   "t": [],
+   "t": [
+    "Class 12 merit"
+   ],
    "ex": [],
    "n": "Since 1948.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -680,10 +760,13 @@
      "BSc"
     ]
    ],
-   "t": [],
+   "t": [
+    "Class 12 merit"
+   ],
    "ex": [],
    "n": "Combination of Maths and Stats.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -695,10 +778,13 @@
      "MSc"
     ]
    ],
-   "t": [],
+   "t": [
+    "Class 12 merit"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Economics, actuarial and social sciences",
@@ -751,10 +837,15 @@
      ""
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "ICAR UG via CUET"
+   ],
+   "ex": [
+    "icar-ug-via-cuet-2027"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Agriculture, food and environment",
@@ -785,10 +876,15 @@
      ""
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "ICAR UG via CUET"
+   ],
+   "ex": [
+    "icar-ug-via-cuet-2027"
+   ],
    "n": "Has a branch in Bangalore.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Agriculture, food and environment",
@@ -845,10 +941,15 @@
      ""
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "JEE Main"
+   ],
+   "ex": [
+    "jee-main-2027-session-1"
+   ],
    "n": "",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Management",
@@ -860,10 +961,16 @@
      "10+2, 10+2+3 and 10+2+4 entry points"
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "IPMAT Indore",
+    "IIMK BMS Aptitude Test",
+    "IIMB UG Admission Test"
+   ],
+   "ex": [
+    "ipmat-indore-2027"
+   ],
    "n": "IIM Kozhikode has a BMS (UG). 'How about Indore?' is still open in your sheet.",
-   "v": ""
+   "v": "Checked 17 Dec 2026: IIM Indore uses IPMAT. IIM Kozhikode BMS uses its own aptitude test, and JEE Main above the 80th percentile goes straight to the interview. IIM Bangalore uses its own UG test, CUET UG or JEE Main. IIM Ahmedabad has no formal IPM."
   },
   {
    "f": "Management",
@@ -930,10 +1037,13 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "MH CET Law"
+   ],
    "ex": [],
    "n": "Since 1855.",
-   "v": ""
+   "v": "",
+   "tv": "check"
   },
   {
    "f": "Law",
@@ -960,10 +1070,14 @@
      ""
     ]
    ],
-   "t": [],
-   "ex": [],
+   "t": [
+    "CLAT"
+   ],
+   "ex": [
+    "clat-2027"
+   ],
    "n": "Good law school.",
-   "v": ""
+   "v": "Checked 17 Dec 2026: NALSAR admits through CLAT."
   },
   {
    "f": "Hospitality, teaching, defence and others",
@@ -975,10 +1089,12 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "NCHM JEE"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: IHMs fill BSc (HHA) seats through NCHM JEE counselling. It is not on the Exams page yet."
   },
   {
    "f": "Hospitality, teaching, defence and others",
@@ -990,10 +1106,12 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "NCHM JEE"
+   ],
    "ex": [],
    "n": "IIM pattern.",
-   "v": ""
+   "v": "Checked 17 Dec 2026: NCHMCT runs the NCHM JEE counselling for BSc (HHA)."
   },
   {
    "f": "Hospitality, teaching, defence and others",
@@ -1005,10 +1123,12 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "IHM Aurangabad own test"
+   ],
    "ex": [],
    "n": "Managed by Taj.",
-   "v": ""
+   "v": "Checked 17 Dec 2026: In 2027-28 it runs its own online test, then group discussion and interview. It does not use NCHM JEE. Apply by 30-04-2027."
   },
   {
    "f": "Hospitality, teaching, defence and others",
@@ -1050,10 +1170,13 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "LNIPE entrance test",
+    "Fitness test"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: B.P.Ed goes by an LNIPE entrance test plus a physical test. One site says CUET, so confirm."
   },
   {
    "f": "Hospitality, teaching, defence and others",
@@ -1084,10 +1207,13 @@
      ""
     ]
    ],
-   "t": [],
+   "t": [
+    "IGRUA written test",
+    "Viva and medical"
+   ],
    "ex": [],
    "n": "",
-   "v": ""
+   "v": "Checked 17 Dec 2026: Based on IGRUA's earlier CPL notice (2021-22). Check the current one."
   },
   {
    "f": "Hospitality, teaching, defence and others",
