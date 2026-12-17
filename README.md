@@ -1,0 +1,40 @@
+# Entrance exams after Std 12
+
+A static page (no build step) that lists entrance exams with dates, mode, pattern and marks, plus how many students sit NEET, JEE Main and JEE Advanced each year. Styled with the "Expense Converter UI" design system.
+
+## Put it on GitHub Pages (one time)
+
+1. Create a repository, for example `entrance-exams`, and upload every file in this folder (keep the folder layout).
+2. In the repository: **Settings > Pages > Build and deployment > Source: GitHub Actions**.
+3. **Actions > Daily refresh and deploy > Run workflow**. After a minute the site is live at `https://<your-user>.github.io/<repository>/`.
+
+## What happens every day (6 AM IST)
+
+`.github/workflows/daily.yml` runs `scripts/refresh.py`, which
+
+- stamps `data/meta.json` with the build date,
+- fetches each official page in `data/exams.json` and compares its text with yesterday's (`data/watch.json`),
+- opens a GitHub issue listing any page that changed, then redeploys the site.
+
+It does **not** rewrite exam dates by itself. Official sites change layout and wording, and a wrong date shown with confidence is worse than a late one. When an issue appears, read the page and edit `data/exams.json`. Days left and open or closed status are calculated in the browser, so they are correct every day without any edit.
+
+The first run records a baseline, so it reports nothing. A page can show as changed because of a banner or counter; the issue is a prompt to look, not proof that a date moved.
+
+## Files you edit
+
+| File | What it holds |
+| --- | --- |
+| `data/exams.json` | One entry per exam: dates, mode, pattern rows (`d`), official link (`url`) |
+| `data/stats.json` | Candidate counts by year, seat counts, sources |
+| `data/careers.json` | Biology-without-Maths career table |
+| `data/courses.json` | The course and college shortlist from the workbook |
+| `data/meta.json` | `researched` date shown in the footer |
+
+Date fields in `exams.json`: `o` registration opens, `c` closes, `e` exam date (ISO `YYYY-MM-DD`). `approx: true` marks projected dates. `conf` is `confirmed`, `partly` or `expected`.
+
+## Test on your computer
+
+The page loads its data with `fetch`, so open it through a small server, not by double-clicking:
+
+    python3 -m http.server
+    # then open http://localhost:8000

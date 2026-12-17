@@ -1,0 +1,18 @@
+/* Small additions on top of the design system: layout helpers only, no new colours */
+a{color:var(--action)}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between}
+.top .lead{max-width:62ch;color:var(--ink-muted);margin-top:6px}
+.sp12{margin-top:12px}.sp24{margin-top:24px}
+tbody tr.go{cursor:pointer}
+tbody tr.go:hover td{background:var(--surface-soft)}
+td.k{width:30%;color:var(--ink-muted);font-size:14px}
+.cell-bar{display:block;height:8px;border-radius:4px;background:var(--action);min-width:2px}
+.barcol{width:22%}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.confirm{max-width:none}
+.confirm ul{margin:6px 0 0;padding-left:20px}
+.src{font-size:13px;color:var(--ink-muted);margin-top:8px}
+.src a{margin-right:12px}
+.err{padding:16px 18px;border:2px solid var(--attention);border-radius:var(--radius-lg)}
+.opts li{margin:0}

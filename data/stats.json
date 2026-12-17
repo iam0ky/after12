@@ -1,0 +1,215 @@
+{
+ "seats": {
+  "mbbs_total": 136939,
+  "mbbs_govt": 63296,
+  "mbbs_year": "2026-27",
+  "mbbs_src": "NMC seat matrix as reported by Physics Wallah and Deccan Herald",
+  "iit_seats": 18000,
+  "iit_year": 2025,
+  "iit_src": "Shiksha, 23 IITs, about 18,000 seats"
+ },
+ "tables": [
+  {
+   "id": "neet",
+   "title": "NEET UG",
+   "unit": "candidates",
+   "bar": "appeared",
+   "cols": [
+    [
+     "registered",
+     "Registered"
+    ],
+    [
+     "appeared",
+     "Appeared"
+    ],
+    [
+     "qualified",
+     "Qualified"
+    ]
+   ],
+   "rows": [
+    {
+     "y": "2022",
+     "registered": 1872343,
+     "appeared": 1764571,
+     "qualified": null
+    },
+    {
+     "y": "2023",
+     "registered": 2087462,
+     "appeared": 2038596,
+     "qualified": 1145976
+    },
+    {
+     "y": "2024",
+     "registered": 2406079,
+     "appeared": 2333297,
+     "qualified": null
+    },
+    {
+     "y": "2025",
+     "registered": 2276069,
+     "appeared": 2209318,
+     "qualified": 1236531
+    },
+    {
+     "y": "2026",
+     "registered": 2279743,
+     "appeared": 1999895,
+     "qualified": 1121185
+    }
+   ],
+   "note": "Registered and appeared are NTA's key data points. 2026 figures are for the re-exam. Qualified is blank where sources disagree (2024: 13,15,853 vs 13,16,268) or I found none (2022). 2023, 2025 and 2026 qualified are from one source each.",
+   "src": [
+    [
+     "NTA key data via neetsheet.in",
+     "https://neetsheet.in/blogs/how-many-students-appeared-for-neet/"
+    ],
+    [
+     "Moksh16 summary of NTA data",
+     "https://www.moksh16.com/blog/neet-ug/neet-ug-registration-trend-2019-2026"
+    ],
+    [
+     "TrackPrep, 2026 result",
+     "https://trackprep.in/blog/neet-ug-candidates-trend-2019-2026"
+    ]
+   ]
+  },
+  {
+   "id": "jeemain",
+   "title": "JEE Main (Paper 1, B.E./B.Tech)",
+   "unit": "candidates",
+   "bar": "registered",
+   "cols": [
+    [
+     "registered",
+     "Unique registered"
+    ],
+    [
+     "s1",
+     "Session 1 appeared"
+    ],
+    [
+     "s2",
+     "Session 2 appeared"
+    ]
+   ],
+   "rows": [
+    {
+     "y": "2022",
+     "registered": 1026799,
+     "s1": 769604,
+     "s2": 540242,
+     "lab": "2022 (June and July)"
+    },
+    {
+     "y": "2023",
+     "registered": 1162398,
+     "s1": 823967,
+     "s2": 883367
+    },
+    {
+     "y": "2024",
+     "registered": 1476557,
+     "s1": 1170036,
+     "s2": 1067959
+    },
+    {
+     "y": "2025",
+     "registered": 1539848,
+     "s1": 1258136,
+     "s2": 992350
+    },
+    {
+     "y": "2026",
+     "registered": 1604854,
+     "s1": 1304653,
+     "s2": 1034330
+    }
+   ],
+   "note": "Unique registered counts each student once across both sessions. Session figures count attempts, so one student can appear in both. In 2022 the sessions were held in June and July.",
+   "src": [
+    [
+     "Shiksha, JEE Main registrations",
+     "https://www.shiksha.com/engineering/articles/how-many-candidates-applied-for-jee-mains-blogId-213916"
+    ],
+    [
+     "Collegedunia, JEE Main 2027 registrations",
+     "https://collegedunia.com/articles/e-301-how-many-candidates-registered-for-jee-main-2027"
+    ],
+    [
+     "Shiksha Q&A, appeared by session",
+     "https://ask.shiksha.com/how-many-candidates-register-and-appear-in-jee-mains-qna-12649542"
+    ]
+   ]
+  },
+  {
+   "id": "jeeadv",
+   "title": "JEE Advanced",
+   "unit": "candidates",
+   "bar": "appeared",
+   "cols": [
+    [
+     "registered",
+     "Registered"
+    ],
+    [
+     "appeared",
+     "Appeared (both papers)"
+    ],
+    [
+     "qualified",
+     "Qualified"
+    ]
+   ],
+   "rows": [
+    {
+     "y": "2022",
+     "registered": 160038,
+     "appeared": 155538,
+     "qualified": 40712
+    },
+    {
+     "y": "2023",
+     "registered": 189744,
+     "appeared": 180372,
+     "qualified": 43773
+    },
+    {
+     "y": "2024",
+     "registered": 186584,
+     "appeared": 180200,
+     "qualified": 48248
+    },
+    {
+     "y": "2025",
+     "registered": 187223,
+     "appeared": 180422,
+     "qualified": 54378
+    },
+    {
+     "y": "2026",
+     "registered": 187389,
+     "appeared": 179698,
+     "qualified": 56880
+    }
+   ],
+   "note": "2026 is from one portal (Wikipedia gives 1,79,694 appeared). About 2,50,000 JEE Main rankers were declared eligible each year. Check jeeadv.ac.in for the official report.",
+   "src": [
+    [
+     "Shiksha, 2025 result",
+     "https://www.shiksha.com/news/engineering-54-378-candidates-qualify-iit-jee-advanced-2025-josaa-counselling-starts-tomorrow-blogId-201522"
+    ],
+    [
+     "CollegeDekho, registration trends",
+     "https://www.collegedekho.com/exam/jee-advanced-application-form"
+    ],
+    [
+     "Wikipedia, JEE Advanced",
+     "https://en.wikipedia.org/wiki/Joint_Entrance_Examination_%E2%80%93_Advanced"
+    ]
+   ]
+  }
+ ]
+}

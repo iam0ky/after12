@@ -1,0 +1,108 @@
+{
+ "cats": [
+  {
+   "cat": "Pure biology",
+   "opts": [
+    "Microbiology",
+    "Botany",
+    "Zoology",
+    "Biochemistry",
+    "Genetics",
+    "Environmental science"
+   ],
+   "lead": "Lab scientist, researcher, pharma QC, government scientist",
+   "route": "CUET UG or university tests; IISER IAT or NEST for research programmes"
+  },
+  {
+   "cat": "Allied health and paramedical",
+   "opts": [
+    "BSc Nursing",
+    "Physiotherapy (BPT)",
+    "Medical lab technology (MLT)",
+    "Radiology",
+    "Anaesthesia technology"
+   ],
+   "lead": "Hospitals and labs. Nursing: pathways to Australia, Canada and the UK",
+   "route": "NEET UG for nursing in many states; otherwise state CETs or university tests (varies)"
+  },
+  {
+   "cat": "Specialist medical, no MBBS",
+   "opts": [
+    "Optometry",
+    "Dental lab technology",
+    "Perfusion technology"
+   ],
+   "lead": "Clinics, hospitals, labs",
+   "route": "Varies by college"
+  },
+  {
+   "cat": "Agriculture and forestry",
+   "opts": [
+    "BSc Agriculture",
+    "Horticulture",
+    "Forestry",
+    "Animal husbandry"
+   ],
+   "lead": "Agri research, extension and agri-business",
+   "route": "ICAR through CUET UG; state CETs (KCET, EAPCET, KEAM)"
+  },
+  {
+   "cat": "Veterinary science",
+   "opts": [
+    "BVSc and AH (5.5 years)"
+   ],
+   "lead": "Government veterinary office, pet clinics, wildlife vet; the pet industry and dairy sector are growing",
+   "route": "NEET UG"
+  },
+  {
+   "cat": "Forensic science",
+   "opts": [
+    "Crime scene investigation",
+    "Toxicology",
+    "Cyber forensics"
+   ],
+   "lead": "CBI, state forensic labs, police",
+   "route": "CUET UG or university tests (varies)"
+  },
+  {
+   "cat": "Psychology",
+   "opts": [
+    "Clinical psychology",
+    "Forensic psychology",
+    "Industrial psychology"
+   ],
+   "lead": "Mental health demand is rising in India",
+   "route": "CUET UG or university tests (varies)"
+  },
+  {
+   "cat": "Food and nutrition",
+   "opts": [
+    "Food technology",
+    "Nutrition and dietetics",
+    "Home science"
+   ],
+   "lead": "Food safety officer (FSSAI), food start-ups, plant-based food",
+   "route": "CUET UG, state CETs or NIFTEM tests (varies)"
+  },
+  {
+   "cat": "Higher-pay emerging fields",
+   "opts": [
+    "Bioinformatics",
+    "Genetic counselling",
+    "Clinical research (CRA)"
+   ],
+   "lead": "Pharma, biotech and research organisations",
+   "route": "Varies; often a BSc first, then a master's"
+  }
+ ],
+ "claims": [
+  "Research starts from year 1 in pure biology courses",
+  "Direct entry into CSIR and ICMR labs",
+  "Fully funded PhD abroad is possible",
+  "Better work-life balance than MBBS",
+  "Lower education cost and faster return on money",
+  "Government and international options",
+  "Earning can start in 3 to 4 years",
+  "30+ career options without Maths"
+ ]
+}

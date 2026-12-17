@@ -1,0 +1,656 @@
+{
+ "rows": [
+  {
+   "course": "Maths & Computer Science",
+   "college": "Chennai Mathematical Institute",
+   "degree": "BSc (Hons)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Maths & Physics",
+   "college": "Chennai Mathematical Institute",
+   "degree": "BSc (Hons)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Indian Statistical Institute",
+   "degree": "B.Stat (Hons)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Indian Statistical Institute",
+   "degree": "B.Math (Hons)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Actuarial Science",
+   "college": "Bishop Heber College, Trichy",
+   "degree": "B.Sc",
+   "test": "",
+   "note": "Combination of Maths + Stats"
+  },
+  {
+   "course": "Actuarial Science",
+   "college": "University of Madras",
+   "degree": "M.Sc",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "IISC, Bangalore",
+   "degree": "B.S (4 Yrs)",
+   "test": "JEE Adv, IISER Apt Test",
+   "note": "Checked 14 Dec 2026: IISc's 2026-27 page lists JEE Advanced or IISER IAT, and Class 12 with Physics, Chemistry and Maths."
+  },
+  {
+   "course": "Earth Sciences, Earth and Climate Sciences",
+   "college": "IISER - Pune & Bhopal",
+   "degree": "B.S-M.S Integrated Program",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "NISER, Bhubaneswar",
+   "degree": "Integrated MSc (5Yrs)",
+   "test": "NEST",
+   "note": "Min Qualifying Marks - 90, (M,B,P,C - Each 8 Marks), Approx 260 seats nationwide, Students will get stipend, Not Eng or Medical exam, it creates scientists not employees, Direct path to PhD at IISc, TIFR, MIT, OXford. Only for Indian nationals"
+  },
+  {
+   "course": "",
+   "college": "UM-DAE CEBS, Mumbai (Univ of Mumbai, Atomic Energy, Centre of Excellence in Basic Sciences)",
+   "degree": "Integrated MSc (5Yrs)",
+   "test": "NEST",
+   "note": ""
+  },
+  {
+   "course": "Science Streams",
+   "college": "IIT's & NIT's",
+   "degree": "",
+   "test": "JEE Adv",
+   "note": ""
+  },
+  {
+   "course": "Biology Services",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "BIO Technology",
+   "college": "NIT's",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "BIOInformatics Eng",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "BIOMedical Eng",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "BIO Sciences",
+   "college": "",
+   "degree": "",
+   "test": "JEE Main & JEE Adv",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "National Law School",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Univ of Hyderabad",
+   "degree": "MSc (5Yr Integrated)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Pondicherry Central Univ",
+   "degree": "",
+   "test": "",
+   "note": "Write JAM exam in 3rd Year will help to join IIT"
+  },
+  {
+   "course": "",
+   "college": "Central Univ of TamilNadu",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Central Univ of Kerala",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "P.S.G Tech",
+   "degree": "MSc (5Yr Integrated)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "",
+   "degree": "Bsc (Applied Sciences)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "",
+   "degree": "MSc Fashion Design & Merch",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "CIT",
+   "degree": "Msc",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "College of Eng, Guindy",
+   "degree": "MSc (5Yr Integrated)",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Design Domain",
+   "college": "NIT - Ahmedabad, Vijayawada, Kurushetra",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Design Domain",
+   "college": "BITS",
+   "degree": "",
+   "test": "",
+   "note": "Also has Design but approx 10 LPA"
+  },
+  {
+   "course": "Graphic Design - Animation",
+   "college": "NIT's & IIT's",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Communication & Design",
+   "college": "NIT",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Exhibition Design",
+   "college": "NIT",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Textile Design",
+   "college": "NIT",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "IIT Bombay",
+   "degree": "",
+   "test": "UCEED",
+   "note": "5 IIT's"
+  },
+  {
+   "course": "Craft & Design",
+   "college": "MS Univ, Baroda",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Ceramic & Glass Design",
+   "college": "MS Univ, Baroda",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Visva Bharathi",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Kalashetra",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Accessories Design",
+   "college": "",
+   "degree": "",
+   "test": "M.Design",
+   "note": ""
+  },
+  {
+   "course": "Fashion Communication",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Design Domain",
+   "college": "NIFT",
+   "degree": "",
+   "test": "B.Design",
+   "note": "Test pattern is similar to IIM"
+  },
+  {
+   "course": "Fine Arts",
+   "college": "JJ School of Arts, Mumbai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "College of Fine Arts, Chennai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Arch Planning",
+   "college": "Cept, Ahmedabad",
+   "degree": "",
+   "test": "JEE Paper1 & JEE - 2B",
+   "note": "Once JEE Adv results apply within 48 hours for NATA"
+  },
+  {
+   "course": "",
+   "college": "NIT - Tirchy",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Thiyagaraja - Madurai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "JJ College - ?",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Construction, Interior Design, Building Products",
+   "college": "Cept, Ahmedabad",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Urban Planning",
+   "college": "MS Univ, Baroda",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "School of Planning & Arch, New Delhi",
+   "degree": "",
+   "test": "PG is very good",
+   "note": ""
+  },
+  {
+   "course": "B.A - Economics",
+   "college": "Stephen's Delhi",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Shri Ram College for Women, Delhi",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Hansraj, Delhi",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Fergusson College, Pune",
+   "degree": "",
+   "test": "",
+   "note": "Good for women"
+  },
+  {
+   "course": "",
+   "college": "St. Xaviers Mumbai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Univ of Hyderabad",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Central Univ of Hyderabad",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Mount Carmel, Bangalore",
+   "degree": "",
+   "test": "",
+   "note": "Since 1948"
+  },
+  {
+   "course": "",
+   "college": "St Xaviers College - ?",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Agriculture",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Horticulture",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "AgriInformation Technology",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Agribusiness Management",
+   "college": "",
+   "degree": "PG - good in IIM, Indore",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "BIOInformatics Eng",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Agricultural Eng",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": "M/C's for Agriculture"
+  },
+  {
+   "course": "Food Technology",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Food Processing",
+   "college": "Koduvalli, Chennai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "ICT, Haryana",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Diary Processing",
+   "college": "Haryana, have a branch in Bangalore",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Sericulture",
+   "college": "JK, Assam, Bangalore & Coimbatore",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Forestry",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Research on Energy/Env Engineering",
+   "college": "IIT",
+   "degree": "",
+   "test": "",
+   "note": "Co2 emissions under rock, Wind mill in oceans, Abroad ve lot of options"
+  },
+  {
+   "course": "Food Management",
+   "college": "CFTRI, Mysore",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "NIFTEM",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Management Programs",
+   "college": "IIM A, IIM B, IIM Kozhikode, IIM Indore",
+   "degree": "IIM Kozhikode has B.M.S (UG), how about Indore",
+   "test": "",
+   "note": "10+2, 10+2+3, 10+2+4"
+  },
+  {
+   "course": "",
+   "college": "IPMat - Indore",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Law",
+   "college": "NLS - Bangalore, HYD and Cochin",
+   "degree": "",
+   "test": "CLAT",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Govt Law College, Bombay",
+   "degree": "",
+   "test": "",
+   "note": "Since 1855"
+  },
+  {
+   "course": "",
+   "college": "NLU, Delhi",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "School of Law, Chennai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "NALSAR",
+   "degree": "",
+   "test": "",
+   "note": "Good Law School"
+  },
+  {
+   "course": "Social Sciences",
+   "college": "TISS, Pune",
+   "degree": "",
+   "test": "CUT",
+   "note": ""
+  },
+  {
+   "course": "Civil Services",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Tourism",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": "IIT Travel Management"
+  },
+  {
+   "course": "Catering & Hotel Management",
+   "college": "IHM",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "NCHMCT",
+   "degree": "",
+   "test": "",
+   "note": "IIM Pattern"
+  },
+  {
+   "course": "",
+   "college": "IHM, Aurangabad - Managed by Taj",
+   "degree": "",
+   "test": "",
+   "note": "2 ITT's, Stanford Master Edu"
+  },
+  {
+   "course": "Teacher Training",
+   "college": "MTech Edu Tech",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Sports",
+   "college": "LNPIE, Gwalior",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Airforce, Navy, Army",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Rail",
+   "college": "",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Pilot",
+   "college": "IGRUA",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "Music",
+   "college": "Kalakestra - Chennai",
+   "degree": "",
+   "test": "",
+   "note": ""
+  },
+  {
+   "course": "",
+   "college": "Kalaikaveri - Tirchy",
+   "degree": "",
+   "test": "",
+   "note": ""
+  }
+ ],
+ "before_boards": "NIT, UCEED, CLAT, NLU Delhi, JEE Main, NIFT"
+}
