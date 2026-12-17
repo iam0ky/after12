@@ -1,0 +1,443 @@
+{
+ "year": "2026-27",
+ "cols": "Government seats, private seats",
+ "labels": {
+  "lat": "NMC college list, 21-11-2026 (latest)",
+  "ini": "Initial NMC seat matrix"
+ },
+ "totals": {
+  "ini": [
+   63296,
+   73643
+  ],
+  "lat": [
+   64121,
+   76543
+  ]
+ },
+ "note": "MBBS seats by state for the 2026-27 session. Both snapshots add up exactly to their published totals: the initial matrix to 63,296 government and 73,643 private (1,36,939), the later list to 64,121 and 76,543 (1,40,664). The NMC list changes as approvals and appeals come in. AIIMS, JIPMER and other national institutes are left out, so these totals are lower than the Health Ministry's 1,39,489 in the year table. Ladakh and Lakshadweep have no MBBS college. Seats are counted where the college is, not by where students live; about 15% of government seats go to an all-India quota open to every state.",
+ "src": [
+  [
+   "Initial NMC matrix 2026-27, state table (Kalinga Euro)",
+   "https://kalingaeuro.com/article/nmc-mbbs-seat-matrix-2026-27-1-36-939-seats-full-state-wise-table-and-what-the-total-leaves-out"
+  ],
+  [
+   "Same matrix (PW)",
+   "https://www.pw.live/news/nmc-mbbs-seat-matrix-2026-state-wise-government-private-college-seats-released"
+  ],
+  [
+   "NMC college list, 21-11-2026 (TrackPrep)",
+   "https://trackprep.in/blog/total-mbbs-seats-in-india-neet-2027-state-wise"
+  ]
+ ],
+ "rows": [
+  {
+   "s": "Andaman & Nicobar Islands",
+   "ini": [
+    114,
+    0
+   ],
+   "lat": [
+    114,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Andhra Pradesh",
+   "ini": [
+    3515,
+    3950
+   ],
+   "lat": [
+    3565,
+    4050
+   ],
+   "col": 40
+  },
+  {
+   "s": "Arunachal Pradesh",
+   "ini": [
+    100,
+    0
+   ],
+   "lat": [
+    100,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Assam",
+   "ini": [
+    1875,
+    0
+   ],
+   "lat": [
+    1975,
+    0
+   ],
+   "col": 16
+  },
+  {
+   "s": "Bihar",
+   "ini": [
+    1710,
+    2450
+   ],
+   "lat": [
+    1810,
+    2900
+   ],
+   "col": 31
+  },
+  {
+   "s": "Chandigarh",
+   "ini": [
+    200,
+    0
+   ],
+   "lat": [
+    200,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Chhattisgarh",
+   "ini": [
+    1725,
+    1200
+   ],
+   "lat": [
+    1725,
+    1300
+   ],
+   "col": 21
+  },
+  {
+   "s": "Dadra & Nagar Haveli",
+   "ini": [
+    177,
+    0
+   ],
+   "lat": [
+    177,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Delhi",
+   "ini": [
+    1165,
+    250
+   ],
+   "lat": [
+    1165,
+    250
+   ],
+   "col": 10
+  },
+  {
+   "s": "Goa",
+   "ini": [
+    250,
+    0
+   ],
+   "lat": [
+    250,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Gujarat",
+   "ini": [
+    4250,
+    3500
+   ],
+   "lat": [
+    4250,
+    3550
+   ],
+   "col": 42
+  },
+  {
+   "s": "Haryana",
+   "ini": [
+    1060,
+    1900
+   ],
+   "lat": [
+    1060,
+    2050
+   ],
+   "col": 18
+  },
+  {
+   "s": "Himachal Pradesh",
+   "ini": [
+    721,
+    150
+   ],
+   "lat": [
+    721,
+    150
+   ],
+   "col": 7
+  },
+  {
+   "s": "Jammu & Kashmir",
+   "ini": [
+    1525,
+    150
+   ],
+   "lat": [
+    1600,
+    150
+   ],
+   "col": 11
+  },
+  {
+   "s": "Jharkhand",
+   "ini": [
+    800,
+    700
+   ],
+   "lat": [
+    800,
+    850
+   ],
+   "col": 11
+  },
+  {
+   "s": "Karnataka",
+   "ini": [
+    4400,
+    10995
+   ],
+   "lat": [
+    4600,
+    11145
+   ],
+   "col": 76
+  },
+  {
+   "s": "Kerala",
+   "ini": [
+    1855,
+    3849
+   ],
+   "lat": [
+    1855,
+    3899
+   ],
+   "col": 36
+  },
+  {
+   "s": "Madhya Pradesh",
+   "ini": [
+    3020,
+    3000
+   ],
+   "lat": [
+    3020,
+    3100
+   ],
+   "col": 34
+  },
+  {
+   "s": "Maharashtra",
+   "ini": [
+    6000,
+    7099
+   ],
+   "lat": [
+    6100,
+    7299
+   ],
+   "col": 89
+  },
+  {
+   "s": "Manipur",
+   "ini": [
+    400,
+    150
+   ],
+   "lat": [
+    400,
+    150
+   ],
+   "col": 4
+  },
+  {
+   "s": "Meghalaya",
+   "ini": [
+    100,
+    150
+   ],
+   "lat": [
+    100,
+    150
+   ],
+   "col": 3
+  },
+  {
+   "s": "Mizoram",
+   "ini": [
+    100,
+    0
+   ],
+   "lat": [
+    100,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Nagaland",
+   "ini": [
+    100,
+    0
+   ],
+   "lat": [
+    100,
+    0
+   ],
+   "col": 1
+  },
+  {
+   "s": "Odisha",
+   "ini": [
+    1850,
+    1100
+   ],
+   "lat": [
+    1850,
+    1150
+   ],
+   "col": 20
+  },
+  {
+   "s": "Puducherry",
+   "ini": [
+    180,
+    1600
+   ],
+   "lat": [
+    180,
+    1700
+   ],
+   "col": 8
+  },
+  {
+   "s": "Punjab",
+   "ini": [
+    900,
+    950
+   ],
+   "lat": [
+    900,
+    950
+   ],
+   "col": 12
+  },
+  {
+   "s": "Rajasthan",
+   "ini": [
+    4480,
+    3600
+   ],
+   "lat": [
+    4480,
+    3800
+   ],
+   "col": 51
+  },
+  {
+   "s": "Sikkim",
+   "ini": [
+    100,
+    100
+   ],
+   "lat": [
+    100,
+    100
+   ],
+   "col": 2
+  },
+  {
+   "s": "Tamil Nadu",
+   "ini": [
+    5349,
+    8650
+   ],
+   "lat": [
+    5349,
+    8950
+   ],
+   "col": 78
+  },
+  {
+   "s": "Telangana",
+   "ini": [
+    4400,
+    5850
+   ],
+   "lat": [
+    4400,
+    6100
+   ],
+   "col": 66
+  },
+  {
+   "s": "Tripura",
+   "ini": [
+    200,
+    300
+   ],
+   "lat": [
+    200,
+    300
+   ],
+   "col": 3
+  },
+  {
+   "s": "Uttar Pradesh",
+   "ini": [
+    5700,
+    8300
+   ],
+   "lat": [
+    5700,
+    8700
+   ],
+   "col": 92
+  },
+  {
+   "s": "Uttarakhand",
+   "ini": [
+    625,
+    850
+   ],
+   "lat": [
+    675,
+    900
+   ],
+   "col": 10
+  },
+  {
+   "s": "West Bengal",
+   "ini": [
+    4350,
+    2850
+   ],
+   "lat": [
+    4500,
+    2900
+   ],
+   "col": 41
+  }
+ ]
+}
