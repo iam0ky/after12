@@ -47,7 +47,12 @@ def main():
             urls.setdefault(x["url"], []).append(x["n"])
 
     wp = DATA / "watch.json"
-    watch = json.loads(wp.read_text(encoding="utf-8")) if wp.exists() else {}
+    try:
+        watch = json.loads(wp.read_text(encoding="utf-8").strip() or "{}") if wp.exists() else {}
+        if not isinstance(watch, dict):
+            watch = {}
+    except ValueError:  # empty or corrupt baseline: start again
+        watch = {}
     new_watch, changed, down = {}, [], []
 
     for url, names in sorted(urls.items()):
