@@ -1,0 +1,363 @@
+{
+ "year": "2026",
+ "iit": [
+  {
+   "n": "IIT Kharagpur",
+   "s": "West Bengal",
+   "seats": 1949,
+   "p": "Kharagpur"
+  },
+  {
+   "n": "IIT (BHU) Varanasi",
+   "s": "Uttar Pradesh",
+   "seats": 1589,
+   "p": "Varanasi"
+  },
+  {
+   "n": "IIT Bombay",
+   "s": "Maharashtra",
+   "seats": 1363,
+   "p": "Powai, Mumbai"
+  },
+  {
+   "n": "IIT Roorkee",
+   "s": "Uttarakhand",
+   "seats": 1353,
+   "p": "Roorkee"
+  },
+  {
+   "n": "IIT Delhi",
+   "s": "Delhi",
+   "seats": 1249,
+   "p": "Hauz Khas, New Delhi"
+  },
+  {
+   "n": "IIT Kanpur",
+   "s": "Uttar Pradesh",
+   "seats": 1240,
+   "p": "Kanpur"
+  },
+  {
+   "n": "IIT (ISM) Dhanbad",
+   "s": "Jharkhand",
+   "seats": 1210,
+   "p": "Dhanbad"
+  },
+  {
+   "n": "IIT Madras",
+   "s": "Tamil Nadu",
+   "seats": 1118,
+   "p": "Chennai"
+  },
+  {
+   "n": "IIT Guwahati",
+   "s": "Assam",
+   "seats": 962,
+   "p": "Guwahati"
+  },
+  {
+   "n": "IIT Patna",
+   "s": "Bihar",
+   "seats": 817,
+   "p": "Bihta, Patna"
+  },
+  {
+   "n": "IIT Jodhpur",
+   "s": "Rajasthan",
+   "seats": 750,
+   "p": "Jodhpur"
+  },
+  {
+   "n": "IIT Hyderabad",
+   "s": "Telangana",
+   "seats": 705,
+   "p": "Kandi, Sangareddy (near Hyderabad)"
+  },
+  {
+   "n": "IIT Ropar",
+   "s": "Punjab",
+   "seats": 696,
+   "p": "Rupnagar"
+  },
+  {
+   "n": "IIT Mandi",
+   "s": "Himachal Pradesh",
+   "seats": 640,
+   "p": "Kamand, Mandi"
+  },
+  {
+   "n": "IIT Indore",
+   "s": "Madhya Pradesh",
+   "seats": 560,
+   "p": "Simrol, Indore"
+  },
+  {
+   "n": "IIT Bhubaneswar",
+   "s": "Odisha",
+   "seats": 502,
+   "p": "Argul, Bhubaneswar"
+  },
+  {
+   "n": "IIT Jammu",
+   "s": "Jammu & Kashmir",
+   "seats": 380,
+   "p": "Jagti, Jammu"
+  },
+  {
+   "n": "IIT Gandhinagar",
+   "s": "Gujarat",
+   "seats": 360,
+   "p": "Palaj, Gandhinagar"
+  },
+  {
+   "n": "IIT Dharwad",
+   "s": "Karnataka",
+   "seats": 355,
+   "p": "Dharwad"
+  },
+  {
+   "n": "IIT Bhilai",
+   "s": "Chhattisgarh",
+   "seats": 329,
+   "p": "Kutelabhata, Bhilai"
+  },
+  {
+   "n": "IIT Palakkad",
+   "s": "Kerala",
+   "seats": 280,
+   "p": "Palakkad"
+  },
+  {
+   "n": "IIT Tirupati",
+   "s": "Andhra Pradesh",
+   "seats": 254,
+   "p": "Yerpedu, Tirupati"
+  },
+  {
+   "n": "IIT Goa",
+   "s": "Goa",
+   "seats": 165,
+   "p": "Farmagudi, Ponda"
+  }
+ ],
+ "iisc": 125,
+ "nit": [
+  {
+   "n": "SVNIT Surat",
+   "s": "Gujarat",
+   "seats": 1400,
+   "p": "Surat"
+  },
+  {
+   "n": "NIT Calicut",
+   "s": "Kerala",
+   "seats": 1312,
+   "p": "Kattangal, Kozhikode"
+  },
+  {
+   "n": "NIT Agartala",
+   "s": "Tripura",
+   "seats": 1220,
+   "p": "Jirania, Agartala"
+  },
+  {
+   "n": "MANIT Bhopal",
+   "s": "Madhya Pradesh",
+   "seats": 1203,
+   "p": "Bhopal"
+  },
+  {
+   "n": "NIT Raipur",
+   "s": "Chhattisgarh",
+   "seats": 1159,
+   "p": "Raipur"
+  },
+  {
+   "n": "NIT Kurukshetra",
+   "s": "Haryana",
+   "seats": 1147,
+   "p": "Kurukshetra"
+  },
+  {
+   "n": "VNIT Nagpur",
+   "s": "Maharashtra",
+   "seats": 1143,
+   "p": "Nagpur"
+  },
+  {
+   "n": "MNNIT Allahabad",
+   "s": "Uttar Pradesh",
+   "seats": 1108,
+   "p": "Prayagraj"
+  },
+  {
+   "n": "NIT Jalandhar",
+   "s": "Punjab",
+   "seats": 1103,
+   "p": "Jalandhar"
+  },
+  {
+   "n": "NIT Rourkela",
+   "s": "Odisha",
+   "seats": 1063,
+   "p": "Rourkela"
+  },
+  {
+   "n": "NIT Warangal",
+   "s": "Telangana",
+   "seats": 1049,
+   "p": "Warangal"
+  },
+  {
+   "n": "NIT Tiruchirappalli",
+   "s": "Tamil Nadu",
+   "seats": 1038,
+   "p": "Tiruchirappalli"
+  },
+  {
+   "n": "NIT Patna",
+   "s": "Bihar",
+   "seats": 1023,
+   "p": "Patna"
+  },
+  {
+   "n": "NIT Durgapur",
+   "s": "West Bengal",
+   "seats": 969,
+   "p": "Durgapur"
+  },
+  {
+   "n": "NIT Karnataka, Surathkal",
+   "s": "Karnataka",
+   "seats": 960,
+   "p": "Surathkal, Mangaluru"
+  },
+  {
+   "n": "MNIT Jaipur",
+   "s": "Rajasthan",
+   "seats": 948,
+   "p": "Jaipur"
+  },
+  {
+   "n": "NIT Hamirpur",
+   "s": "Himachal Pradesh",
+   "seats": 944,
+   "p": "Hamirpur"
+  },
+  {
+   "n": "IIEST Shibpur",
+   "s": "West Bengal",
+   "seats": 910,
+   "p": "Shibpur, Howrah"
+  },
+  {
+   "n": "NIT Silchar",
+   "s": "Assam",
+   "seats": 903,
+   "p": "Silchar"
+  },
+  {
+   "n": "NIT Jamshedpur",
+   "s": "Jharkhand",
+   "seats": 751,
+   "p": "Jamshedpur"
+  },
+  {
+   "n": "NIT Andhra Pradesh",
+   "s": "Andhra Pradesh",
+   "seats": 480,
+   "p": "Tadepalligudem"
+  },
+  {
+   "n": "NIT Delhi",
+   "s": "Delhi",
+   "seats": 374,
+   "p": "Narela, New Delhi"
+  },
+  {
+   "n": "NIT Manipur",
+   "s": "Manipur",
+   "seats": 276,
+   "p": "Langol, Imphal"
+  },
+  {
+   "n": "NIT Puducherry",
+   "s": "Puducherry",
+   "seats": 275,
+   "p": "Karaikal"
+  },
+  {
+   "n": "NIT Arunachal Pradesh",
+   "s": "Arunachal Pradesh",
+   "seats": 254,
+   "p": "Yupia"
+  },
+  {
+   "n": "NIT Goa",
+   "s": "Goa",
+   "seats": 224,
+   "p": "Cuncolim"
+  },
+  {
+   "n": "NIT Nagaland",
+   "s": "Nagaland",
+   "seats": 201,
+   "p": "Chumukedima, Dimapur"
+  },
+  {
+   "n": "NIT Uttarakhand",
+   "s": "Uttarakhand",
+   "seats": 200,
+   "p": "Srinagar (Garhwal)"
+  },
+  {
+   "n": "NIT Meghalaya",
+   "s": "Meghalaya",
+   "seats": 190,
+   "p": "Shillong"
+  },
+  {
+   "n": "NIT Sikkim",
+   "s": "Sikkim",
+   "seats": 190,
+   "p": "Ravangla"
+  },
+  {
+   "n": "NIT Mizoram",
+   "s": "Mizoram",
+   "seats": 190,
+   "p": "Aizawl"
+  }
+ ],
+ "totals": {
+  "iit": 18826,
+  "iisc": 125,
+  "iit_all": 18951,
+  "nit_official": 25162,
+  "nit_listed": 24207,
+  "iiit": 11518,
+  "gfti": 11692
+ },
+ "note_iit": "The 23 IITs add up to 18,826 seats. IISc Bengaluru joined JoSAA for the first time in 2026 with 125 more, which makes the 18,951 shown elsewhere on this page. Seats include extra seats for women.",
+ "note_nit": "31 institutes are listed (30 NITs and IIEST Shibpur). They add up to 24,207, against the official JoSAA total of 25,162 for NITs, so about 955 seats are not itemised here. NIT Srinagar is missing from the source table and some institutes may have extra seats added after the matrix was first published. Treat each figure as approximate, and use the JoSAA seat matrix for exact numbers.",
+ "note_iiit": "No institute-wise table was found for the 26 IIITs (11,518 seats) or the 56 other GFTIs (11,692 seats). Those are shown as totals only.",
+ "src": [
+  [
+   "IIT seats, JoSAA 2026 (AglaSem)",
+   "https://admission.aglasem.com/total-number-engineering-seats-india-state-wise/"
+  ],
+  [
+   "NIT seats, JoSAA 2026 (Cracku)",
+   "https://cracku.in/josaa-nit-seat-matrix-2026"
+  ],
+  [
+   "Totals by institute type (Collegedunia)",
+   "https://collegedunia.com/exams/jee-main/seat-matrix"
+  ],
+  [
+   "Official matrix",
+   "https://josaa.nic.in"
+  ]
+ ],
+ "iisc_place": "Bengaluru"
+}

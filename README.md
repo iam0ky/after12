@@ -50,3 +50,7 @@ Not on the site yet: WBJEE, GUJCET, OJEE, ISI, CMI, NATA, AFCAT, INET, NCHM JEE,
 - `data/stats.json`: `tables` (candidates per year for NEET, JEE Main, JEE Advanced), `seats.mbbs` (total, government, private per season) and `seats.josaa` (IIT, NIT, IIIT, GFTI per year).
 - `data/states.json`: NEET UG by state, `y:{year:[registered, appeared, qualified]}`. 2025 and 2026 only; 2022 to 2024 state-wise figures were not found reliably.
 - `exams.json` fields `cats` (Engineering, Medical, Other) and `use` (one line) drive the Meant for column.
+
+- `data/mbbs_states.json`: state-wise MBBS seats, government and private, two NMC snapshots.
+- `data/josaa_institutes.json`: seats in each IIT and NIT, JoSAA 2026.
+- `data/meta.json` `built` now holds the build date and time in IST, stamped by the daily action.

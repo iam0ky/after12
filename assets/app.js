@@ -8,13 +8,14 @@ var TODAY=(function(){var d=new Date();d.setHours(0,0,0,0);return d})();
 var D={};
 var F={cat:"all",state:"all",mode:"all",scope:"all",bio:false,q:""};
 var CF={field:"All",q:"",gap:false};
-var SS={state:"Karnataka",ayear:"2026"};
+var SS={state:"Karnataka",ayear:"2026",snap:"lat"};
 var SCOPE={india:"All India",state:"State",uni:"University or private group"};
 
 /* ---------- dates and status ---------- */
 function pd(s){var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
 function dd(a,b){return Math.round((a-b)/86400000)}
 function dmy(s){var a=String(s||"").match(/^(\d{4})-(\d{2})-(\d{2})/);if(a)return a[3]+"-"+a[2]+"-"+a[1];var t=new Date(s);if(isNaN(t))return s||"";return String(t.getDate()).padStart(2,"0")+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+t.getFullYear()}
+function dmyt(s){var d=dmy(s);var m=String(s||"").match(/T(\d{2}:\d{2})/);return m?d+", "+m[1]+" IST":d}
 function fmt(s){return pd(s).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}
 function plural(n,w){return n+" "+w+(n===1?"":"s")}
 function status(x){
@@ -87,7 +88,7 @@ function header(title,lead,page){
 }
 function footer(){
   var m=D.meta||{};
-  return band('<p class="mute">Exam data last researched '+esc(dmy(m.researched))+". Page rebuilt "+esc(dmy(m.built))+". Status and days left are worked out in your browser from today's date, so they are always current. Verify every date on the official site before you pay or apply.</p>"+
+  return band('<p class="mute">Exam data last researched '+esc(dmy(m.researched))+". Page rebuilt "+esc(dmyt(m.built))+". Status and days left are worked out in your browser from today's date, so they are always current. Verify every date on the official site before you pay or apply.</p>"+
    '<p class="mute sp12">Course, college and career notes are from the family workbook and are not verified unless a row says so.</p>');
 }
 function wire(){
@@ -103,6 +104,7 @@ function examsPage(){
   var all=exams();
   var cnt=function(f){return all.filter(f).length};
   var h=header("Entrance exams after Std 12","Dates, mode, pattern and marks for the 2027 admission cycle. State exams are highlighted. Click any exam for its own page.","exams");
+  h=h.replace(/(<p class="lead">[^<]*)(<\/p>)/,"$1 <span class=\"mute\">Last rebuilt "+esc(dmyt(D.meta.built))+".</span>$2");
   h+=band(statGrid([
     {l:"Open now",v:String(cnt(function(i){return i.s.k==="open"||i.s.k==="urgent"})),s:"registration windows running"},
     {l:"Closing within 14 days",v:String(cnt(function(i){return i.s.k==="urgent"})),s:"apply first",bad:cnt(function(i){return i.s.k==="urgent"})>0},
@@ -196,7 +198,9 @@ function statsPage(){
   h+=band(glance());
   h+=band(glossary());
   h+=band(neetBlock());
+  h+=band(seatStates());
   h+=band(jeeBlock());
+  h+=band(instBlock());
   h+=band("<h2>By state</h2><p class=\"mute\">NEET UG 2025 and 2026 for one state, with that state's own entrance exams.</p>"+
     '<div class="set sp12"><label>State<select id="sState">'+opt(D.states.rows.filter(function(r){return r.s.indexOf("Others")<0}).map(function(r){return[r.s,r.s]}),SS.state)+"</select></label></div>"+
     '<div id="stateOut" class="sp24"></div>');
@@ -205,7 +209,8 @@ function statsPage(){
   $("app").innerHTML=h;wire();
   $("sState").onchange=function(){SS.state=this.value;stateOut()};
   $("aYear").onchange=function(){SS.ayear=this.value;allStates()};
-  stateOut();allStates();
+  $("snap").onchange=function(){SS.snap=this.value;seatTable()};
+  stateOut();allStates();seatTable();
 }
 function glossary(){
   return "<h2>What the words mean</h2>"+kv([
@@ -263,9 +268,52 @@ function glance(){
    '<h2 class="sp24" style="font-size:18px">JEE 2026 and JoSAA seats 2026</h2><div class="sp12">'+statGrid([
     tile("JEE Main 2026, registered",jm.registered,jm5.registered,"each student counted once"),
     tile("JEE Advanced 2026, appeared",ja.appeared,ja5.appeared,IN(ja.qualified)+" qualified"),
-    tile("JoSAA seats 2026, all",jt,jt5,"IIT "+IN(j.iit)+", NIT "+IN(j.nit)+", IIIT "+IN(j.iiit)+", GFTI "+IN(j.gfti)),
+    tile("JoSAA seats 2026, all",jt,jt5,"IIT "+IN(j.iit)+" (incl. 125 at IISc), NIT "+IN(j.nit)+", IIIT "+IN(j.iiit)+", GFTI "+IN(j.gfti)),
     tile("JEE Advanced 2026, appeared per IIT seat",perI,perI5,IN(j.iit)+" IIT seats",r1)
    ],4)+"</div>";
+}
+
+function seatStates(){
+  var M=D.mbbs_states;
+  return "<h2>MBBS seats by state, government and private, "+esc(M.year)+"</h2><p class=\"mute\">Where the seats are, split between government and private colleges. Candidates per seat divides NEET UG 2026 appeared (by the state the student registered in) by the seats in that state. It is a rough guide only, because many students study outside their home state.</p>"+
+   '<div class="set sp12"><label>Seat count<select id="snap">'+opt([["lat",M.labels.lat],["ini",M.labels.ini]],SS.snap)+"</select></label></div>"+
+   '<div id="seatOut" class="sp12"></div>';
+}
+function appearedFor(name){
+  var a=0;
+  D.states.rows.forEach(function(r){
+    if(r.s===name||(name==="Dadra & Nagar Haveli"&&r.s==="Daman & Diu"))a+=r.y["2026"][1];
+  });
+  return a;
+}
+function seatTable(){
+  var M=D.mbbs_states,k=SS.snap,R=M.rows.slice().sort(function(a,b){return (b[k][0]+b[k][1])-(a[k][0]+a[k][1])});
+  var T=M.totals[k],all=T[0]+T[1],max=R[0][k][0]+R[0][k][1];
+  var h='<div class="scroll"><table><thead><tr><th>State or UT</th><th style="text-align:right">Government seats</th><th style="text-align:right">Private seats</th><th style="text-align:right">All seats</th><th style="text-align:right">Private share</th><th style="text-align:right">Share of India</th><th style="text-align:right">NEET 2026 appeared per seat</th><th class="barcol"><span class="mute">Government and private</span></th></tr></thead><tbody>';
+  R.forEach(function(r){
+    var g=r[k][0],p=r[k][1],t=g+p,ap=appearedFor(r.s);
+    h+="<tr><td>"+esc(r.s)+'</td><td class="n">'+IN(g)+'</td><td class="n">'+IN(p)+'</td><td class="n">'+IN(t)+'</td><td class="n">'+PCT(p,t)+'</td><td class="n">'+PCT(t,all)+'</td><td class="n">'+(ap?(Math.round(10*ap/t)/10):"\u2014")+'</td><td class="barcol"><span style="display:flex;height:10px;width:'+Math.max(3,Math.round(100*t/max))+'%" aria-hidden="true"><span style="flex:'+g+';background:var(--action)"></span><span style="flex:'+p+';background:color-mix(in srgb,var(--action) 30%,var(--surface))"></span></span></td></tr>';
+  });
+  h+='<tr><td><b>All India (listed colleges)</b></td><td class="n"><b>'+IN(T[0])+'</b></td><td class="n"><b>'+IN(T[1])+'</b></td><td class="n"><b>'+IN(all)+'</b></td><td class="n"><b>'+PCT(T[1],all)+'</b></td><td class="n">100%</td><td class="n"></td><td></td></tr>';
+  h+='</tbody></table></div><p class="mute sp12">Bar: dark part is government seats, light part is private seats. '+esc(M.note)+"</p>"+src(M);
+  $("seatOut").innerHTML=h;
+}
+
+function instTable(list,total,label){
+  var max=list[0].seats;
+  return '<div class="scroll sp12"><table><thead><tr><th>'+label+'</th><th>Place</th><th>State</th><th style="text-align:right">Seats 2026</th><th style="text-align:right">Share of all JoSAA seats</th><th class="barcol"><span class="mute">Seats</span></th></tr></thead><tbody>'+
+   list.map(function(r){return "<tr><td>"+esc(r.n)+"</td><td>"+esc(r.p||"")+"</td><td>"+esc(r.s)+'</td><td class="n">'+IN(r.seats)+'</td><td class="n">'+(Math.round(1000*r.seats/total)/10)+'%</td><td class="barcol"><span class="cell-bar" style="width:'+Math.max(2,Math.round(100*r.seats/max))+'%" aria-hidden="true"></span></td></tr>'}).join("")+"</tbody></table></div>";
+}
+function instBlock(){
+  var J=D.josaa_institutes,T=J.totals,all=D.stats.seats.josaa.rows.filter(function(r){return r.y==="2026"})[0];
+  var tot=all.iit+all.nit+all.iiit+all.gfti;
+  var iits=J.iit.concat([{n:"IISc Bengaluru",p:J.iisc_place,s:"Karnataka",seats:J.iisc}]);
+  var h="<h2>Seats in each IIT and NIT, 2026</h2><p class=\"mute\">JoSAA 2026 seats by institute. IITs fill through JEE Advanced rank, NITs through JEE Main rank. In NITs about half the seats go to students from the NIT's own state.</p>"+
+   '<h2 class="sp24" style="font-size:18px">IITs: '+IN(T.iit)+" seats in 23 IITs, plus "+IN(J.iisc)+" at IISc</h2>"+instTable(iits.slice().sort(function(a,b){return b.seats-a.seats}),tot,"Institute")+
+   '<p class="mute sp12">'+esc(J.note_iit)+"</p>"+
+   '<h2 class="sp24" style="font-size:18px">NITs: about '+IN(T.nit_listed)+" seats listed of "+IN(T.nit_official)+"</h2>"+instTable(J.nit,tot,"Institute")+
+   '<p class="mute sp12">'+esc(J.note_nit)+"</p><p class=\"mute sp12\">"+esc(J.note_iiit)+"</p>"+src(J);
+  return h;
 }
 function neetBlock(){
   var S=D.stats,N=S.tables[0],mb=S.seats.mbbs,M=mb.rows;
@@ -320,9 +368,23 @@ function stateOut(){
     ["Qualified of appeared","Qualified divided by appeared",PCT(a[2],a[1]),PCT(b[2],b[1]),""],
     ["Share of India, registered","This state's share of all registrations",PCT(a[0],sum(y1,0)),PCT(b[0],sum(y2,0)),""]
   ];
+  var ms=null;D.mbbs_states.rows.forEach(function(x){if(x.s===SS.state)ms=x});
+  var mrows="";
+  if(ms){
+    var g=ms.lat[0],p=ms.lat[1],ap=appearedFor(SS.state);
+    mrows='<h2 class="sp24" style="font-size:18px">MBBS seats in '+esc(SS.state)+", "+esc(D.mbbs_states.year)+'</h2><div class="sp12">'+statGrid([
+      {l:"Government seats",v:IN(g),s:"NMC list, 21-11-2026"},
+      {l:"Private seats",v:IN(p),s:PCT(p,g+p)+" of the state's seats"},
+      {l:"All MBBS seats",v:IN(g+p),s:PCT(g+p,D.mbbs_states.totals.lat[0]+D.mbbs_states.totals.lat[1])+" of India's listed seats"},
+      {l:"NEET UG 2026 appeared per seat",v:ap?String(Math.round(10*ap/(g+p))/10):"\u2014",s:"students registered here, seats here"}
+    ],4)+"</div>";
+  }else{
+    mrows='<p class="mute sp12">No MBBS college is listed in '+esc(SS.state)+" for 2026-27.</p>";
+  }
   var h='<p class="sp12"><b>'+esc(SS.state)+"</b> ranks "+rank+" of "+T.length+" states and UTs by NEET UG "+y2+" registrations.</p>"+
    '<div class="scroll sp12"><table><thead><tr><th>Measure</th><th>What it means</th><th style="text-align:right">NEET UG '+y1+'</th><th style="text-align:right">NEET UG '+y2+'</th><th style="text-align:right">Change</th></tr></thead><tbody>'+
    rows2.map(function(r){return "<tr><td><b>"+esc(r[0])+'</b></td><td class="mute">'+esc(r[1])+'</td><td class="n">'+r[2]+'</td><td class="n">'+r[3]+'</td><td class="n">'+r[4]+"</td></tr>"}).join("")+"</tbody></table></div>";
+  h+=mrows;
   var st=D.exams.filter(function(x){return x.scope==="state"&&x.state===SS.state});
   h+='<h2 class="sp24" style="font-size:18px">Entrance exams from '+esc(SS.state)+"</h2>";
   if(st.length){
@@ -443,6 +505,23 @@ function detailPage(x){
   h+=band("<h2>Key dates</h2>"+kv([["Registration",x.reg],["Exam date",x.ex],["Mode",x.m],["Conducted by",x.b],["Scope",x.scope==="state"?"State exam, "+x.state:SCOPE[x.scope]]]));
   h+=band("<h2>Pattern and marks</h2>"+(x.d?kv(x.d):'<div class="confirm sp12">Not yet researched. Check the official bulletin.</div>'));
   if(x.cmp)h+=band("<h2>Session 1 and Session 2</h2>"+'<div class="scroll sp12"><table><thead><tr><th></th><th>Session 1</th><th>Session 2</th></tr></thead><tbody>'+x.cmp.map(function(r){return'<tr><td class="k">'+esc(r[0])+"</td><td>"+esc(r[1])+"</td><td>"+esc(r[2])+"</td></tr>"}).join("")+"</tbody></table></div>");
+  if(/^neet-ug/.test(x.id)){
+    var mb=D.stats.seats.mbbs.rows.filter(function(r){return r.y==="2026"})[0],ml=D.mbbs_states.totals.lat;
+    h+=band("<h2>MBBS seats, government and private</h2>"+statGrid([
+      {l:"Government seats, 2026-27",v:IN(ml[0]),s:"NMC college list, 21-11-2026"},
+      {l:"Private seats, 2026-27",v:IN(ml[1]),s:PCT(ml[1],ml[0]+ml[1])+" of the listed seats"},
+      {l:"All MBBS seats (Health Ministry)",v:IN(mb.total),s:"includes AIIMS, JIPMER and similar"}
+    ],3)+'<p class="sp12"><a href="#/statistics">See the split state by state and the five-year trend</a></p>');
+  }
+  if(/^jee-(main|advanced)/.test(x.id)){
+    var j=D.stats.seats.josaa.rows.filter(function(r){return r.y==="2026"})[0];
+    h+=band("<h2>Seats through JoSAA, 2026</h2>"+statGrid([
+      {l:"IIT seats",v:IN(j.iit),s:"23 IITs and IISc, through JEE Advanced"},
+      {l:"NIT seats",v:IN(j.nit),s:"through JEE Main"},
+      {l:"IIIT seats",v:IN(j.iiit),s:"through JEE Main"},
+      {l:"Other GFTI seats",v:IN(j.gfti),s:"through JEE Main"}
+    ],4)+'<p class="sp12"><a href="#/statistics">See the seats in each IIT and NIT</a></p>');
+  }
   h+=band("<h2>Notes</h2><p>"+esc(x.note)+'</p><div class="act sp12">'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener"><button type="button">Open the official site</button></a>':"")+(x.cal?'<button class="ghost" id="calBtn" type="button">Add key dates to calendar</button>':"")+"</div>");
   h+=footer();
   $("app").innerHTML=h;wire();
@@ -465,7 +544,7 @@ function route(){
 function fail(e){
   $("app").innerHTML=band('<div class="err"><b>The data could not be loaded.</b><p class="sp12">Open this page through its web address, not as a file. To test on your computer run <code>python3 -m http.server</code> in this folder and open <code>http://localhost:8000</code>. ('+esc(e&&e.message||e)+")</p></div>");
 }
-var names=["exams","stats","careers","colleges","states","meta"];
+var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes"];
 Promise.all(names.map(function(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(n+".json "+r.status);return r.json()})}))
  .then(function(a){names.forEach(function(n,i){D[n]=a[i]});window.addEventListener("hashchange",route);route()})
  .catch(fail);

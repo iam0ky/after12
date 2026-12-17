@@ -2,7 +2,7 @@
 """Daily refresh, run by GitHub Actions (also fine to run by hand).
 
 What it does
-1. Stamps data/meta.json with today's build date.
+1. Stamps data/meta.json with the build date and time (IST).
 2. Fetches every official page listed in data/exams.json and compares a hash of the
    visible text with the one saved in data/watch.json.
 3. Writes changes.md (not committed) listing pages that changed or can't be reached,
@@ -74,7 +74,7 @@ def main():
     wp.write_text(json.dumps(new_watch, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     mp = DATA / "meta.json"
     meta = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {}
-    meta["built"] = today
+    meta["built"] = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).replace(microsecond=0).isoformat()
     mp.write_text(json.dumps(meta, indent=1) + "\n", encoding="utf-8")
 
     out = ROOT / "changes.md"
