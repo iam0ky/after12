@@ -201,6 +201,7 @@ function statsPage(){
   h+=band(seatStates());
   h+=band(jeeBlock());
   h+=band(instBlock());
+  h+=band(cutoffBlock());
   h+=band("<h2>By state</h2><p class=\"mute\">NEET UG 2025 and 2026 for one state, with that state's own entrance exams.</p>"+
     '<div class="set sp12"><label>State<select id="sState">'+opt(D.states.rows.filter(function(r){return r.s.indexOf("Others")<0}).map(function(r){return[r.s,r.s]}),SS.state)+"</select></label></div>"+
     '<div id="stateOut" class="sp24"></div>');
@@ -218,6 +219,7 @@ function glossary(){
     ["Appeared","Actually sat the exam. For JEE Advanced, sat both papers."],
     ["Qualified","Scored at or above the exam's cut-off. For NEET this means eligible for counselling. It does not mean a seat was won."],
     ["Qualified of appeared","Qualified divided by appeared: roughly how many in every 100 test-takers cleared the cut-off."],
+    ["Qualifying cut-off","The lowest mark or percentile that still counts as qualified. It decides who may go to counselling or sit the next exam, not who gets a seat. Seats are won on rank, using each college's own closing rank."],
     ["Appeared per seat","Appeared divided by seats. It shows how crowded the race is, not a student's chance, because many candidates are also after other courses."],
     ["YoY","Year on year: the change from the year before, in per cent."]
   ]);
@@ -241,10 +243,10 @@ function trendTable(rows,note){
     var v=r.v;
     h+='<tr><td><b>'+esc(r.l)+"</b>"+(r.d?'<br><span class="mute">'+esc(r.d)+"</span>":"")+"</td>"+
       v.map(function(x,i){
-        var p=i?yoy(v[i-1],x):null;
-        return '<td class="n">'+(x==null?"\u2014":(r.f?r.f(x):IN(x)))+(p==null?"":'<br><span class="mute">'+yoyTxt(p)+"</span>")+"</td>";
+        var p=i?(r.abs?(v[i-1]==null||x==null?null:Math.round(100*(x-v[i-1]))/100):yoy(v[i-1],x)):null;
+        return '<td class="n">'+(x==null?"\u2014":(r.f?r.f(x):IN(x)))+(p==null?"":'<br><span class="mute">'+(r.abs?(p>0?"+":(p<0?"\u2212":""))+Math.abs(p)+" pts":yoyTxt(p))+"</span>")+"</td>";
       }).join("")+
-      '<td class="n">'+(function(){var a=v[0],b=v[v.length-1],p=yoy(a,b);return p==null?"\u2014":yoyTxt(p)})()+"</td><td>"+spark(v)+"</td></tr>";
+      '<td class="n">'+(function(){var a=v[0],b=v[v.length-1];if(r.abs){var q=a==null||b==null?null:Math.round(100*(b-a))/100;return q==null?"\u2014":(q>0?"+":(q<0?"\u2212":""))+Math.abs(q)+" pts"}var p=yoy(a,b);return p==null?"\u2014":yoyTxt(p)})()+"</td><td>"+spark(v)+"</td></tr>";
   });
   return h+"</tbody></table></div>"+(note||"");
 }
@@ -314,6 +316,26 @@ function instBlock(){
    '<h2 class="sp24" style="font-size:18px">NITs: about '+IN(T.nit_listed)+" seats listed of "+IN(T.nit_official)+"</h2>"+instTable(J.nit,tot,"Institute")+
    '<p class="mute sp12">'+esc(J.note_nit)+"</p><p class=\"mute sp12\">"+esc(J.note_iiit)+"</p>"+src(J);
   return h;
+}
+
+function cutoffBlock(){
+  var C=D.cutoffs;
+  var f1=function(x){return String(x)};
+  var nr=[
+    {l:"General and EWS, 50th percentile",d:"Lowest qualifying mark out of 720",v:C.neet.gen,f:f1},
+    {l:"OBC, SC and ST, 40th percentile",d:"Lowest qualifying mark out of 720",v:C.neet.obc,f:f1}
+  ];
+  var jm=C.jeemain.rows.map(function(r){return{l:r[0],d:"Percentile",v:r.slice(1),f:function(x){return x.toFixed(2)},abs:true}});
+  var ja=[
+    {l:"Common rank list (open)",d:"Minimum aggregate marks out of 360",v:C.jeeadv.crl,f:f1},
+    {l:"OBC-NCL and EWS",d:"Minimum aggregate marks out of 360",v:C.jeeadv.obc,f:f1},
+    {l:"SC, ST and disability lists",d:"Minimum aggregate marks out of 360",v:C.jeeadv.sc,f:f1},
+    {l:"Minimum in each subject, common list",d:"Out of 120 per subject",v:C.jeeadv.crl_subj,f:f1}
+  ];
+  return "<h2>Qualifying cut-offs, 2022 to 2026</h2><p class=\"mute\">The cut-off is the line you must clear to qualify. It is not the cut-off for a seat. The small figure under each number is the change from the year before.</p>"+
+   '<h2 class="sp24" style="font-size:18px">NEET UG qualifying marks</h2>'+trendTable(nr,'<p class="mute sp12">'+esc(C.neet.note)+"</p>"+src(C.neet))+
+   '<h2 class="sp24" style="font-size:18px">JEE Main cut-off for JEE Advanced (percentile)</h2>'+trendTable(jm,'<p class="mute sp12">'+esc(C.jeemain.note)+"</p>"+src(C.jeemain))+
+   '<h2 class="sp24" style="font-size:18px">JEE Advanced qualifying marks</h2>'+trendTable(ja,'<p class="mute sp12">'+esc(C.jeeadv.note)+"</p>"+src(C.jeeadv));
 }
 function neetBlock(){
   var S=D.stats,N=S.tables[0],mb=S.seats.mbbs,M=mb.rows;
@@ -552,7 +574,7 @@ function route(){
 function fail(e){
   $("app").innerHTML=band('<div class="err"><b>The data could not be loaded.</b><p class="sp12">Open this page through its web address, not as a file. To test on your computer run <code>python3 -m http.server</code> in this folder and open <code>http://localhost:8000</code>. ('+esc(e&&e.message||e)+")</p></div>");
 }
-var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser"];
+var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs"];
 Promise.all(names.map(function(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(n+".json "+r.status);return r.json()})}))
  .then(function(a){names.forEach(function(n,i){D[n]=a[i]});window.addEventListener("hashchange",route);route()})
  .catch(fail);

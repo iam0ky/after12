@@ -1,0 +1,166 @@
+{
+ "years": [
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "neet": {
+  "gen": [
+   117,
+   137,
+   162,
+   144,
+   213
+  ],
+  "obc": [
+   93,
+   107,
+   127,
+   113,
+   177
+  ],
+  "gen_top": [
+   715,
+   720,
+   720,
+   686,
+   715
+  ],
+  "obc_top": [
+   116,
+   136,
+   161,
+   143,
+   212
+  ],
+  "note": "Lowest mark that qualifies, out of 720. General and EWS need the 50th percentile; OBC, SC and ST need the 40th (General with disability 45th). The percentile rule has not changed, so the marks move with how hard the paper was and how everyone scored. 2024 is the revised figure after NTA's rechecked result; the first published figure was 164. 2026 is the Re-NEET exam.",
+  "src": [
+   [
+    "NEET qualifying marks, 2022 to 2026 (Vedantu)",
+    "https://www.vedantu.com/neet/neet-cut-off"
+   ],
+   [
+    "NEET qualifying marks (Careers360)",
+    "https://medicine.careers360.com/articles/neet-qualifying-marks"
+   ],
+   [
+    "NEET 2026 cut-off from NTA key data (MSM Unify)",
+    "https://www.msmunify.com/in/exams/neet-ug/cut-offs"
+   ]
+  ]
+ },
+ "jeemain": {
+  "rows": [
+   [
+    "General",
+    88.41,
+    90.78,
+    93.24,
+    93.1,
+    93.41
+   ],
+   [
+    "EWS",
+    63.11,
+    75.62,
+    81.33,
+    80.38,
+    82.42
+   ],
+   [
+    "OBC-NCL",
+    67.01,
+    73.61,
+    79.68,
+    79.43,
+    80.92
+   ],
+   [
+    "SC",
+    43.08,
+    51.98,
+    60.09,
+    61.15,
+    63.92
+   ],
+   [
+    "ST",
+    26.78,
+    37.23,
+    46.7,
+    47.9,
+    52.02
+   ]
+  ],
+  "note": "The JEE Main percentile that earns the right to sit JEE Advanced (about the top 2,50,000 candidates). It is not a pass mark for NITs, IIITs or other colleges, which fill by rank and have their own closing ranks. The 2026 figures come from the NTA numbers carried by three sites (General 93.4123549, EWS 82.4164528, OBC-NCL 80.9232583, SC 63.9172792, ST 52.0174712). Other pages show different 2026 EWS, SC and ST values, so confirm against NTA's notice.",
+  "src": [
+   [
+    "JEE Main cut-off 2022 to 2025 (Supertutor)",
+    "https://supertutor.in/resources/blog/jee-main-cutoff/"
+   ],
+   [
+    "JEE Main 2026 official cut-off (Sikar Coachings)",
+    "https://www.sikarcoachings.com/jee-main-session-2-cutoff-category-wise/"
+   ],
+   [
+    "JEE Main cut-off trend (Academy Check)",
+    "https://academycheck.com/blog/jee-main-2026-cutoff-jee-advanced-minimum-marks"
+   ]
+  ]
+ },
+ "jeeadv": {
+  "crl": [
+   55,
+   86,
+   109,
+   74,
+   92
+  ],
+  "obc": [
+   50,
+   77,
+   98,
+   66,
+   82
+  ],
+  "sc": [
+   28,
+   43,
+   54,
+   37,
+   46
+  ],
+  "crl_subj": [
+   5,
+   8,
+   10,
+   7,
+   8
+  ],
+  "note": "Minimum aggregate marks, out of 360, to get on the JEE Advanced rank list, with the common rank list (open category) first. OBC-NCL and EWS share one cut-off, and SC, ST and disability lists share another. A candidate also needs a minimum mark in each of Physics, Chemistry and Maths (shown for the common list). 2025 and 2026 are lower or higher mainly with paper difficulty. 2026 figures come from two coaching sites; confirm on jeeadv.ac.in. This is not the IIT admission cut-off, which is the closing rank for each IIT and branch.",
+  "src": [
+   [
+    "JEE Advanced cut-off 2022 to 2024 (PW)",
+    "https://www.pw.live/iit-jee/exams/jee-advanced-2024-category-wise-last-5-year-cutoff"
+   ],
+   [
+    "JEE Advanced 2023 cut-off (SATHEE, IIT Kanpur)",
+    "https://sathee.iitk.ac.in/article/engineering/jee_advanced_eligibility_criteria_2024_releasedage_limit_qualification_aggregate_marks"
+   ],
+   [
+    "JEE Advanced 2025 cut-off (PW)",
+    "https://www.pw.live/jee/jee-advanced-cutoff"
+   ],
+   [
+    "JEE Advanced 2025 and 2026 cut-off (Motion)",
+    "https://motion.ac.in/examinfo/jee-advanced-cutoff/"
+   ],
+   [
+    "JEE Advanced 2026 cut-off (Matrix)",
+    "https://www.matrixedu.in/blog/jee-advanced-cutoff/"
+   ]
+  ]
+ }
+}
