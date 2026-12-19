@@ -12,7 +12,7 @@
  "https://cee.kerala.gov.in": {
   "changed": "2026-12-19",
   "checked": "2026-12-19",
-  "hash": "7e616669b5bc93c09e67ede090b2322f74ece0191c37ba71ef37c74fe4cda039",
+  "hash": "f797ab0661174159c5074fa5e5f748e7f41d75e95fee62bdbc53fabf41b605aa",
   "ok": true
  },
  "https://cetcell.mahacet.org": {
@@ -108,8 +108,9 @@
  "https://upsc.gov.in": {
   "changed": "2026-12-19",
   "checked": "2026-12-19",
+  "error": "<urlopen error timed out>",
   "hash": "5b8d1303b5ac11c2972191d5416be55b4f9debafeedc3d5b1443d13099b576d5",
-  "ok": true
+  "ok": false
  },
  "https://viteee.vit.ac.in": {
   "checked": "2026-12-19",
