@@ -30,6 +30,16 @@ jobs:
       - name: Check official pages and stamp the build date
         run: python scripts/refresh.py
 
+      - name: Cross-check the data files
+        run: python scripts/validate.py
+        continue-on-error: true   # a failed check opens an issue; it does not stop the site from deploying
+
+      - name: Open an issue if a data check failed or needs a look
+        if: hashFiles('validation.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Data checks $(date -u +%F)" --body-file validation.md
+
       - name: Commit refreshed data
         run: |
           git config user.name "github-actions[bot]"

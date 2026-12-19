@@ -54,3 +54,10 @@ Not on the site yet: WBJEE, GUJCET, OJEE, ISI, CMI, NATA, AFCAT, INET, NCHM JEE,
 - `data/mbbs_states.json`: state-wise MBBS seats, government and private, two NMC snapshots.
 - `data/josaa_institutes.json`: seats in each IIT and NIT, JoSAA 2026.
 - `data/meta.json` `built` now holds the build date and time in IST, stamped by the daily action.
+
+
+## Data checks
+
+`scripts/validate.py` cross-checks the data files (seat totals, state tables, cut-offs, year-on-year jumps) and runs in the daily workflow. It changes nothing. If a check fails or needs a look, the workflow opens an issue named "Data checks". Run it by hand with `python scripts/validate.py`.
+
+More data files: `iiser.json` (the seven IISERs), `cutoffs.json` (qualifying cut-offs) and `mbbs_places.json` (MBBS seats by district, mapped by hand and unverified).

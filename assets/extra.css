@@ -25,3 +25,6 @@ td.k{width:30%;color:var(--ink-muted);font-size:14px}
 nav.act button{min-height:40px}
 h2 .mute{font-weight:400}
 td br+.mute{display:block;margin-top:2px;max-width:42ch}
+
+.red{color:#c62828;font-weight:600}
+@media (prefers-color-scheme:dark){.red{color:#ff6b6b}}

@@ -88,8 +88,9 @@ function header(title,lead,page){
 }
 function footer(){
   var m=D.meta||{};
-  return band('<p class="mute">Exam data last researched '+esc(dmy(m.researched))+". Page rebuilt "+esc(dmyt(m.built))+". Status and days left are worked out in your browser from today's date, so they are always current. Verify every date on the official site before you pay or apply.</p>"+
-   '<p class="mute sp12">Course, college and career notes are from the family workbook and are not verified unless a row says so.</p>');
+  return band('<p class="mute">Exam data last researched '+esc(dmy(m.researched))+". Page rebuilt <span class=\"red\">"+esc(dmyt(m.built))+"</span>. Status and days left are worked out in your browser from today's date, so they are always current. Verify every date on the official site before you pay or apply.</p>"+
+   '<p class="mute sp12">Course, college and career notes are from the family workbook and are not verified unless a row says so.</p>'+
+   '<p class="red sp12">This is NOT an official website. It is built for my own consumption. Check every date, seat count and cut-off on the official site before you rely on it.</p>');
 }
 function wire(){
   var t=$("themeBtn");if(t)t.onclick=cycleTheme;
@@ -104,7 +105,7 @@ function examsPage(){
   var all=exams();
   var cnt=function(f){return all.filter(f).length};
   var h=header("Entrance exams after Std 12","Dates, mode, pattern and marks for the 2027 admission cycle. State exams are highlighted. Click any exam for its own page.","exams");
-  h=h.replace(/(<p class="lead">[^<]*)(<\/p>)/,"$1 <span class=\"mute\">Last rebuilt "+esc(dmyt(D.meta.built))+".</span>$2");
+  h=h.replace(/(<p class="lead">[^<]*)(<\/p>)/,"$1 <span class=\"red\">Last rebuilt "+esc(dmyt(D.meta.built))+".</span>$2");
   h+=band(statGrid([
     {l:"Open now",v:String(cnt(function(i){return i.s.k==="open"||i.s.k==="urgent"})),s:"registration windows running"},
     {l:"Closing within 14 days",v:String(cnt(function(i){return i.s.k==="urgent"})),s:"apply first",bad:cnt(function(i){return i.s.k==="urgent"})>0},
@@ -378,6 +379,15 @@ function jeeBlock(){
 }
 function stateRow(name){var r=null;D.states.rows.forEach(function(x){if(x.s===name)r=x});return r}
 function sum(year,i){var t=0;D.states.rows.forEach(function(x){t+=x.y[year][i]});return t}
+function placeTable(s){
+  var P=D.mbbs_places,L=P.states[s];if(!L)return"";
+  var tg=0,tp=0,tn=0;L.forEach(function(x){tg+=x[1];tp+=x[2];tn+=x[3]});
+  var mx=Math.max.apply(null,L.map(function(x){return x[1]+x[2]}));
+  return '<h2 class="sp24" style="font-size:18px">MBBS seats by district in '+esc(s)+'</h2><p class="mute sp12">'+esc(P.note)+"</p>"+
+   '<div class="scroll sp12"><table><thead><tr><th>District</th><th>Towns in the NMC list</th><th style="text-align:right">Colleges</th><th style="text-align:right">Government seats</th><th style="text-align:right">Private seats</th><th style="text-align:right">All seats</th><th>Share</th></tr></thead><tbody>'+
+   L.map(function(x){var t=x[1]+x[2];return "<tr><td>"+((x[0].indexOf("Not given")===0||x[0].indexOf("not identified")>0)?'<span class="mute">'+esc(x[0])+"</span>":"<b>"+esc(x[0])+"</b>")+'</td><td class="mute">'+esc(x[4])+'</td><td class="n">'+x[3]+'</td><td class="n">'+IN(x[1])+'</td><td class="n">'+IN(x[2])+'</td><td class="n">'+IN(t)+'</td><td><span class="cell-bar"><span class="barcol" style="width:'+Math.round(100*t/mx)+'%"></span></span></td></tr>'}).join("")+
+   '<tr><td><b>Total</b></td><td></td><td class="n"><b>'+tn+'</b></td><td class="n"><b>'+IN(tg)+'</b></td><td class="n"><b>'+IN(tp)+'</b></td><td class="n"><b>'+IN(tg+tp)+"</b></td><td></td></tr></tbody></table></div>"+src(P);
+}
 function stateOut(){
   var r=stateRow(SS.state),T=D.states.rows.filter(function(x){return x.s.indexOf("Others")<0});
   var y1="2025",y2="2026",a=r.y[y1],b=r.y[y2];
@@ -399,7 +409,7 @@ function stateOut(){
       {l:"Private seats",v:IN(p),s:PCT(p,g+p)+" of the state's seats"},
       {l:"All MBBS seats",v:IN(g+p),s:PCT(g+p,D.mbbs_states.totals.lat[0]+D.mbbs_states.totals.lat[1])+" of India's listed seats"},
       {l:"NEET UG 2026 appeared per seat",v:ap?String(Math.round(10*ap/(g+p))/10):"\u2014",s:"students registered here, seats here"}
-    ],4)+"</div>";
+    ],4)+"</div>"+placeTable(SS.state);
   }else{
     mrows='<p class="mute sp12">No MBBS college is listed in '+esc(SS.state)+" for 2026-27.</p>";
   }
@@ -574,7 +584,7 @@ function route(){
 function fail(e){
   $("app").innerHTML=band('<div class="err"><b>The data could not be loaded.</b><p class="sp12">Open this page through its web address, not as a file. To test on your computer run <code>python3 -m http.server</code> in this folder and open <code>http://localhost:8000</code>. ('+esc(e&&e.message||e)+")</p></div>");
 }
-var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs"];
+var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs","mbbs_places"];
 Promise.all(names.map(function(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(n+".json "+r.status);return r.json()})}))
  .then(function(a){names.forEach(function(n,i){D[n]=a[i]});window.addEventListener("hashchange",route);route()})
  .catch(fail);
