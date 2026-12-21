@@ -12,7 +12,7 @@
  "https://cee.kerala.gov.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "3e32ef0160d2b36bdc2b135848c41263909bb3400f8ad9317e86a43558a0cc1d",
+  "hash": "1216594fab069107e87d5ac18200c4fffea35437ba4a3c7040a54650acccc8a1",
   "ok": true
  },
  "https://cetcell.mahacet.org": {
@@ -32,9 +32,8 @@
  },
  "https://comedk.org": {
   "checked": "2026-12-21",
-  "error": "<urlopen error timed out>",
   "hash": "1cb795cade9b0ee331207822e2de41b9ac971d759c9cd330dbccb2f8ed1a1120",
-  "ok": false
+  "ok": true
  },
  "https://consortiumofnlus.ac.in": {
   "checked": "2026-12-21",
@@ -44,7 +43,7 @@
  "https://cuet.nta.nic.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "8c38124c12e31c6c22603e8bbbde167864cdb0c51c43eb17915b4ec68abc9e0a",
+  "hash": "2950da521fb8798c6b403c1e1b2c526244b3438bf71fc8e0136e1746ce87ce57",
   "ok": true
  },
  "https://eapcet.tgche.ac.in": {
@@ -88,7 +87,7 @@
  "https://neet.nta.nic.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "3b379cbb3ca5825f5449804a078004275567d502d23714b2dcc05526d8102bb7",
+  "hash": "5ded4b9e7c6fef74ea984994b0b4a8fb458a69a20019424bb37e627920c64e1c",
   "ok": true
  },
  "https://nift.ac.in": {
@@ -97,9 +96,9 @@
   "ok": true
  },
  "https://srmist.edu.in": {
-  "changed": "2026-12-20",
+  "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "7195257d776e034845725fb89cfc3dd30a6ba0a05c8566b20b2b452f4a0b5917",
+  "hash": "dd6b4d665b4e7614bd7d04e6f9f16625f310c246d45f0f6ad12c9f6f755d748f",
   "ok": true
  },
  "https://uceed.iitb.ac.in": {
@@ -110,7 +109,7 @@
  "https://upsc.gov.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "32fdc0040fed154614830cfe48acaa8fe24f360f6a98983996a9aada430dd04c",
+  "hash": "b0f06c2f0f1acd6dd4a1b61e3adb806ddf48fbac55ae30037107381bddda14e4",
   "ok": true
  },
  "https://viteee.vit.ac.in": {
@@ -119,9 +118,9 @@
   "ok": true
  },
  "https://www.icar.org.in": {
-  "changed": "2026-12-19",
+  "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "45235fc62d24bb37fe9c291138832b43850cc3fea95388551ce4fc08b0cc7db1",
+  "hash": "9272143210244c64bb29bef8e1d3e5cb6b81cf0eeadda2681ce0f89e6b876587",
   "ok": true
  },
  "https://www.nestexam.in": {
