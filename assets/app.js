@@ -79,7 +79,7 @@ function kv(pairs){
   return '<div class="scroll"><table><tbody>'+pairs.map(function(p){return '<tr><td class="k">'+esc(p[0])+"</td><td>"+esc(p[1])+"</td></tr>"}).join("")+"</tbody></table></div>";
 }
 function opt(a,cur){return a.map(function(o){return '<option value="'+esc(o[0])+'"'+(o[0]===cur?" selected":"")+">"+esc(o[1])+"</option>"}).join("")}
-var NAV=[["exams","Exams","#/"],["before","Before the boards","#/before-boards"],["stats","Statistics","#/statistics"],["guide","Which route fits","#/guide"],["colleges","Colleges","#/colleges"]];
+var NAV=[["exams","Exams","#/"],["before","Before the boards","#/before-boards"],["stats","Statistics","#/statistics"],["general","General","#/general"],["colleges","Colleges","#/colleges"]];
 function header(title,lead,page){
   var nav='<nav class="act sp24" aria-label="Sections">'+NAV.map(function(n){
     return '<button type="button" class="'+(n[0]===page?"":"ghost")+'" data-go="'+n[2]+'"'+(n[0]===page?' aria-current="page"':"")+">"+esc(n[1])+"</button>";
@@ -442,9 +442,8 @@ function allStates(){
 }
 
 /* ---------- 4. which route fits ---------- */
-function guidePage(){
-  var C=D.careers;
-  var h=header("Which route fits","The NEET versus JEE questions, and what Physics, Chemistry and Biology students can do besides MBBS. From the family workbook.","guide");
+function routeHtml(){
+  var C=D.careers,h="";
   h+=band("<h2>Choose the route that fits the student</h2>"+
    '<div class="two sp12"><div class="confirm"><b>NEET suits a student who</b><ul><li>loves biology and human care</li><li>can study long hours, consistently</li><li>handles emotional pressure</li><li>has a family that can support them until about 35</li></ul><p class="mute sp12">NEET allows unlimited attempts.</p></div>'+
    '<div class="confirm"><b>JEE suits a student who</b><ul><li>likes Maths and problem solving</li><li>wants to start earning early</li><li>can keep upgrading skills</li><li>likes innovation and technology</li></ul><p class="mute sp12">JEE Main can be attempted in three consecutive years.</p></div></div>'+
@@ -454,8 +453,7 @@ function guidePage(){
     return "<tr><td><b>"+esc(c.cat)+"</b></td><td>"+esc(c.opts.join(", "))+"</td><td>"+esc(c.lead)+"</td><td>"+esc(c.route)+"</td></tr>";
    }).join("")+"</tbody></table></div>"+
    '<div class="confirm sp12"><b>Points in the notes, not verified</b><ul>'+C.claims.map(function(c){return "<li>"+esc(c)+"</li>"}).join("")+"</ul></div>");
-  h+=footer();
-  $("app").innerHTML=h;wire();
+  return h;
 }
 
 /* ---------- 5. colleges ---------- */
@@ -517,6 +515,32 @@ function findOut(q){
      return "<tr><td><b>"+esc(z.n)+'</b><br><span class="mute">'+esc(z.w)+"</span></td><td>"+esc(z.c)+"</td><td>"+(ex+(ex&&tt?"<br>":"")+tt||'<span class="mute">Not noted</span>')+'</td><td class="mute">'+esc(z.r)+(z.u?" Not yet checked on the college's own page.":"")+"</td></tr>";
    }).join("")+"</tbody></table></div>"+(res.length>30?'<p class="mute sp12">Showing 30 of '+res.length+". Type more of the name to narrow it down.</p>":"")+
    '<p class="mute sp12">'+esc(CI.note)+"</p>";
+}
+var GF="All";
+function generalPage(){
+  var G=D.general;
+  var h=header("General","Plain answers to the questions that come up again and again: which route fits the student, who runs which exam, what qualified means, and how the routes differ for engineering, medical and other courses.","general");
+  h+=band('<div class="act" id="gchips" role="group" aria-label="Filter by area"></div>');
+  h+='<div id="groute"></div>'+band('<div id="gout"></div>');
+  h+=footer();$("app").innerHTML=h;wire();generalOut();
+}
+function generalOut(){
+  var G=D.general,chips=$("gchips");
+  chips.innerHTML=["All","Which route fits"].concat(G.sections.map(function(s){return s.t})).map(function(f){
+    return '<button type="button" class="'+(f===GF?"":"ghost")+'" data-f="'+esc(f)+'">'+esc(f)+"</button>";
+  }).join("");
+  chips.querySelectorAll("button").forEach(function(b){b.onclick=function(){GF=b.getAttribute("data-f");generalOut()}});
+  var h="";
+  $("groute").innerHTML=(GF==="All"||GF==="Which route fits")?routeHtml():"";
+  G.sections.forEach(function(s){
+    if(GF!=="All"&&GF!==s.t)return;
+    h+='<h2 class="sp24">'+esc(s.t)+' <span class="mute">'+s.items.length+"</span></h2><div class=\"tiles sp12\">"+s.items.map(function(i){
+      return '<div class="tile"><b>'+esc(i.q)+"</b>"+i.a.map(function(p){return '<p class="sp8">'+esc(p)+"</p>"}).join("")+
+       (i.l.length?'<p class="sp8">'+i.l.map(function(l){return '<a href="'+esc(l[1])+'">'+esc(l[0])+"</a>"}).join(" &middot; ")+"</p>":"")+
+       (i.v?'<p class="sp8">'+tag("Check","tag")+' <span class="mute">From my own knowledge or reports that differ. Confirm on the official page.</span></p>':"")+"</div>";
+    }).join("")+"</div>";
+  });
+  $("gout").innerHTML=h+'<p class="mute sp12">'+esc(G.note)+"</p>";
 }
 function collegeOut(){
   var K=D.colleges,q=CF.q.toLowerCase();
@@ -619,11 +643,11 @@ function detailPage(x){
 function route(){
   var hs=location.hash.replace(/^#\/?/,""),x=null,title="Entrance exams after Std 12";
   if(hs.indexOf("exam/")===0)x=exById(hs.slice(5));
-  else if(hs&&!/^(before-boards|statistics|guide|colleges)$/.test(hs))x=exById(hs);
+  else if(hs&&!/^(before-boards|statistics|general|colleges)$/.test(hs))x=exById(hs);
   if(x){document.title=x.n+" \u00b7 "+title;detailPage(x)}
   else if(hs==="before-boards"){document.title="Before the boards \u00b7 "+title;beforePage()}
   else if(hs==="statistics"){document.title="Statistics \u00b7 "+title;statsPage()}
-  else if(hs==="guide"){document.title="Which route fits \u00b7 "+title;guidePage()}
+  else if(hs==="general"||hs==="guide"){document.title="General \u00b7 "+title;generalPage()}
   else if(hs==="colleges"){document.title="Colleges \u00b7 "+title;collegesPage()}
   else{document.title=title;examsPage()}
   window.scrollTo(0,0);
@@ -631,7 +655,7 @@ function route(){
 function fail(e){
   $("app").innerHTML=band('<div class="err"><b>The data could not be loaded.</b><p class="sp12">Open this page through its web address, not as a file. To test on your computer run <code>python3 -m http.server</code> in this folder and open <code>http://localhost:8000</code>. ('+esc(e&&e.message||e)+")</p></div>");
 }
-var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs","mbbs_places","college_index"];
+var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs","mbbs_places","college_index","general"];
 Promise.all(names.map(function(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(n+".json "+r.status);return r.json()})}))
  .then(function(a){names.forEach(function(n,i){D[n]=a[i]});window.addEventListener("hashchange",route);route()})
  .catch(fail);
