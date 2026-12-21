@@ -12,7 +12,7 @@
  "https://cee.kerala.gov.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "8315817deb8fe7a9a9326b6a1f776db7bea3cb72936304b744cfbd2ee3f7f7ef",
+  "hash": "3e32ef0160d2b36bdc2b135848c41263909bb3400f8ad9317e86a43558a0cc1d",
   "ok": true
  },
  "https://cetcell.mahacet.org": {
@@ -32,8 +32,9 @@
  },
  "https://comedk.org": {
   "checked": "2026-12-21",
+  "error": "<urlopen error timed out>",
   "hash": "1cb795cade9b0ee331207822e2de41b9ac971d759c9cd330dbccb2f8ed1a1120",
-  "ok": true
+  "ok": false
  },
  "https://consortiumofnlus.ac.in": {
   "checked": "2026-12-21",
@@ -43,7 +44,7 @@
  "https://cuet.nta.nic.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "2950da521fb8798c6b403c1e1b2c526244b3438bf71fc8e0136e1746ce87ce57",
+  "hash": "8c38124c12e31c6c22603e8bbbde167864cdb0c51c43eb17915b4ec68abc9e0a",
   "ok": true
  },
  "https://eapcet.tgche.ac.in": {
@@ -109,7 +110,7 @@
  "https://upsc.gov.in": {
   "changed": "2026-12-21",
   "checked": "2026-12-21",
-  "hash": "7c0034e64ea9009fd991925e7df01ce2b5f30a2365fc534e45f2153f9dfc8fdc",
+  "hash": "32fdc0040fed154614830cfe48acaa8fe24f360f6a98983996a9aada430dd04c",
   "ok": true
  },
  "https://viteee.vit.ac.in": {
