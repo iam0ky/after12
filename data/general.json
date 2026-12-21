@@ -1,0 +1,283 @@
+{
+ "note": "Explanations are written for this site from the exam pages and the notes in this project. A tag on a card means the point is from my own knowledge or reports that differ, so check the official source.",
+ "sections": [
+  {
+   "id": "General",
+   "t": "General",
+   "items": [
+    {
+     "k": "Who does what",
+     "q": "NTA, KEA, MCC, JoSAA: who runs what",
+     "a": [
+      "NTA (National Testing Agency) conducts the national exams: NEET UG, JEE Main and CUET UG. It sets the paper and gives you a score or rank.",
+      "KEA (Karnataka Examinations Authority) conducts KCET and runs Karnataka's counselling and seat allotment. It does not conduct NEET or JEE.",
+      "MCC runs counselling for the 15% All India quota in medical colleges. JoSAA runs counselling for IITs, NITs, IIITs and GFTIs.",
+      "Each state has its own body for its state quota. Private and deemed universities often run their own exams and counselling."
+     ],
+     "l": [
+      [
+       "NEET counselling rounds",
+       "#/exam/neet-ug-2027"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "Qualified",
+     "q": "What does \"qualified\" mean?",
+     "a": [
+      "It means your score is at or above a cut-off set after the exam. It is about marks only, not about whether you get a seat.",
+      "NEET UG: General and EWS need the 50th percentile, OBC, SC and ST the 40th, and General with disability the 45th. JEE Main: the percentile needed to sit JEE Advanced. JEE Advanced: minimum marks to be on the rank list.",
+      "The Statistics page has these cut-offs year by year."
+     ],
+     "l": [
+      [
+       "Qualifying cut-offs, 2022 to 2026",
+       "#/statistics"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "Three numbers",
+     "q": "Eligibility, qualifying cut-off and closing rank are three different things",
+     "a": [
+      "Eligibility is a condition on you, such as Physics, Chemistry and Biology in Std 12 with at least 50% for General in NEET courses. It is checked at admission.",
+      "The qualifying cut-off is the line that lets you take part in counselling.",
+      "The closing rank is the last rank that got a seat in a college and branch. It changes every year and every round. This is what really decides a seat."
+     ],
+     "l": [],
+     "v": "check"
+    },
+    {
+     "k": "All-India or state",
+     "q": "All-India exams and state exams",
+     "a": [
+      "All-India exams (NEET, JEE) are open to everyone. State exams (such as KCET) are mainly for students of that state, and the state quota usually needs a domicile or local-status certificate.",
+      "The Exams page marks state exams so you can tell them apart."
+     ],
+     "l": [
+      [
+       "Exams",
+       "#/"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "KCET vs KSET",
+     "q": "KCET and KSET in Karnataka",
+     "a": [
+      "KCET (Karnataka Common Entrance Test) is for students after Std 12. It leads to undergraduate professional courses in Karnataka.",
+      "KSET (Karnataka State Eligibility Test) is for people who already have a master's degree. It makes you eligible to be an Assistant Professor. It has nothing to do with admission after Std 12."
+     ],
+     "l": [
+      [
+       "KCET 2027",
+       "#/exam/kcet-2027"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "KEA",
+     "q": "What KEA does and does not control",
+     "a": [
+      "KEA conducts KCET and runs counselling for Karnataka's government seats and the seats private colleges share with the state. For NEET courses it allots the state quota seats on your NEET rank.",
+      "It does not control NEET, JEE, the 15% All India medical quota (MCC), IIT and NIT seats (JoSAA), COMEDK, or the private and deemed universities that run their own exams."
+     ],
+     "l": [],
+     "v": "check"
+    }
+   ]
+  },
+  {
+   "id": "Engineering",
+   "t": "Engineering",
+   "items": [
+    {
+     "k": "Engineering routes",
+     "q": "The main routes into engineering",
+     "a": [
+      "IITs: JEE Main, then JEE Advanced, then JoSAA counselling.",
+      "NITs, IIITs and GFTIs: JEE Main rank, then JoSAA counselling. A share of NIT seats is kept for the home state.",
+      "State government and private colleges: the state's own exam and counselling (KCET in Karnataka, KEAM in Kerala, AP and TS EAPCET, MHT CET in Maharashtra).",
+      "Private universities: their own exams, such as BITSAT, VITEEE, SRMJEEE and MET."
+     ],
+     "l": [
+      [
+       "JEE Main 2027, Session 1",
+       "#/exam/jee-main-2027-session-1"
+      ],
+      [
+       "JEE Advanced 2027",
+       "#/exam/jee-advanced-2027"
+      ],
+      [
+       "Seats by institute",
+       "#/statistics"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "KCET rank",
+     "q": "How KCET rank is worked out",
+     "a": [
+      "The rank uses 50% of your KCET score and 50% of your 2nd PUC marks in Physics, Chemistry and Maths. Check the current KEA brochure for the exact rule and for the minimum PUC marks needed (about 45% in PCM for General, as far as I know)."
+     ],
+     "l": [],
+     "v": "check"
+    },
+    {
+     "k": "COMEDK",
+     "q": "COMEDK: the private-college exam in Karnataka",
+     "a": [
+      "COMEDK UGET is an entrance exam run by a consortium of private engineering colleges in Karnataka. It fills a large share of private seats there.",
+      "This is unusual. Most other states fold private colleges into the state's common exam and counselling."
+     ],
+     "l": [
+      [
+       "COMEDK UGET 2027",
+       "#/exam/comedk-uget-2027"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "Private colleges elsewhere",
+     "q": "Private engineering colleges in other states",
+     "a": [
+      "Most states fill private colleges through the state exam and counselling: Maharashtra (MHT CET), Kerala (KEAM), Andhra Pradesh and Telangana (EAPCET), Tamil Nadu (TNEA through Anna University).",
+      "A share of private seats is the management or NRI quota. The college or its association fills it, with rules that differ by state.",
+      "TNEA, GUJCET and ACPC, REAP, WBJEE and OJEE are not on the site yet."
+     ],
+     "l": [],
+     "v": "check"
+    },
+    {
+     "k": "Find a college",
+     "q": "Which exam gets me into a particular college?",
+     "a": [
+      "Use the college finder at the top of the Colleges page. Type a name such as CECRI, NIT Surathkal or IISER Pune and it shows the exam and how the seats are filled."
+     ],
+     "l": [
+      [
+       "Colleges",
+       "#/colleges"
+      ]
+     ],
+     "v": ""
+    }
+   ]
+  },
+  {
+   "id": "Medical",
+   "t": "Medical and health",
+   "items": [
+    {
+     "k": "NEET needed",
+     "q": "Where NEET UG is required",
+     "a": [
+      "MBBS, BDS, BAMS, BUMS, BSMS and BHMS need NEET UG for the All India quota and for the state quota. I found no state that is exempt.",
+      "BVSc and AH uses NEET for the 15% All India quota. Most states use it for the state quota too, but I did not check every state."
+     ],
+     "l": [
+      [
+       "Which courses need NEET UG",
+       "#/exam/neet-ug-2027"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "Nursing and allied",
+     "q": "Nursing and allied health vary by state",
+     "a": [
+      "BSc Nursing: Andhra Pradesh and Haryana made NEET compulsory from 2026-27. Other states use their own tests.",
+      "BPT and BOT: NEET is expected to be compulsory from 2027-28, after being deferred for 2026-27. Reports differ for B.Optom and other allied courses. Check the state and the NCAHP notice."
+     ],
+     "l": [],
+     "v": ""
+    },
+    {
+     "k": "Quotas and rounds",
+     "q": "All India quota, state quota and the counselling rounds",
+     "a": [
+      "MCC counsels the 15% All India quota, deemed and central universities, in Round 1, Round 2, Round 3 and a stray vacancy round. States counsel the 85% state quota on their own dates, with their own round names and rules.",
+      "In Karnataka, KEA allots the state quota seats on your NEET rank."
+     ],
+     "l": [
+      [
+       "Counselling rounds, MCC and states",
+       "#/exam/neet-ug-2027"
+      ],
+      [
+       "MBBS seats by state and district",
+       "#/statistics"
+      ]
+     ],
+     "v": ""
+    },
+    {
+     "k": "Eligibility",
+     "q": "NEET eligibility is checked at admission",
+     "a": [
+      "For MBBS you need Physics, Chemistry and Biology in Std 12 with at least 50% for General (40% for SC, ST and OBC), and you must be 17 on 31 December of the admission year. A candidate can qualify in NEET and still be refused if this fails."
+     ],
+     "l": [],
+     "v": "check"
+    }
+   ]
+  },
+  {
+   "id": "Science",
+   "t": "Science and research",
+   "items": [
+    {
+     "k": "IISER",
+     "q": "IISER admission",
+     "a": [
+      "Since 2024 the IISERs admit through the Aptitude Test (IAT) in the Boards channel, not through JEE Advanced.",
+      "NISER and CEBS use NEST. IISc's BS (Research) has its own exam."
+     ],
+     "l": [
+      [
+       "IISER IAT 2027",
+       "#/exam/iiser-iat-2027"
+      ],
+      [
+       "NEST 2027",
+       "#/exam/nest-2027"
+      ],
+      [
+       "IISc BS (Research) 2027",
+       "#/exam/iisc-bs-research-2027"
+      ]
+     ],
+     "v": ""
+    }
+   ]
+  },
+  {
+   "id": "Other",
+   "t": "Other courses",
+   "items": [
+    {
+     "k": "CUET",
+     "q": "CUET UG",
+     "a": [
+      "CUET UG is used by central universities and many other universities for arts, science and commerce courses. Each university sets which subjects it needs."
+     ],
+     "l": [
+      [
+       "CUET UG 2027",
+       "#/exam/cuet-ug-2027"
+      ]
+     ],
+     "v": ""
+    }
+   ]
+  }
+ ]
+}
