@@ -479,15 +479,44 @@ function collegesPage(){
     {l:"Test still to find",v:String(rowsAll.length-noted),s:"no test in your sheet",bad:rowsAll.length-noted>0},
     {l:"Fields",v:String(K.fields.length),s:"see the chips below"}
   ])+'<p class="mute sp12">Sit before the boards (from your sheet): '+esc(K.before_boards)+'. See <a href="#/before-boards">Before the boards</a> for dates.</p>');
+  h+=band('<h2>Which exam gets me into this college?</h2><p class="mute">Type a college name, such as CECRI, NIT Surathkal, IIT Madras, IISER Pune or a medical college. It covers '+IN(D.college_index.rows.length)+' institutes and the cards below.</p>'+
+    '<div class="set"><label>College name<input id="fq" type="search" placeholder="Start typing a college name" autocomplete="off"></label></div><div id="fout" class="sp12"></div>');
   h+=band('<div class="set"><label>Search<input id="cq" type="search" placeholder="College, course or test" value="'+esc(CF.q)+'"></label></div>'+
     '<div class="act sp12" id="cchips" role="group" aria-label="Filter by field"></div>'+
     '<label class="chk"><input type="checkbox" id="cgap"'+(CF.gap?" checked":"")+"> Show only colleges with no test noted yet</label>"+
     '<div id="cout" class="sp12"></div>');
   h+=footer();
   $("app").innerHTML=h;wire();
+  $("fq").oninput=function(){findOut(this.value)};
   $("cq").oninput=function(){CF.q=this.value;collegeOut()};
   $("cgap").onchange=function(){CF.gap=this.checked;collegeOut()};
   collegeOut();
+}
+function findOut(q){
+  var o=$("fout"),CI=D.college_index;q=(q||"").trim().toLowerCase();
+  if(q.length<2){o.innerHTML="";return}
+  var toks=q.split(/\s+/);
+  function hit(s){s=s.toLowerCase();return toks.every(function(t){return s.indexOf(t)>=0})}
+  var res=[];
+  CI.rows.forEach(function(r){
+    if(!hit(r.n+" "+r.s+" "+(r.p||"")))return;
+    var K=CI.kinds[r.k],route=typeof K.r==="string"?K.r:K.r[r.m]||"";
+    res.push({n:r.n,w:(r.p?r.p+", ":"")+r.s,c:K.course+(r.seats?" ("+IN(r.seats)+" seats)":""),ex:K.ex,r:route,u:r.k==="cecri"?"check":""});
+  });
+  D.colleges.rows.forEach(function(r){
+    if(!hit(r.c+" "+r.t.join(" ")))return;
+    if(res.some(function(z){return z.n.toLowerCase().indexOf(r.c.toLowerCase().split(" ")[0])===0&&z.n.toLowerCase()===r.c.toLowerCase()}))return;
+    res.push({n:r.c,w:r.loc||"From your shortlist",c:r.p.map(function(p){return p[0]}).join(", "),ex:r.ex,t:r.t,r:r.n||"",u:r.tv==="check"?"check":""});
+  });
+  if(!res.length){o.innerHTML='<p class="sp12">No college matches. The list covers the medical colleges, IITs, NITs, IISERs and the cards below. A college that is not here has not been added yet.</p>';return}
+  var shown=res.slice(0,30);
+  o.innerHTML='<div class="scroll"><table><thead><tr><th>College</th><th>Course</th><th>Exam to get in</th><th>How the seats are filled</th></tr></thead><tbody>'+
+   shown.map(function(z){
+     var ex=(z.ex||[]).map(function(id){var x=exById(id);return x?'<a href="#/exam/'+esc(id)+'">'+esc(x.n)+"</a>":""}).filter(Boolean).join("<br>");
+     var tt=(z.t||[]).filter(function(t){return !(z.ex||[]).some(function(id){var x=exById(id);return x&&x.n.toLowerCase().indexOf(t.toLowerCase().split(" ")[0])===0})}).map(function(t){return esc(t)}).join("<br>");
+     return "<tr><td><b>"+esc(z.n)+'</b><br><span class="mute">'+esc(z.w)+"</span></td><td>"+esc(z.c)+"</td><td>"+(ex+(ex&&tt?"<br>":"")+tt||'<span class="mute">Not noted</span>')+'</td><td class="mute">'+esc(z.r)+(z.u?" Not yet checked on the college's own page.":"")+"</td></tr>";
+   }).join("")+"</tbody></table></div>"+(res.length>30?'<p class="mute sp12">Showing 30 of '+res.length+". Type more of the name to narrow it down.</p>":"")+
+   '<p class="mute sp12">'+esc(CI.note)+"</p>";
 }
 function collegeOut(){
   var K=D.colleges,q=CF.q.toLowerCase();
@@ -545,6 +574,24 @@ function detailPage(x){
       {l:"All MBBS seats (Health Ministry)",v:IN(mb.total),s:"includes AIIMS, JIPMER and similar"}
     ],3)+'<p class="sp12"><a href="#/statistics">See the split state by state and the five-year trend</a></p>');
   }
+  if(x.courses){
+    h+=band("<h2>Which courses need NEET UG</h2><p class=\"mute\">For MBBS, BDS and the AYUSH courses NEET is needed for the All India quota and for the state quota. I found no state that is exempt. Nursing and allied health courses are where states differ.</p>"+
+     '<div class="scroll sp12"><table><thead><tr><th>Course</th><th>All India quota</th><th>State quota</th><th>Note</th></tr></thead><tbody>'+
+     x.courses.map(function(r){return "<tr><td><b>"+esc(r[0])+"</b></td><td>"+esc(r[1])+"</td><td>"+esc(r[2])+'</td><td class="mute">'+esc(r[3])+"</td></tr>"}).join("")+"</tbody></table></div>"+src({src:x.courses_src}));
+  }
+  if(x.rounds){
+    var R=x.rounds;
+    h+=band("<h2>Counselling rounds</h2>"+
+     '<div class="confirm"><b>This differs from state to state.</b><p class="sp12">The 15% All India quota is run by MCC on one national schedule. The 85% state quota and private seats are run by each state on its own dates, under its own round names and rules. Always follow your own state\'s notice, not the national dates.</p></div>'+
+     '<h2 class="sp24" style="font-size:18px">MCC (All India quota)</h2><div class="scroll sp12"><table><thead><tr><th>Round</th><th>What happens</th><th>2026 dates</th></tr></thead><tbody>'+
+     R.mcc.map(function(r){return "<tr><td><b>"+esc(r[0])+"</b></td><td>"+esc(r[1])+"</td><td>"+esc(r[2])+"</td></tr>"}).join("")+"</tbody></table></div>"+
+     '<p class="mute sp12">'+esc(R.mcc_note)+"</p>"+
+     '<h2 class="sp24" style="font-size:18px">MCC compared with the states</h2><div class="scroll sp12"><table><thead><tr><th></th><th>MCC</th><th>State counselling</th></tr></thead><tbody>'+
+     R.diff.map(function(r){return '<tr><td class="k">'+esc(r[0])+"</td><td>"+esc(r[1])+'</td><td class="stt">'+esc(r[2])+"</td></tr>"}).join("")+"</tbody></table></div>"+
+     '<h2 class="sp24" style="font-size:18px">Who runs the state rounds</h2><div class="scroll sp12"><table><thead><tr><th>State</th><th>Authority</th><th>Rounds</th><th>Note</th></tr></thead><tbody>'+
+     R.states.map(function(r){return "<tr><td><b>"+esc(r[0])+"</b></td><td>"+esc(r[1])+"</td><td>"+(r[2]==="Not checked"?'<span class="mute">Not checked</span>':esc(r[2]))+'</td><td class="mute">'+esc(r[3])+"</td></tr>"}).join("")+"</tbody></table></div>"+
+     '<p class="mute sp12">Round names are confirmed only for Karnataka and Maharashtra. For every other state, check the state notice before you assume the rounds match MCC.</p>'+src(R));
+  }
   if(x.id==="iiser-iat-2027"){
     var I=D.iiser;
     h+=band("<h2>The seven IISERs</h2><p class=\"mute\">"+esc(I.channel)+"</p>"+
@@ -584,7 +631,7 @@ function route(){
 function fail(e){
   $("app").innerHTML=band('<div class="err"><b>The data could not be loaded.</b><p class="sp12">Open this page through its web address, not as a file. To test on your computer run <code>python3 -m http.server</code> in this folder and open <code>http://localhost:8000</code>. ('+esc(e&&e.message||e)+")</p></div>");
 }
-var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs","mbbs_places"];
+var names=["exams","stats","careers","colleges","states","meta","mbbs_states","josaa_institutes","iiser","cutoffs","mbbs_places","college_index"];
 Promise.all(names.map(function(n){return fetch("data/"+n+".json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(n+".json "+r.status);return r.json()})}))
  .then(function(a){names.forEach(function(n,i){D[n]=a[i]});window.addEventListener("hashchange",route);route()})
  .catch(fail);

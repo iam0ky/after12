@@ -730,7 +730,254 @@
   "cats": [
    "Medical"
   ],
-  "use": "MBBS, BDS and AYUSH; BVSc and nursing in many states"
+  "use": "MBBS, BDS and AYUSH; BVSc and nursing in many states",
+  "courses": [
+   [
+    "MBBS and BDS",
+    "Required. 15% of state seats through MCC, and all AIIMS and JIPMER seats",
+    "Required. The state counselling ranks you on NEET",
+    "Government and private, no exceptions found in any state"
+   ],
+   [
+    "BAMS, BUMS, BSMS (Ayurveda, Unani, Siddha)",
+    "Required. 15% of seats through AACCC",
+    "Required. State AYUSH counselling uses the NEET rank",
+    "Government and private"
+   ],
+   [
+    "BHMS (Homeopathy)",
+    "Required. 15% of seats through AACCC",
+    "Required. State counselling uses the NEET rank",
+    "Government and private"
+   ],
+   [
+    "BVSc and AH (Veterinary)",
+    "Required. 15% All India quota under the Veterinary Council of India",
+    "Mostly NEET too, but I did not check every state",
+    "Check your state's veterinary university notice"
+   ],
+   [
+    "BSc Nursing",
+    "Only a few central institutes use NEET (for example JIPMER, BHU, AFMC, the Army nursing service)",
+    "Varies by state. Andhra Pradesh and Haryana made NEET compulsory from 2026-27. Other states still use their own entrance test or Class 12 marks",
+    "This is the one that differs most from state to state"
+   ],
+   [
+    "BPT and BOT (Physiotherapy, Occupational Therapy)",
+    "No All India quota",
+    "NEET UG becomes compulsory from 2027-28, after being deferred for 2026-27. Karnataka's allied health council announced NEET for 2026-27",
+    "Reports conflict for 2026-27. Your batch (2027 admission) is the first where NEET is expected to be compulsory"
+   ],
+   [
+    "B.Optom and other allied health courses",
+    "No All India quota",
+    "NCAHP lists about 13 allied courses for NEET. Reports differ on which apply and on whether a minimum mark is needed",
+    "Not settled. Check the NCAHP notice and your state before you decide"
+   ],
+   [
+    "Other BSc allied health, paramedical, B.Pharm",
+    "Not used",
+    "Usually not required. Merit on Class 12 marks or a state or college test",
+    "Many private universities admit without NEET"
+   ]
+  ],
+  "courses_src": [
+   [
+    "NEET UG 2026 admission rules for BAMS, BSMS, BUMS, BHMS (Physics Wallah)",
+    "https://www.pw.live/neet/exams/neet-ug-2026-admission-rules-bams-bsms-bums-bhms"
+   ],
+   [
+    "NEET UG 2026 mandatory courses (Physics Wallah)",
+    "https://www.pw.live/news/neet-ug-2026-mandatory-exam-courses-admission-rules-no-alternative"
+   ],
+   [
+    "BPT and BOT NEET deferred to 2027-28 (Medical Dialogues)",
+    "https://medicaldialogues.in/amp/news/education/medical-admissions/neet-not-mandatory-for-physiotherapy-occupational-therapy-admissions-this-year-requirement-deferred-to-2027-28-165924"
+   ],
+   [
+    "BPT and BOT through NEET (Careers360)",
+    "https://medicine.careers360.com/articles/admission-in-bpt-and-bot-through-neet"
+   ],
+   [
+    "NCAHP NEET eligibility (Careers360)",
+    "https://medicine.careers360.com/articles/ncahp-neet-eligibility"
+   ],
+   [
+    "Karnataka NEET for BPT and BOT (Shiksha)",
+    "https://www.shiksha.com/news/medicine-health-sciences-neet-scores-now-mandatory-for-physiotherapy-and-occupational-therapy-admissions-in-karnataka-check-details-blogId-219100"
+   ],
+   [
+    "Andhra Pradesh BSc Nursing through NEET (Careers360)",
+    "https://medicine.careers360.com/articles/ap-bsc-nursing-admission-through-neet"
+   ],
+   [
+    "Haryana BSc Nursing through NEET (Careers360)",
+    "https://medicine.careers360.com/articles/haryana-bsc-nursing-through-neet-2026"
+   ]
+  ],
+  "rounds": {
+   "mcc": [
+    [
+     "Round 1",
+     "Registration, choice filling and first allotment",
+     "Result about 17-08-2026"
+    ],
+    [
+     "Round 2",
+     "Second allotment. You may upgrade if you were allotted in Round 1",
+     "Registration 03-09-2026 to 11-09-2026, joining by 18-09-2026"
+    ],
+    [
+     "Round 3",
+     "Third allotment. Called the Mop-Up round until recently",
+     "Registration from 22-09-2026, result 30-09-2026"
+    ],
+    [
+     "Stray vacancy round",
+     "Last round for seats still empty. Joining the seat is compulsory",
+     "12-10-2026 to 17-10-2026"
+    ],
+    [
+     "Special stray round",
+     "Extra round run in 2026 for seats still left over",
+     "Registration until 04-11-2026"
+    ]
+   ],
+   "mcc_note": "These are the 2026 dates. 2026 was a re-exam year, so the schedule ran later than usual and was revised more than once. Dates for the 2027 counselling are not out. MCC runs these rounds for the 15% All India quota, deemed and central universities.",
+   "diff": [
+    [
+     "Who runs it",
+     "MCC (Medical Counselling Committee), for the 15% All India quota, deemed and central universities",
+     "Each state's own authority, for the 85% state quota and private seats"
+    ],
+    [
+     "Round names",
+     "Round 1, Round 2, Round 3, Stray vacancy",
+     "Round 1, Round 2, Mop-Up and Stray vacancy in Karnataka and Maharashtra. Other states may use Round 3 or other names, so read the state notice"
+    ],
+    [
+     "Dates",
+     "One national schedule",
+     "Each state fixes its own dates. Round 2 and Round 3 dates are set after Round 1 ends, so there is no single date. In 2026 state Round 3 started on 28-09-2026 against 22-09-2026 for MCC, and the state stray round ran 17-10-2026 to 21-10-2026 against 12-10-2026 to 17-10-2026 for MCC"
+    ],
+    [
+     "Fees and rules",
+     "MCC rule: if you do not join in Round 3 you leave MCC counselling and the fee is forfeited. In the stray round you must join, or you are debarred from next year's NEET UG",
+     "Fee, deposit, refund and upgrade rules differ from MCC and from state to state. Read your state's information bulletin before paying"
+    ],
+    [
+     "Who can apply",
+     "Any candidate who qualified, for AIQ seats",
+     "Usually only candidates with the state's domicile or local status, with some open seats. Karnataka asks for a domicile for state quota"
+    ]
+   ],
+   "states": [
+    [
+     "Karnataka",
+     "KEA",
+     "Round 1, Round 2, Mop-Up, Stray vacancy",
+     "Held the stray round in October 2026 with fresh option entry from 16-10-2026 to 19-10-2026"
+    ],
+    [
+     "Maharashtra",
+     "State CET Cell",
+     "Round 1, Round 2, Mop-Up, Stray vacancy",
+     "Runs the merit list and rounds through the CET Cell site"
+    ],
+    [
+     "Uttar Pradesh",
+     "DMET (Directorate of Medical Education and Training)",
+     "Not checked",
+     "Round 1 registration opened 07-08-2026"
+    ],
+    [
+     "Tamil Nadu",
+     "Selection Committee, Directorate of Medical Education",
+     "Not checked",
+     "Started in August 2026"
+    ],
+    [
+     "Bihar",
+     "BCECEB",
+     "Not checked",
+     "Round 1 registration 10-08-2026 to 14-08-2026"
+    ],
+    [
+     "Kerala",
+     "CEE Kerala",
+     "Not checked",
+     ""
+    ],
+    [
+     "Telangana",
+     "KNRUHS",
+     "Not checked",
+     ""
+    ],
+    [
+     "Rajasthan",
+     "RUHS Jaipur",
+     "Not checked",
+     ""
+    ],
+    [
+     "Madhya Pradesh",
+     "DME Madhya Pradesh",
+     "Not checked",
+     ""
+    ],
+    [
+     "Jharkhand",
+     "CCB Jharkhand",
+     "Not checked",
+     ""
+    ],
+    [
+     "Other states and UTs",
+     "The state's own medical education department",
+     "Not checked",
+     "Follow that state's notice"
+    ]
+   ],
+   "src": [
+    [
+     "MCC rounds and dates, 2026 (Physics Wallah)",
+     "https://www.pw.live/news/mcc-neet-ug-counselling-2026-round-3-stray-vacancy-schedule"
+    ],
+    [
+     "MCC rounds, Round 3 formerly Mop-Up (Allen)",
+     "https://www.allen.in/neet/counselling"
+    ],
+    [
+     "AIQ and state schedules compared (Edufever)",
+     "https://www.edufever.com/neet-ug-2026-aiq-vs-state-counselling-schedule-round-2-to-round-4-dates/"
+    ],
+    [
+     "State-wise schedule 2026 (KollegeApply)",
+     "https://news.kollegeapply.com/news/neet-ug-counselling-2026-state-wise-schedule"
+    ],
+    [
+     "MCC round rules (Vedantu)",
+     "https://ftp.vedantu.com/neet/mcc-neet-counselling-dates"
+    ],
+    [
+     "Karnataka NEET counselling (Collegedunia)",
+     "https://collegedunia.com/exams/karnataka-neet-counselling"
+    ],
+    [
+     "Karnataka stray round (Allen)",
+     "https://allen.in/neet/karnataka-counselling"
+    ],
+    [
+     "Maharashtra NEET counselling (FindMyCollege)",
+     "https://articles.findmycollege.com/state-counselling-for-neet-ug-2026/"
+    ],
+    [
+     "State quota authorities (Futeducation)",
+     "https://neet.futeducation.com/counselling/all-india-quota/neet-all-india-quota-counselling-2026"
+    ]
+   ]
+  }
  },
  {
   "n": "CUET UG 2027",
@@ -1221,7 +1468,7 @@
   "e": "2027-06-07",
   "approx": true,
   "conf": "partly",
-  "note": "Exam date announced 8 Dec 2026; application dates not yet.",
+  "note": "Exam date announced 8 Dec 2026 on iiseradmission.in. Most sources say 7 Jun 2027; one says 6 Jun, so confirm on the portal. Registration dates are not announced. Last year (IAT 2026) registration ran 5 Mar to 13 Apr, so expect something similar. Same result also feeds IISc BS (Research).",
   "url": "https://iiseradmission.in",
   "cal": [
    [
@@ -1269,22 +1516,54 @@
   "mk": "online",
   "f": "Science",
   "b": "NISER and UM-DAE CEBS",
-  "reg": "Expected Feb to mid May 2027",
-  "ex": "About early Jun 2027 (expected)",
-  "o": "2027-02-03",
+  "reg": "Expected early Jan to mid May 2027 (2026 opened 5 Jan)",
+  "ex": "About early Jun 2027 (2026: Sat 6 Jun, 2 to 5 PM)",
+  "o": "2027-01-05",
   "c": "2027-05-12",
   "approx": true,
-  "conf": "expected",
-  "note": "Single-source projection. Verify at nestexam.in.",
+  "conf": "partly",
+  "note": "Dates for 2027 are projections from the 2026 cycle; nothing is announced yet, and sources differ on whether applications open in January or February. Pattern below is the confirmed 2026 one. A few older pages describe an extra General Section; the 2026 paper had only four subject sections. Verify at nestexam.in.",
   "url": "https://www.nestexam.in",
   "d": [
    [
     "Used for",
-    "BS-MS programmes at NISER and CEBS"
+    "5-year Integrated MSc in Biology, Chemistry, Mathematics and Physics at NISER Bhubaneswar and UM-DAE CEBS Mumbai"
    ],
    [
-    "Pattern details",
-    "Not yet researched. See nestexam.in."
+    "Seats (2026)",
+    "NISER about 200 and CEBS about 57, plus 2 each for Jammu and Kashmir and Ladakh candidates"
+   ],
+   [
+    "Mode",
+    "Computer-based, English and Hindi, one 3-hour paper"
+   ],
+   [
+    "Sections",
+    "Biology, Chemistry, Mathematics, Physics: 20 multiple-choice questions each, 60 marks each, 240 in all"
+   ],
+   [
+    "Marking",
+    "+3 for a correct answer, -1 for a wrong answer; some questions can have more than one correct option"
+   ],
+   [
+    "Merit score",
+    "Best three of the four sections count, out of 180"
+   ],
+   [
+    "Cut-offs",
+    "Two thresholds, both needed: a minimum score in each section (SMAS) and a minimum overall score (MAP)"
+   ],
+   [
+    "Eligibility",
+    "Class 12 with Physics, Chemistry and Maths or Biology; no upper age limit"
+   ],
+   [
+    "Centres",
+    "About 140 cities; you pick three in order of preference"
+   ],
+   [
+    "Counselling",
+    "One NEST attempt covers both institutes; counselling about the third week of July"
    ]
   ],
   "id": "nest-2027",

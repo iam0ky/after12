@@ -28,3 +28,5 @@ td br+.mute{display:block;margin-top:2px;max-width:42ch}
 
 .red{color:#c62828;font-weight:600}
 @media (prefers-color-scheme:dark){.red{color:#ff6b6b}}
+
+.stt{background:rgba(198,40,40,.08)}
