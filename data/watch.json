@@ -1,133 +1,133 @@
 {
  "https://admissions.bits-pilani.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
   "ok": false
  },
  "https://bs-ug.iisc.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "1060cde5232c31464bba25e22b1278abf6d67b5f12c5996193e7690b885a1122",
   "ok": true
  },
  "https://cee.kerala.gov.in": {
-  "changed": "2026-12-28",
-  "checked": "2026-12-28",
-  "hash": "31f87ce155819bdc044989f0a7414f610d72a54b895361a84bcefc3744440dca",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "f8c1c383dba8c9daef3ce6ee3fe9dfcf91f2f8e233cafa90a5cd15de1f5ae7ac",
   "ok": true
  },
  "https://cetcell.mahacet.org": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "8b82a473563b159e046d88d2394ddd76eac5bd3b9839cad4b0d84075e54b793b",
   "ok": true
  },
  "https://cetonline.karnataka.gov.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "error": "<urlopen error timed out>",
   "ok": false
  },
  "https://cets.apsche.ap.gov.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "d44b26b0d1695f9dfc33d1fc734d27a8a3edc677bd8a63ae7b00c3ea169a2741",
   "ok": true
  },
  "https://comedk.org": {
   "changed": "2026-12-25",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "65da0f6979cc2d28385b4e6ba40d7a88197657d784f2500ea5d4b51b095c57ec",
   "ok": true
  },
  "https://consortiumofnlus.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "fe74adb5448a6c377858c4f989eaea4af79e5d9a96ebb7dc6e77c75f4e77b02d",
   "ok": true
  },
  "https://cuet.nta.nic.in": {
-  "changed": "2026-12-27",
-  "checked": "2026-12-28",
-  "hash": "8c38124c12e31c6c22603e8bbbde167864cdb0c51c43eb17915b4ec68abc9e0a",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "cd7c380038c2514eb5ec800a578bd1cf284928c86f3e7482c06c6e9c81188148",
   "ok": true
  },
  "https://eapcet.tgche.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "error": "<urlopen error timed out>",
   "ok": false
  },
  "https://exams.nta.nic.in/jipmat/": {
-  "changed": "2026-12-22",
-  "checked": "2026-12-28",
-  "hash": "725640495d144fe6f25ce5aae4287ffd042ceec77c1ba610d4647403c85314fe",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "429f4aed6cf74ba6bfb10a1aa5d6162c9efee331241bf9f193ac7cd777bb41d2",
   "ok": true
  },
  "https://iiseradmission.in": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-28",
-  "hash": "ab85848875ef86ca68ec71e41c03c65e4cc8a6f845ce1ed4a643a85dae1f9350",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "a9ce6e507ff2c522c5011db80dedf79c565d7b91076e513fa149c40d906ef228",
   "ok": true
  },
  "https://jeeadv.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "4208e3b872bf5c0017c314636b8a17deb9e277b8d557f4d1c333046b14cd9edb",
   "ok": true
  },
  "https://jeemain.nta.nic.in": {
   "changed": "2026-12-25",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "d2212947691dececaa31aabd7ed7c8dedb795465cdbe5732266e0fa0ba195501",
   "ok": true
  },
  "https://manipal.edu": {
   "changed": "2026-12-25",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "0539dcdbc40d1834e2a4c20b239fc6ec3c61910f95d140817b0582585c9a4bca",
   "ok": true
  },
  "https://nationallawuniversitydelhi.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "918371e354649a05be3e8b1a0c6f8483b76a5465930c57bc3c547628eb3145aa",
   "ok": true
  },
  "https://neet.nta.nic.in": {
   "changed": "2026-12-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "267c1f38d1320578f538580833615cb357d56a8ca715ac638cd7bdc09cec40ad",
   "ok": true
  },
  "https://nift.ac.in": {
   "changed": "2026-12-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "15c7adb705312ff4ce53b55e235cc8c8712d745d614356ecf9a7801eb8d55510",
   "ok": true
  },
  "https://srmist.edu.in": {
-  "changed": "2026-12-27",
-  "checked": "2026-12-28",
-  "hash": "34fc34db7db26255597cdf60f05fa51dd2ab53d423efcc38065fc6d027447c59",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "128dfa9d98996b953182042db986132d9712ba761625ba910a4c3ce31740c0ed",
   "ok": true
  },
  "https://uceed.iitb.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "error": "<urlopen error [Errno -2] Name or service not known>",
   "ok": false
  },
  "https://upsc.gov.in": {
-  "changed": "2026-12-28",
-  "checked": "2026-12-28",
-  "hash": "5eefcfa9d7d4beb8c96d245629bb5f4f8eaa322cfcdadac1467a0430f720e9f3",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "6090755f949985f1ac6f9117db69c4e560bd482b6fc2f7b146c033ed1f1aadad",
   "ok": true
  },
  "https://viteee.vit.ac.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "hash": "e4629ce319c2ac4697c1fab5bb779d4309538e11c1130c0b6022309bec962ca6",
   "ok": true
  },
  "https://www.icar.org.in": {
-  "changed": "2026-12-27",
-  "checked": "2026-12-28",
-  "hash": "205b061ddc894309cec4c83aed601839fa8c14848816fc509691b48a77b1c289",
+  "changed": "2026-12-29",
+  "checked": "2026-12-29",
+  "hash": "f38b1ab31bcaf2517a95a116835048124177795f5b7fb1cfeaa736d3b02d18df",
   "ok": true
  },
  "https://www.nestexam.in": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ok": false
