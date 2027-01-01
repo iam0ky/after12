@@ -1,134 +1,134 @@
 {
  "https://admissions.bits-pilani.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
   "ok": false
  },
  "https://bs-ug.iisc.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "1060cde5232c31464bba25e22b1278abf6d67b5f12c5996193e7690b885a1122",
   "ok": true
  },
  "https://cee.kerala.gov.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "bd144fddcefba286df1ada9a6b0ccd25454b7d495eeb2f337c4016402b082042",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "2f65277ceb7cb23d4fd6cdbb2a3a71814dd09a6bba3aab380970d333e4a2eb42",
   "ok": true
  },
  "https://cetcell.mahacet.org": {
-  "checked": "2026-12-31",
-  "hash": "8b82a473563b159e046d88d2394ddd76eac5bd3b9839cad4b0d84075e54b793b",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "f59bbbc7b00ed857265ebf12e3eaec64506e0145122fc1bbb9a9052079e8b4c1",
   "ok": true
  },
  "https://cetonline.karnataka.gov.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": "<urlopen error timed out>",
   "ok": false
  },
  "https://cets.apsche.ap.gov.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "d44b26b0d1695f9dfc33d1fc734d27a8a3edc677bd8a63ae7b00c3ea169a2741",
   "ok": true
  },
  "https://comedk.org": {
   "changed": "2026-12-25",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "65da0f6979cc2d28385b4e6ba40d7a88197657d784f2500ea5d4b51b095c57ec",
   "ok": true
  },
  "https://consortiumofnlus.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "fe74adb5448a6c377858c4f989eaea4af79e5d9a96ebb7dc6e77c75f4e77b02d",
   "ok": true
  },
  "https://cuet.nta.nic.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "e48507e38c2b1d5073798adb171ad6c23964c439ba69902241278d4c44bff607",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "21a07d74f20da8f9c600aaec9d69e9ccefc2e23694b5b9512a0f26b05a649c82",
   "ok": true
  },
  "https://eapcet.tgche.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": "<urlopen error timed out>",
   "ok": false
  },
  "https://exams.nta.nic.in/jipmat/": {
-  "changed": "2026-12-29",
-  "checked": "2026-12-31",
-  "hash": "429f4aed6cf74ba6bfb10a1aa5d6162c9efee331241bf9f193ac7cd777bb41d2",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "6cc46d97f22648e7031635f887661715d25760b544e2140f9f2dae0c3ccd0c96",
   "ok": true
  },
  "https://iiseradmission.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "dae6d7fdb8b4461067c128b929e674475908863acd1aa7026470990f8df41b1a",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "9ef0788d1a9d2cffeaf8bfe61187f2ad23fea12d395684d8b60bfd37f410d9e8",
   "ok": true
  },
  "https://jeeadv.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "4208e3b872bf5c0017c314636b8a17deb9e277b8d557f4d1c333046b14cd9edb",
   "ok": true
  },
  "https://jeemain.nta.nic.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "6a4450d5ffa401ce82401311d21f20ff55ece67784c23ee5b807aa3df5890cc6",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "673a4dbc72c0096d82ee7025a75df61278ab806fb4ee2c02061e5ec27bd23879",
   "ok": true
  },
  "https://manipal.edu": {
   "changed": "2026-12-25",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "0539dcdbc40d1834e2a4c20b239fc6ec3c61910f95d140817b0582585c9a4bca",
   "ok": true
  },
  "https://nationallawuniversitydelhi.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "918371e354649a05be3e8b1a0c6f8483b76a5465930c57bc3c547628eb3145aa",
   "ok": true
  },
  "https://neet.nta.nic.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "e81d9bdd92c06f71f570d123317b402dbed47af30772e428f0a410fd3de084d3",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "e2fcc4fdd378819a38b1c0fb3b915e58b0818e832e93dc7d760de02e4368e05a",
   "ok": true
  },
  "https://nift.ac.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "92c6abfc887a339474f7d2fd4a2788c7890812c2ecaa92be72db795603a4dd49",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "f30112d2d4118860fc6d68356c7bd020af35efd8222e54a561110df60045be88",
   "ok": true
  },
  "https://srmist.edu.in": {
-  "changed": "2026-12-29",
-  "checked": "2026-12-31",
-  "hash": "128dfa9d98996b953182042db986132d9712ba761625ba910a4c3ce31740c0ed",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "b12acdb185716438844d99403952fa292101b55e9d4b8ecc77ca323480973c3b",
   "ok": true
  },
  "https://uceed.iitb.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": "<urlopen error [Errno -2] Name or service not known>",
   "ok": false
  },
  "https://upsc.gov.in": {
-  "changed": "2026-12-31",
-  "checked": "2026-12-31",
-  "hash": "d266241b6ea1cf4266c99dd7bad0e2a357654bc3cd1e38f58a5eac57de032389",
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "d9600a22091f21139842796b03f7fb1160a154abe6e94eb66d138d79a7c90b5d",
   "ok": true
  },
  "https://viteee.vit.ac.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "hash": "e4629ce319c2ac4697c1fab5bb779d4309538e11c1130c0b6022309bec962ca6",
   "ok": true
  },
  "https://www.icar.org.in": {
-  "changed": "2026-12-30",
-  "checked": "2026-12-31",
-  "error": "HTTP Error 500: 500 Service unavailable (with message)",
-  "hash": "5f3c9df467494ccc3dba026e811172220b55c881e943d2b585298875af714d6e",
-  "ok": false
+  "changed": "2027-01-01",
+  "checked": "2027-01-01",
+  "hash": "35cc6ac68b317c0b43002b50476813f98ea9de6b042a07a488d63acdb7196fde",
+  "ok": true
  },
  "https://www.nestexam.in": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "ok": false
